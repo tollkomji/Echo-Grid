@@ -48,6 +48,7 @@ I2C_HandleTypeDef hi2c1;
 UART_HandleTypeDef huart2;
 
 /* USER CODE BEGIN PV */
+ADC_HandleTypeDef axes;
 
 /* USER CODE END PV */
 
@@ -62,6 +63,32 @@ static void MX_USART2_UART_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+
+static HAL_StatusTypeDef init_inputs(void)
+{
+  GPIO_InitTypeDef pin = {.Pin = GPIO_PIN_0 | GPIO_PIN_1, .Mode = GPIO_MODE_ANALOG};
+  HAL_GPIO_Init(GPIOA, &pin);
+  pin.Pin = GPIO_PIN_8;
+  pin.Mode = GPIO_MODE_OUTPUT_PP;
+  HAL_GPIO_WritePin(GPIOA, pin.Pin, GPIO_PIN_RESET);
+  HAL_GPIO_Init(GPIOA, &pin);
+  pin.Pin = GPIO_PIN_9;
+  pin.Mode = GPIO_MODE_INPUT;
+  pin.Pull = GPIO_PULLDOWN;
+  HAL_GPIO_Init(GPIOA, &pin);
+  __HAL_RCC_ADC_CLK_ENABLE();
+  axes.Instance = ADC1;
+  axes.Init.ClockPrescaler = ADC_CLOCK_SYNC_PCLK_DIV4;
+  axes.Init.Resolution = ADC_RESOLUTION_12B;
+  axes.Init.ScanConvMode = ADC_SCAN_DISABLE;
+  axes.Init.EOCSelection = ADC_EOC_SINGLE_CONV;
+  axes.Init.NbrOfConversion = 1;
+  axes.Init.ExternalTrigConv = ADC_SOFTWARE_START;
+  axes.Init.SamplingTimeCommon1 = ADC_SAMPLETIME_39CYCLES_5;
+  axes.Init.SamplingTimeCommon2 = ADC_SAMPLETIME_39CYCLES_5;
+  axes.Init.TriggerFrequencyMode = ADC_TRIGGER_FREQ_LOW;
+  return HAL_ADC_Init(&axes);
+}
 
 int __io_putchar(int ch)
 {
@@ -107,20 +134,23 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
-  printf("STM32C031C6 ready\r\n");
-
+  setvbuf(stdout, NULL, _IONBF, 0);
+  printf("EchoGrid init clk=%lu uart=OK i2c=OK\r\n", HAL_RCC_GetHCLKFreq());
+  HAL_StatusTypeDef adc = init_inputs();
+  printf("adc=%u gpio=ready\r\n", (unsigned)adc);
+  uint32_t start = HAL_GetTick(), n = 0;
   /* USER CODE END 2 */
-
-  /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
     /* USER CODE END WHILE */
-
     /* USER CODE BEGIN 3 */
+    if (HAL_GetTick() - start < 1000U) continue;
+    start += 1000U;
     HAL_GPIO_TogglePin(Led_GPIO_Port, Led_Pin);
-    printf("tick %lu\r\n", (unsigned long)(HAL_GetTick() / 1000U));
-    HAL_Delay(1000);
+    HAL_StatusTypeDef ack = HAL_I2C_IsDeviceReady(&hi2c1, 0x68U << 1, 1, 8);
+    printf("tick %lu ms=%lu PA5=%u probe68=%u\r\n", ++n, HAL_GetTick(),
+           (unsigned)HAL_GPIO_ReadPin(Led_GPIO_Port, Led_Pin), (unsigned)ack);
   }
   /* USER CODE END 3 */
 }
