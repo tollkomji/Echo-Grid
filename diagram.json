@@ -175,6 +175,18 @@
       "nucleo:PA9",
       "blue",
       []
+    ],
+    [
+      "trace:D6",
+      "nucleo:PB4",
+      "orange",
+      []
+    ],
+    [
+      "trace:D7",
+      "nucleo:PB5",
+      "purple",
+      []
     ]
   ],
   "dependencies": {}

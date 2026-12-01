@@ -23,6 +23,7 @@
 /* USER CODE BEGIN Includes */
 
 #include <stdio.h>
+#include "bench.h"
 
 /* USER CODE END Includes */
 
@@ -138,19 +139,16 @@ int main(void)
   printf("EchoGrid init clk=%lu uart=OK i2c=OK\r\n", HAL_RCC_GetHCLKFreq());
   HAL_StatusTypeDef adc = init_inputs();
   printf("adc=%u gpio=ready\r\n", (unsigned)adc);
-  uint32_t start = HAL_GetTick(), n = 0;
+  GPIO_InitTypeDef timing = {.Pin=GPIO_PIN_4|GPIO_PIN_5,.Mode=GPIO_MODE_OUTPUT_PP};
+  HAL_GPIO_Init(GPIOB, &timing);
+  if (adc != HAL_OK) Error_Handler();
+  bench();
   /* USER CODE END 2 */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
     /* USER CODE END WHILE */
     /* USER CODE BEGIN 3 */
-    if (HAL_GetTick() - start < 1000U) continue;
-    start += 1000U;
-    HAL_GPIO_TogglePin(Led_GPIO_Port, Led_Pin);
-    HAL_StatusTypeDef ack = HAL_I2C_IsDeviceReady(&hi2c1, 0x68U << 1, 1, 8);
-    printf("tick %lu ms=%lu PA5=%u probe68=%u\r\n", ++n, HAL_GetTick(),
-           (unsigned)HAL_GPIO_ReadPin(Led_GPIO_Port, Led_Pin), (unsigned)ack);
   }
   /* USER CODE END 3 */
 }
