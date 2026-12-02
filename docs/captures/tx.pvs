@@ -1,0 +1,16 @@
+[General]
+decode_signals=1
+views=1
+[decode_signal0]
+name=UART
+decoders=1
+decoder0\id=uart
+decoder0\options=1
+decoder0\option0\name=baudrate
+decoder0\option0\type=x
+decoder0\option0\value=@ByteArray(\0\xc2\x1\0\0\0\0\0)
+channels=2
+channel0\assigned_signal_name=
+channel1\assigned_signal_name=TX
+[view0]
+scale=0.00000116

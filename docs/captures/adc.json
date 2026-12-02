@@ -1,0 +1,11 @@
+{
+  "source": "echo-inputs.vcd",
+  "sha256": "a7274ac854ce94a3235cfcec2096254072371a981bb0dee60900809cd192044e",
+  "begin_ns": 93600000,
+  "end_ns": 94080000,
+  "factor": 100,
+  "channels": {
+    "'": "ADC",
+    "(": "IMU"
+  }
+}

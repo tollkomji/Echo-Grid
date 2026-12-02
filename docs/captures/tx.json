@@ -1,0 +1,10 @@
+{
+  "source": "echo-inputs.vcd",
+  "sha256": "a7274ac854ce94a3235cfcec2096254072371a981bb0dee60900809cd192044e",
+  "begin_ns": 1200000,
+  "end_ns": 2200000,
+  "factor": 100,
+  "channels": {
+    "#": "TX"
+  }
+}

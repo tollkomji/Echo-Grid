@@ -1,0 +1,12 @@
+[General]
+decode_signals=1
+views=1
+[decode_signal0]
+name=I2C
+decoders=1
+decoder0\id=i2c
+channels=2
+channel0\assigned_signal_name=SCL
+channel1\assigned_signal_name=SDA
+[view0]
+scale=0.00000067
