@@ -39,7 +39,7 @@
       "left": -240,
       "top": 300,
       "attrs": {
-        "channelNames": "SCL,SDA,TX,LD4,TRIG,ECHO,ADC,IMU"
+        "channelNames": "LF,REPLY,MAP,LD4,TRIG,ECHO,ADC,IMU"
       }
     }
   ],
@@ -142,19 +142,19 @@
     ],
     [
       "trace:D0",
-      "nucleo:PB8",
+      "nucleo:PA6",
       "blue",
       []
     ],
     [
       "trace:D1",
-      "nucleo:PB9",
+      "nucleo:PA7",
       "blue",
       []
     ],
     [
       "trace:D2",
-      "nucleo:PA2",
+      "nucleo:PB3",
       "blue",
       []
     ],

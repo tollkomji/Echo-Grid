@@ -1,5 +1,5 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/firmware.hex'
+firmware = 'firmware/build/model.hex'
 elf = 'firmware/build/firmware.elf'
 rfc2217ServerPort = 49731

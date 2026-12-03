@@ -47,7 +47,7 @@ bool still(const Motion *m)
 Result distance(uint32_t pulse_us, uint16_t *mm)
 {
     if (pulse_us > 30000) return TIMEOUT;
-    uint32_t d = (pulse_us * 10 + 29) / 58;
+    uint32_t d = (pulse_us * 17 + 50) / 100;
     if (d < 30 || d > 3900) return OUTSIDE;
     *mm = (uint16_t)d;
     return OK;

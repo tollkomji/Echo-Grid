@@ -110,6 +110,7 @@ int __io_putchar(int ch)
 int main(void)
 {
   /* USER CODE BEGIN 1 */
+  paint();
 
   /* USER CODE END 1 */
 
@@ -135,12 +136,11 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
-  setvbuf(stdout, NULL, _IONBF, 0);
-  printf("EchoGrid init clk=%lu uart=OK i2c=OK\r\n", HAL_RCC_GetHCLKFreq());
   HAL_StatusTypeDef adc = init_inputs();
-  printf("adc=%u gpio=ready\r\n", (unsigned)adc);
-  GPIO_InitTypeDef timing = {.Pin=GPIO_PIN_4|GPIO_PIN_5,.Mode=GPIO_MODE_OUTPUT_PP};
+  GPIO_InitTypeDef timing = {.Pin=GPIO_PIN_3|GPIO_PIN_4|GPIO_PIN_5,.Mode=GPIO_MODE_OUTPUT_PP};
   HAL_GPIO_Init(GPIOB, &timing);
+  timing.Pin=GPIO_PIN_6|GPIO_PIN_7;
+  HAL_GPIO_Init(GPIOA,&timing);
   if (adc != HAL_OK) Error_Handler();
   bench();
   /* USER CODE END 2 */

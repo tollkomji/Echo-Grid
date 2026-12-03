@@ -2,6 +2,7 @@
 #include "main.h"
 #include "selection.h"
 #include <stdio.h>
+bool fault;
 extern ADC_HandleTypeDef axes;
 extern I2C_HandleTypeDef hi2c1;
 
@@ -31,7 +32,7 @@ Result imu_io(bool write, uint8_t reg, uint8_t *buf, uint8_t n)
     HAL_GPIO_WritePin(GPIOB, GPIO_PIN_5, GPIO_PIN_SET);
     uint32_t start=HAL_GetTick();
     I2C1->ICR=I2C_ICR_STOPCF|I2C_ICR_NACKCF|I2C_ICR_BERRCF|I2C_ICR_ARLOCF;
-    I2C1->CR2=0xd0u|I2C_CR2_START|I2C_CR2_AUTOEND|((write ? 2u : 1u)<<16);
+    I2C1->CR2=(fault ? 0xd2u : 0xd0u)|I2C_CR2_START|I2C_CR2_AUTOEND|((write ? 2u : 1u)<<16);
     Result r=wait_i2c(I2C_ISR_TXIS,start);
     if (r==OK) I2C1->TXDR=reg;
     if (write && r==OK) {
@@ -47,7 +48,7 @@ Result imu_io(bool write, uint8_t reg, uint8_t *buf, uint8_t n)
     while (micros()-idle < 35) {}
     if (r==OK && !write) {
         I2C1->ICR=I2C_ICR_STOPCF;
-        I2C1->CR2=0xd0u|I2C_CR2_START|I2C_CR2_AUTOEND|I2C_CR2_RD_WRN|((uint32_t)n<<16);
+        I2C1->CR2=(fault ? 0xd2u : 0xd0u)|I2C_CR2_START|I2C_CR2_AUTOEND|I2C_CR2_RD_WRN|((uint32_t)n<<16);
         for (uint8_t i=0; i<n && r==OK; ++i) {
             r=wait_i2c(I2C_ISR_RXNE,start);
             if (r==OK) buf[i]=I2C1->RXDR;
@@ -93,50 +94,15 @@ void trigger(void)
     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_8, GPIO_PIN_RESET);
 }
 
-static Result ping(uint32_t *pulse, uint16_t *mm)
+Result ping(uint32_t *pulse, uint16_t *mm)
 {
     trigger();
     uint32_t sent = micros();
-    while (!HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_9))
+    while (!(GPIOA->IDR & GPIO_PIN_9))
         if (micros()-sent >= 30000) return TIMEOUT;
     uint32_t edge = micros();
-    while (HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_9))
+    while (GPIOA->IDR & GPIO_PIN_9)
         if (micros()-sent >= 30000) return TIMEOUT;
     *pulse = micros()-edge;
     return distance(*pulse,mm);
-}
-
-void bench(void)
-{
-    uint8_t id = 0;
-    uint16_t x=0,y=0,mm=0;
-    uint32_t pulse=0;
-    Selection s = {0};
-    Motion m = {0};
-    HAL_Delay(80);
-    unsigned bad = HAL_I2C_IsDeviceReady(&hi2c1, 0x69u<<1, 1, 5);
-    printf("PROBE69=%u\r\n",bad);
-    HAL_I2C_DeInit(&hi2c1);
-    HAL_I2C_Init(&hi2c1);
-    Result boot = wake(imu_io,&id);
-    printf("ID=%02x WAKE=%u\r\n",id,boot);
-    uint32_t next = HAL_GetTick();
-    for (unsigned i=0;;i++) {
-        if (i && (int32_t)(HAL_GetTick()-next)<0) {
-            do { __NOP(); } while ((int32_t)(HAL_GetTick()-next)<0);
-        }
-        next += 20;
-        Result a = joystick(&x,&y);
-        if (boot != OK && i%10 == 0) boot = wake(imu_io,&id);
-        Result b = boot == OK ? sample(imu_io,&m) : boot;
-        if (b != OK) boot = b;
-        select_cell(&s,a,x,y,b,&m);
-        if (i%5 == 0) {
-            pulse=0; mm=0;
-            Result e = ping(&pulse,&mm);
-            HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, s.ready ? GPIO_PIN_SET : GPIO_PIN_RESET);
-            printf("%s t=%lu adc=%u x=%u y=%u imu=%u a=%d,%d,%d g=%d,%d,%d echo=%u us=%lu mm=%u cell=%u ready=%u\r\n",
-                i?"LIVE":"SELF",HAL_GetTick(),a,x,y,b,m.a[0],m.a[1],m.a[2],m.g[0],m.g[1],m.g[2],e,pulse,mm,s.cell,s.ready);
-        }
-    }
 }

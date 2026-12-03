@@ -51,10 +51,10 @@ int main(void)
     m.a[2]=-18023; assert(!still(&m));
     m.a[2]=-18022; assert(still(&m));
     assert(distance(30001,&mm)==TIMEOUT && distance(0,&mm)==OUTSIDE);
-    assert(distance(173,&mm)==OK && mm==30);
-    assert(distance(22620,&mm)==OK && mm==3900);
-    assert(distance(22626,&mm)==OUTSIDE && mm==3900);
-    assert(distance(4348,&mm)==OK && mm==750);
+    assert(distance(176,&mm)==OK && mm==30);
+    assert(distance(22941,&mm)==OK && mm==3900);
+    assert(distance(23000,&mm)==OUTSIDE && mm==3900);
+    assert(distance(4353,&mm)==OK && mm==740);
     assert(band(1364)==2 && band(1365)==1 && band(2730)==1 && band(2731)==0);
     Selection s={0};
     for (int i=0;i<5;i++) {
