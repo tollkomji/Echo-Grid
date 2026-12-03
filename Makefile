@@ -23,11 +23,11 @@ layers:
 
 test: layers
 	@set -e; d=$$(mktemp -d); trap 'rm -rf "$$d"' EXIT; \
-	$(CC) $(HOST_FLAGS) $(HOST_SOURCES) tests/input.c -o "$$d/input"; "$$d/input"
+	$(CC) $(HOST_FLAGS) $(HOST_SOURCES) tests/*.c -o "$$d/input"; "$$d/input"
 
 coverage: layers
 	@set -e; d=$$(mktemp -d); trap 'rm -rf "$$d"' EXIT; \
-	clang $(HOST_FLAGS) -fprofile-instr-generate -fcoverage-mapping $(HOST_SOURCES) tests/input.c -o "$$d/input"; \
+	clang $(HOST_FLAGS) -fprofile-instr-generate -fcoverage-mapping $(HOST_SOURCES) tests/*.c -o "$$d/input"; \
 	LLVM_PROFILE_FILE="$$d/run.profraw" "$$d/input"; \
 	xcrun llvm-profdata merge -sparse "$$d/run.profraw" -o "$$d/run.profdata"; \
 	xcrun llvm-cov report "$$d/input" -instr-profile="$$d/run.profdata" $(HOST_SOURCES)

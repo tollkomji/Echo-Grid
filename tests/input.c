@@ -23,9 +23,11 @@ static Result fake(bool write, uint8_t reg, uint8_t *buf, uint8_t n)
     return OK;
 }
 
+void test_storage(void);
 int main(void)
 {
     uint8_t id;
+    test_storage();
     uint16_t mm = 0;
     assert(wake(fake,&id)==WRONG_ID && calls==1);
     product=0x68;
