@@ -17,7 +17,10 @@ def signals(vcd):
                 names[fields[3]]=fields[4]
             elif row[0]=='#':t=int(row[1:])
             elif row[0] in '01' and t:
-                ch[names[row[1]]].append((t,int(row[0])))
+                changes=ch[names[row[1]]]
+                level=int(row[0])
+                if not changes or changes[-1][1]!=level:
+                    changes.append((t,level))
     return ch
 
 def edges(ch,name):
