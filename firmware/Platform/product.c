@@ -126,7 +126,7 @@ static void read_inputs(bool periodic) {
         if(link!=OK) errors++;
     }
     add(IMU_TIME,micros()-a);
-    if (periodic) select_cell(&sel,adc,x,y,link,&m);
+    if (periodic || !start_t) select_cell(&sel,adc,x,y,link,&m);
     else if (adc!=OK || link!=OK || !still(&m) || 3*band(y)+band(x)!=sel.cell)
         select_cell(&sel,adc,x,y,link,&m);
     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5,sel.ready?GPIO_PIN_SET:GPIO_PIN_RESET);
@@ -134,6 +134,7 @@ static void read_inputs(bool periodic) {
 
 static void scan(uint32_t at) {
     static uint32_t last;
+    read_inputs(false);
     unsigned dt=micros()-at;
     bool go=sel.ready && (!last || micros()-last>=65050);
     GPIOA->BSRR=GPIO_PIN_7;
@@ -209,7 +210,7 @@ void bench(void) {
     int slot=restore(&journal,&grid);
     line("RESTORE slot_plus1=%u id=%u",slot+1,grid.seq);
     HAL_Delay(80);
-    read_inputs(true);
+    read_inputs(false);
     status();
     start_t=HAL_GetTick();
     uint32_t next=start_t+20,beat=start_t+5000,previous=micros();

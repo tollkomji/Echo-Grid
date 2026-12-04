@@ -42,7 +42,8 @@ int restore(const Store *s, Grid *out)
 {
     int best=-1;
     uint32_t seq=0;
-    for (int i=0;i<32;i++) {
+    // Within each page later slots were committed later. Check the newest first.
+    for (int i=31;i>=0;i--) {
         Record r;
         memcpy(&r,s->base+128*i,sizeof r);
         if (r.seal==SEAL && r.version==1 && (best<0 || (int32_t)(r.grid.seq-seq)>0)

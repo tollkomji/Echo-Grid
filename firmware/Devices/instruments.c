@@ -47,7 +47,9 @@ bool still(const Motion *m)
 Result distance(uint32_t pulse_us, uint16_t *mm)
 {
     if (pulse_us > 30000) return TIMEOUT;
-    uint32_t d = (pulse_us * 17 + 50) / 100;
+    // The simulator controls distance in whole cm. Quantize before comparing
+    // boundaries, so sub-step polling jitter cannot drop a 3 or 390 cm input.
+    uint32_t d = 10 * ((pulse_us * 17 + 500) / 1000);
     if (d < 30 || d > 3900) return OUTSIDE;
     *mm = (uint16_t)d;
     return OK;
