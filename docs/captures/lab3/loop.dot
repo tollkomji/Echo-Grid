@@ -1,0 +1,26 @@
+digraph G {
+ graph [bgcolor="white",pad=".08",rankdir=TB,ranksep=".3",nodesep=".4",fontname="Arial"];
+ node [shape=box,fontname="Arial",fontsize=14,color="#20455e",fontcolor="#123344",style="rounded,filled",fillcolor="#eef6f9",margin="0.17,0.09"];
+ edge [fontname="Arial",fontsize=12,color="#3a6275",fontcolor="#3a6275",arrowsize=.7];
+ start [label="Запуск, CRC, стан"];
+ check [label="Час опитування?",shape=diamond];
+ sample [label="ADC → MPU6050\nадреса й дозвіл"];
+ irq [label="USART2 IRQ\nрядок і час LF",fillcolor="#fff2db"];
+ dispatch [label="Є команда?",shape=diamond];
+ action [label="Одна дія\nSCAN, MAP, стан"];
+ save [label="Прийнятий SCAN\nECHO → перевірка → запис",fillcolor="#edf5e7"];
+ beat [label="Раз на 5 с — BEAT"];
+ start -> check;
+ {rank=same;check;sample}
+ check -> sample [label="так"];
+ check -> dispatch [label="ні"];
+ sample -> dispatch;
+ {rank=same;irq;dispatch;action}
+ irq -> dispatch [label="черга",style=dashed];
+ dispatch -> action [label="так"];
+ dispatch -> beat [label="ні"];
+ action -> save [label="дозвіл"];
+ action -> beat [label="інші"];
+ save -> beat;
+ beat -> next; next [label="Наступна перевірка часу",shape=plaintext,style=""];
+}

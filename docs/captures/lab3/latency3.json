@@ -1,0 +1,13 @@
+{
+  "source": "wokwi.vcd",
+  "sha256": "a742b66352e07c2001de0ba9ee8e4c0204cae87e96edf357051dfd1aabb931af",
+  "begin_ns": 41910000000,
+  "end_ns": 41948000000,
+  "factor": 100,
+  "channels": {
+    "!": "LF",
+    "\"": "REPLY",
+    "#": "MAP",
+    "%": "TRIG"
+  }
+}

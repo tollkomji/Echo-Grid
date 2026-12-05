@@ -1,0 +1,177 @@
+{
+  "mode": "S1",
+  "git": "BOOT EchoGrid git=8deb881c t=1",
+  "total": {
+    "t": 65122,
+    "active_us": 6989556,
+    "elapsed_ms": 65022,
+    "missed": 0,
+    "msp": 728,
+    "saved": 0,
+    "lost": 0,
+    "erase": 0,
+    "rc": 0,
+    "word": 0
+  },
+  "stats": {
+    "adc": {
+      "n": 3252,
+      "min_us": 201,
+      "avg_us": 216,
+      "max_us": 217,
+      "sum": 703844
+    },
+    "imu": {
+      "n": 3252,
+      "min_us": 1759,
+      "avg_us": 1764,
+      "max_us": 3939,
+      "sum": 5738033
+    },
+    "period": {
+      "n": 3250,
+      "min_us": 19980,
+      "avg_us": 20000,
+      "max_us": 20021,
+      "sum": 65000021
+    },
+    "jitter": {
+      "n": 3250,
+      "min_us": 0,
+      "avg_us": 16,
+      "max_us": 21,
+      "sum": 53065
+    },
+    "loop": {
+      "n": 1654318,
+      "min_us": 24,
+      "avg_us": 39,
+      "max_us": 7943,
+      "sum": 65021342
+    },
+    "echo": {
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "sum": 0
+    },
+    "save": {
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "sum": 0
+    },
+    "map": {
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "sum": 0
+    },
+    "latency": {
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "sum": 0
+    },
+    "cmd": {
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "sum": 0
+    },
+    "tx": {
+      "n": 27,
+      "min_us": 2437,
+      "avg_us": 4957,
+      "max_us": 9930,
+      "sum": 133849
+    }
+  },
+  "uart": {
+    "t": 65200,
+    "cell": 4,
+    "ready": 1,
+    "imu": 0,
+    "errors": 0,
+    "reject": 0,
+    "rx": 6,
+    "ore": 0,
+    "drop": 0,
+    "txerr": 0
+  },
+  "active_pct": 10.75,
+  "widths_us": {
+    "ADC": {
+      "n": 3259,
+      "min": 177.95,
+      "avg": 177.95,
+      "max": 177.95,
+      "p99": 177.95
+    },
+    "IMU": {
+      "n": 3263,
+      "min": 509.525,
+      "avg": 1714.591,
+      "max": 1724.0,
+      "p99": 1717.775
+    },
+    "TRIG": {
+      "n": 0
+    },
+    "ECHO": {
+      "n": 0
+    },
+    "MAP": {
+      "n": 0
+    }
+  },
+  "first_us": {
+    "LD4": 1503.775,
+    "ADC": 90386.675,
+    "IMU": 90619.875,
+    "LF": 65122167.925
+  },
+  "trigger_spacing_us": {
+    "n": 0
+  },
+  "adc_spacing_us": {
+    "n": 3258,
+    "min": 9746.3,
+    "avg": 20021.39,
+    "max": 90236.6,
+    "p99": 20021.1
+  },
+  "scans": 0,
+  "accepted": 0,
+  "mm": {
+    "n": 0
+  },
+  "reload": [],
+  "ready_edges_ms": [
+    [
+      1.503775,
+      1
+    ],
+    [
+      94.5913,
+      0
+    ],
+    [
+      183.46575,
+      1
+    ]
+  ],
+  "files": {
+    "model.hex": "b62dba8e81d91b8c885649dff6d662aee61f483687f1fe5a06e6fcfd42d9202b",
+    "wokwi.vcd": "03d4ce1af3064ee55e152ff6be1dea6345a00bf213a5f5cb399edd27ed3b1a61",
+    "firmware.elf": "1a94b2f83214f5fc0bc2281757f33214fb4cfe8a11bc296a1fc9d629435a47ed",
+    "uart.raw": "927f1a3862ef2596ae6a3349b3b0f9bc0aac5e9f3e411279f61d56e998ac3bab",
+    "firmware.hex": "cae94aaeaaa8aadca8de964b1dd5828134f5f7ca81836d3e79b858df69b0026a",
+    "input.jsonl": "b5f0f00bf5f375731291d2b99717fb83dd49b8d687efa2c51940ad0b981a24bf"
+  }
+}

@@ -1,0 +1,104 @@
+BOOT EchoGrid git=8deb881c t=1
+RESTORE slot_plus1=0 id=0
+STATUS t=93 cell=0 ready=0 imu=0 errors=0 reject=0 rx=0 ore=0 drop=0 txerr=0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+0,1,1,0,0,0,0,0
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+STATUS t=552 cell=4 ready=1 imu=0 errors=0 reject=0 rx=11 ore=0 drop=0 txerr=0
+SCAN t=721 us=2169 go=1 cell=4
+R id=1 pulse=22935 mm=3900 code=0 accepted=1 saved=1
+SCAN t=913 us=2163 go=1 cell=4
+R id=2 pulse=22940 mm=3900 code=0 accepted=1 saved=1
+SCAN t=1113 us=2129 go=1 cell=4
+R id=3 pulse=22928 mm=3900 code=0 accepted=1 saved=1
+SCAN t=1305 us=2131 go=1 cell=4
+R id=4 pulse=22966 mm=3900 code=0 accepted=1 saved=1
+SCAN t=1505 us=2142 go=1 cell=4
+R id=5 pulse=22942 mm=3900 code=0 accepted=1 saved=1
+SCAN t=1705 us=2171 go=1 cell=4
+R id=6 pulse=22956 mm=3900 code=0 accepted=1 saved=1
+SCAN t=1896 us=2164 go=1 cell=4
+R id=7 pulse=22952 mm=3900 code=0 accepted=1 saved=1
+SCAN t=2093 us=2189 go=1 cell=4
+R id=8 pulse=22946 mm=3900 code=0 accepted=1 saved=1
+SCAN t=2284 us=2177 go=1 cell=4
+R id=9 pulse=22931 mm=3900 code=0 accepted=1 saved=1
+SCAN t=2475 us=2166 go=1 cell=4
+R id=10 pulse=22949 mm=3900 code=0 accepted=1 saved=1
+SCAN t=2668 us=2172 go=1 cell=4
+R id=11 pulse=22942 mm=3900 code=0 accepted=1 saved=1
+SCAN t=2859 us=2153 go=1 cell=4
+R id=12 pulse=22924 mm=3900 code=0 accepted=1 saved=1
+SCAN t=3050 us=2178 go=1 cell=4
+R id=13 pulse=22934 mm=3900 code=0 accepted=1 saved=1
+SCAN t=3244 us=3302 go=1 cell=4
+R id=14 pulse=22927 mm=3900 code=0 accepted=1 saved=1
+SCAN t=3442 us=2180 go=1 cell=4
+R id=15 pulse=22945 mm=3900 code=0 accepted=1 saved=1
+SCAN t=3644 us=4041 go=1 cell=4
+R id=16 pulse=22941 mm=3900 code=0 accepted=1 saved=1
+SCAN t=3835 us=2195 go=1 cell=4
+R id=17 pulse=22942 mm=3900 code=0 accepted=1 saved=1
+SCAN t=4044 us=3464 go=1 cell=4
+R id=18 pulse=22932 mm=3900 code=0 accepted=1 saved=1
+SCAN t=4234 us=2174 go=1 cell=4
+R id=19 pulse=22945 mm=3900 code=0 accepted=1 saved=1
+SCAN t=4426 us=2164 go=1 cell=4
+R id=20 pulse=22927 mm=3900 code=0 accepted=1 saved=1
+SCAN t=4617 us=2150 go=1 cell=4
+R id=21 pulse=22943 mm=3900 code=0 accepted=1 saved=1
+SCAN t=4817 us=2149 go=1 cell=4
+R id=22 pulse=22931 mm=3900 code=0 accepted=1 saved=1
+SCAN t=5009 us=2170 go=1 cell=4
+R id=23 pulse=22928 mm=3900 code=0 accepted=1 saved=1
+BEAT n=1 t=5100 id=23 lost=0 missed=32 msp=728
+SCAN t=5201 us=2132 go=1 cell=4
+R id=24 pulse=22945 mm=3900 code=0 accepted=1 saved=1
+SCAN t=5401 us=2167 go=1 cell=4
+R id=25 pulse=22936 mm=3900 code=0 accepted=1 saved=1
+SCAN t=5593 us=2149 go=1 cell=4
+R id=26 pulse=22925 mm=3900 code=0 accepted=1 saved=1
+SCAN t=5784 us=2320 go=1 cell=4
+R id=27 pulse=22931 mm=3900 code=0 accepted=1 saved=1
+SCAN t=5984 us=2156 go=1 cell=4
+R id=28 pulse=22952 mm=3900 code=0 accepted=1 saved=1
+SCAN t=6184 us=2250 go=1 cell=4
+R id=29 pulse=22934 mm=3900 code=0 accepted=1 saved=1
+SCAN t=6376 us=2183 go=1 cell=4
+R id=30 pulse=22934 mm=3900 code=0 accepted=1 saved=1
+SCAN t=6568 us=2157 go=1 cell=4
+R id=31 pulse=22944 mm=3900 code=0 accepted=1 saved=1
+SCAN t=6759 us=2154 go=1 cell=4
+R id=32 pulse=22946 mm=3900 code=0 accepted=1 saved=1
+RELOAD slot_plus1=32 id=32 equal=1
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+32,1,1,3900,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+TOTAL t=6992 active_us=2225874 elapsed_ms=6892 missed=45 msp=728 saved=32 lost=0 erase=0 rc=0 word=00000000
+STAT name=adc n=364 min_us=196 avg_us=215 max_us=259 sum=78368
+STAT name=imu n=364 min_us=1747 avg_us=1768 max_us=3939 sum=643798
+STAT name=period n=298 min_us=2155 avg_us=23055 max_us=67641 sum=6870626
+STAT name=jitter n=298 min_us=0 avg_us=5129 max_us=47641 sum=1528630
+STAT name=loop n=132957 min_us=24 avg_us=51 max_us=51081 sum=6889785
+STAT name=echo n=32 min_us=23358 avg_us=23383 max_us=23401 sum=748273
+STAT name=save n=32 min_us=8543 avg_us=11220 max_us=14564 sum=359060
+STAT name=map n=2 min_us=22432 avg_us=27406 max_us=32380 sum=54812
+STAT name=latency n=32 min_us=2129 avg_us=2305 max_us=4041 sum=73761
+STAT name=cmd n=36 min_us=7737 avg_us=43998 max_us=51014 sum=1583935
+STAT name=tx n=101 min_us=1517 avg_us=3912 max_us=9937 sum=395168
+STATUS t=7080 cell=4 ready=1 imu=0 errors=0 reject=0 rx=188 ore=0 drop=0 txerr=0
+END t=7088

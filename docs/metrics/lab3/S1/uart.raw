@@ -1,0 +1,30 @@
+BOOT EchoGrid git=8deb881c t=1
+RESTORE slot_plus1=0 id=0
+STATUS t=93 cell=0 ready=0 imu=0 errors=0 reject=0 rx=0 ore=0 drop=0 txerr=0
+BEAT n=1 t=5100 id=0 lost=0 missed=0 msp=728
+BEAT n=2 t=10100 id=0 lost=0 missed=0 msp=728
+BEAT n=3 t=15100 id=0 lost=0 missed=0 msp=728
+BEAT n=4 t=20100 id=0 lost=0 missed=0 msp=728
+BEAT n=5 t=25100 id=0 lost=0 missed=0 msp=728
+BEAT n=6 t=30100 id=0 lost=0 missed=0 msp=728
+BEAT n=7 t=35100 id=0 lost=0 missed=0 msp=728
+BEAT n=8 t=40100 id=0 lost=0 missed=0 msp=728
+BEAT n=9 t=45100 id=0 lost=0 missed=0 msp=728
+BEAT n=10 t=50100 id=0 lost=0 missed=0 msp=728
+BEAT n=11 t=55100 id=0 lost=0 missed=0 msp=728
+BEAT n=12 t=60100 id=0 lost=0 missed=0 msp=728
+BEAT n=13 t=65100 id=0 lost=0 missed=0 msp=728
+TOTAL t=65122 active_us=6989556 elapsed_ms=65022 missed=0 msp=728 saved=0 lost=0 erase=0 rc=0 word=00000000
+STAT name=adc n=3252 min_us=201 avg_us=216 max_us=217 sum=703844
+STAT name=imu n=3252 min_us=1759 avg_us=1764 max_us=3939 sum=5738033
+STAT name=period n=3250 min_us=19980 avg_us=20000 max_us=20021 sum=65000021
+STAT name=jitter n=3250 min_us=0 avg_us=16 max_us=21 sum=53065
+STAT name=loop n=1654318 min_us=24 avg_us=39 max_us=7943 sum=65021342
+STAT name=echo n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=save n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=map n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=latency n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=cmd n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=tx n=27 min_us=2437 avg_us=4957 max_us=9930 sum=133849
+STATUS t=65200 cell=4 ready=1 imu=0 errors=0 reject=0 rx=6 ore=0 drop=0 txerr=0
+END t=65208

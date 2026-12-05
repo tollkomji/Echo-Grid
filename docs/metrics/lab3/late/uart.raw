@@ -1,0 +1,72 @@
+BOOT EchoGrid git=8deb881c t=1
+RESTORE slot_plus1=0 id=0
+STATUS t=89 cell=0 ready=0 imu=1 errors=1 reject=0 rx=0 ore=0 drop=0 txerr=0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+0,1,1,0,0,0,0,0
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+STATUS t=484 cell=4 ready=0 imu=1 errors=2 reject=0 rx=11 ore=0 drop=0 txerr=0
+SCAN t=662 us=439 go=0 cell=4
+SCAN t=874 us=435 go=0 cell=4
+SCAN t=1073 us=431 go=0 cell=4
+SCAN t=1282 us=446 go=0 cell=4
+SCAN t=1474 us=436 go=0 cell=4
+SCAN t=1682 us=429 go=0 cell=4
+SCAN t=1882 us=426 go=0 cell=4
+SCAN t=2099 us=444 go=0 cell=4
+SCAN t=2286 us=428 go=0 cell=4
+SCAN t=2494 us=438 go=0 cell=4
+SCAN t=2687 us=436 go=0 cell=4
+SCAN t=2928 us=425 go=0 cell=4
+SCAN t=3236 us=1410 go=0 cell=4
+SCAN t=3395 us=419 go=0 cell=4
+SCAN t=3553 us=411 go=0 cell=4
+SCAN t=3761 us=429 go=0 cell=4
+SCAN t=3961 us=431 go=0 cell=4
+SCAN t=4170 us=431 go=0 cell=4
+SCAN t=4370 us=438 go=0 cell=4
+SCAN t=4570 us=411 go=0 cell=4
+SCAN t=4770 us=430 go=0 cell=4
+SCAN t=4970 us=452 go=0 cell=4
+BEAT n=1 t=5097 id=0 lost=0 missed=0 msp=728
+SCAN t=5153 us=434 go=0 cell=4
+SCAN t=5362 us=419 go=0 cell=4
+SCAN t=5562 us=413 go=0 cell=4
+SCAN t=5762 us=412 go=0 cell=4
+SCAN t=5961 us=428 go=0 cell=4
+SCAN t=6161 us=422 go=0 cell=4
+SCAN t=6362 us=439 go=0 cell=4
+SCAN t=6570 us=445 go=0 cell=4
+SCAN t=6770 us=441 go=0 cell=4
+SCAN t=6970 us=427 go=0 cell=4
+RELOAD slot_plus1=0 id=0 equal=1
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+0,1,1,0,0,0,0,0
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+TOTAL t=7198 active_us=321396 elapsed_ms=7101 missed=1 msp=728 saved=0 lost=0 erase=0 rc=0 word=00000000
+STAT name=adc n=387 min_us=201 avg_us=215 max_us=226 sum=83496
+STAT name=imu n=387 min_us=22 avg_us=53 max_us=302 sum=20622
+STAT name=period n=353 min_us=13317 avg_us=20059 max_us=40953 sum=7080938
+STAT name=jitter n=353 min_us=0 avg_us=136 max_us=20953 sum=48338
+STAT name=loop n=193080 min_us=19 avg_us=36 max_us=22476 sum=7100771
+STAT name=echo n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=save n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=map n=2 min_us=22380 avg_us=24658 max_us=26936 sum=49316
+STAT name=latency n=32 min_us=411 avg_us=461 max_us=1410 sum=14755
+STAT name=cmd n=36 min_us=3469 avg_us=4778 max_us=22383 sum=172011
+STAT name=tx n=69 min_us=1517 avg_us=3304 max_us=9657 sum=227981
+STATUS t=7280 cell=4 ready=0 imu=1 errors=36 reject=32 rx=188 ore=0 drop=0 txerr=0
+END t=7288

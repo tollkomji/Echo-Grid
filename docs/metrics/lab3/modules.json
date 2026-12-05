@@ -1,0 +1,46 @@
+{
+  "startup_stm32c031xx.o": [
+    274,
+    0
+  ],
+  "runtime": [
+    1580,
+    28
+  ],
+  "main.o": [
+    594,
+    320
+  ],
+  "stm32c0xx_it.o": [
+    28,
+    0
+  ],
+  "HAL": [
+    6385,
+    36
+  ],
+  "system_stm32c0xx.o": [
+    112,
+    4
+  ],
+  "grid.o": [
+    620,
+    0
+  ],
+  "selection.o": [
+    138,
+    0
+  ],
+  "instruments.o": [
+    318,
+    0
+  ],
+  "bench.o": [
+    728,
+    1
+  ],
+  "product.o": [
+    3210,
+    502
+  ]
+}
