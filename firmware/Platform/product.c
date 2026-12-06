@@ -142,6 +142,8 @@ static void read_inputs(bool periodic) {
     Result adc=joystick(&x,&y);
     add(ADC_TIME,micros()-a);
     a=micros();
+    // Preserve polling continuity within one transfer. Keep USART and EXTI live.
+    if (inputs) vTaskSuspendAll();
     if (link!=OK && (int32_t)(HAL_GetTick()-retry)>=0) {
         link=wake(imu_io,&id);
         retry=HAL_GetTick()+200;
@@ -152,6 +154,7 @@ static void read_inputs(bool periodic) {
         if(link!=OK) errors++;
     }
     add(IMU_TIME,micros()-a);
+    if (inputs) xTaskResumeAll();
     if (periodic || !start_t) select_cell(&sel,adc,x,y,link,&m);
     else if (adc!=OK || link!=OK || !still(&m) || 3*band(y)+band(x)!=sel.cell)
         select_cell(&sel,adc,x,y,link,&m);

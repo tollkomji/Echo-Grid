@@ -2,15 +2,22 @@
 #include "bench.h"
 #include "schedule.h"
 static volatile unsigned rise,width,armed;
+static unsigned edge_time(void) {
+    // EXTI can preempt the pending millisecond tick just after reload.
+    unsigned tick=HAL_GetTick();
+    unsigned down=SysTick->VAL;
+    if ((SCB->ICSR & SCB_ICSR_PENDSTSET_Msk) && down>24000) tick++;
+    return tick*1000+(SysTick->LOAD-down)/48;
+}
 void echo_irq(void) {
     if (__HAL_GPIO_EXTI_GET_RISING_IT(GPIO_PIN_9)) {
         __HAL_GPIO_EXTI_CLEAR_RISING_IT(GPIO_PIN_9);
-        if (armed) rise=micros();
+        if (armed) rise=edge_time();
     }
     if (__HAL_GPIO_EXTI_GET_FALLING_IT(GPIO_PIN_9)) {
         __HAL_GPIO_EXTI_CLEAR_FALLING_IT(GPIO_PIN_9);
         if (armed && rise) {
-            width=micros()-rise;
+            width=edge_time()-rise;
             armed=0;
             BaseType_t switch_now=pdFALSE;
             vTaskNotifyGiveIndexedFromISR(console,2,&switch_now);
