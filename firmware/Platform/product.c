@@ -7,6 +7,8 @@ static SemaphoreHandle_t uart,inputs;
 static QueueHandle_t requests,images;
 static TaskHandle_t writer;
 static unsigned wait_max,posted;
+static volatile unsigned map_sent;
+static unsigned map_requests;
 static bool verified;
 typedef struct { Grid g; unsigned at; } MapJob;
 #include <string.h>
@@ -201,12 +203,14 @@ static void dump(const MapJob *job) {
     }
     GPIOB->BRR=GPIO_PIN_3;
     add(MAP,micros()-job->at);
+    map_sent++;
 }
 static void status(void) {
     line("STATUS t=%u cell=%u ready=%u imu=%u errors=%u reject=%u rx=%u ore=%u drop=%u txerr=%u",
          HAL_GetTick(),sel.cell,sel.ready,link,errors,refused,rx,ore,dropped,txerr);
 }
 static void report(void) {
+    while (map_requests!=map_sent) vTaskDelay(1);
     extern unsigned idle_total(void);
     unsigned idle=idle_total();
     unsigned now=HAL_GetTick();
@@ -228,6 +232,7 @@ static void command(Request r) {
     else if (!strcmp(r.name,"MAP")) {
         MapJob job={grid,r.at};
         if (!xQueueSend(requests,&job,0)) line("ERR map_full");
+        else map_requests++;
     }
     else if (!strcmp(r.name,"TASKS") || !strcmp(r.name,"STACK")) report_tasks();
     else if (!strcmp(r.name,"STATS")) report();
@@ -283,7 +288,8 @@ static void commands(void *arg) {
     HAL_NVIC_EnableIRQ(USART2_IRQn);
     USART2->CR1|=USART_CR1_RXNEIE_RXFNEIE;
     GPIO_InitTypeDef echo={.Pin=GPIO_PIN_9,.Mode=GPIO_MODE_IT_RISING_FALLING,.Pull=GPIO_PULLDOWN};
-    HAL_NVIC_SetPriority(EXTI4_15_IRQn,2,0);
+    // Same priority as SysTick: do not sample between reload and HAL_IncTick.
+    HAL_NVIC_SetPriority(EXTI4_15_IRQn,3,0);
     HAL_GPIO_Init(GPIOA,&echo);
     unsigned seq=0,beat=start_t+5000;
     for (;;) {
