@@ -61,6 +61,14 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c \
 Core/Src/system_stm32c0xx.c  
 
+KERNEL = Middlewares/FreeRTOS
+PORT = $(KERNEL)/portable/GCC/ARM_CM0
+RATE ?= 1000
+EXP ?= 0
+C_SOURCES += $(KERNEL)/tasks.c $(KERNEL)/queue.c $(KERNEL)/list.c $(PORT)/port.c $(PORT)/portasm.c
+ifeq ($(EXP),6)
+C_SOURCES += $(KERNEL)/portable/MemMang/heap_4.c
+endif
 C_SOURCES += $(wildcard App/*.c Devices/*.c Platform/*.c)
 # ASM sources
 ASM_SOURCES =  \
@@ -127,7 +135,7 @@ C_INCLUDES =  \
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 
-CFLAGS += -fstack-usage -DREV=0x$(REV) -IApp -IDevices -IPlatform -Wextra $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
+CFLAGS += -I$(KERNEL)/include -I$(PORT) -DRATE=$(RATE) -DEXP=$(EXP) -fstack-usage -DREV=0x$(REV) -IApp -IDevices -IPlatform -Wextra $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 
 ifeq ($(DEBUG), 1)
 CFLAGS += -g -gdwarf-2
@@ -205,4 +213,10 @@ $(BUILD_DIR)/model.hex: $(BUILD_DIR)/$(TARGET).elf
 $(BUILD_DIR)/product.o: $(BUILD_DIR)/rev-$(REV)
 $(BUILD_DIR)/rev-$(REV): | $(BUILD_DIR)
 	rm -f $(BUILD_DIR)/rev-*
+	touch $@
+
+$(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=KernelTick
+$(OBJECTS): $(BUILD_DIR)/config-$(RATE)-$(EXP)
+$(BUILD_DIR)/config-$(RATE)-$(EXP): | $(BUILD_DIR)
+	rm -f $(BUILD_DIR)/config-*
 	touch $@

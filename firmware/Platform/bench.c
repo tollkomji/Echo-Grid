@@ -94,15 +94,3 @@ void trigger(void)
     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_8, GPIO_PIN_RESET);
 }
 
-Result ping(uint32_t *pulse, uint16_t *mm)
-{
-    trigger();
-    uint32_t sent = micros();
-    while (!(GPIOA->IDR & GPIO_PIN_9))
-        if (micros()-sent >= 30000) return TIMEOUT;
-    uint32_t edge = micros();
-    while (GPIOA->IDR & GPIO_PIN_9)
-        if (micros()-sent >= 30000) return TIMEOUT;
-    *pulse = micros()-edge;
-    return distance(*pulse,mm);
-}

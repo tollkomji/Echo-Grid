@@ -8,7 +8,7 @@ image:
 build: image
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware REV=$(shell git log -1 --pretty=format:%h --abbrev=8 -- firmware Makefile) all
+		make -j6 -C firmware $(if $(RATE),RATE=$(RATE)) $(if $(EXP),EXP=$(EXP)) REV=$(shell git log -1 --pretty=format:%h --abbrev=8 -- firmware Makefile) all
 
 clean:
 	$(MAKE) -C firmware clean
