@@ -90,7 +90,7 @@ static void flood(void *arg) {
     raw_line("FLOOD n=40 consumed=%u dropped=%u timed_send=%u wait_us=%u",n,lost,sent,dt);
     vTaskSuspend(NULL);
 }
-void diagnostic(void) {
+_Noreturn void diagnostic(void) {
     raw_line("TEST exp=%u",EXP);
     if (EXP==1 || EXP==2) {
         if (EXP==1) gate=xSemaphoreCreateMutexStatic(&gate_mem);
@@ -115,4 +115,6 @@ void diagnostic(void) {
         xTaskCreateStatic(flood,"Flood",320,0,2,a,tcbs);
     }
     vTaskStartScheduler();
+    os_fault(9911);
+    for (;;) {}
 }
