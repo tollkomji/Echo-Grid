@@ -288,8 +288,13 @@ static void commands(void *arg) {
     HAL_NVIC_EnableIRQ(USART2_IRQn);
     USART2->CR1|=USART_CR1_RXNEIE_RXFNEIE;
     GPIO_InitTypeDef echo={.Pin=GPIO_PIN_9,.Mode=GPIO_MODE_IT_RISING_FALLING,.Pull=GPIO_PULLDOWN};
-    // Same priority as SysTick: do not sample between reload and HAL_IncTick.
-    HAL_NVIC_SetPriority(EXTI4_15_IRQn,3,0);
+    // Local 16-bit differences suffice throughout the 30 ms echo window.
+    __HAL_RCC_TIM3_CLK_ENABLE();
+    TIM3->PSC=47;
+    TIM3->ARR=65535;
+    TIM3->EGR=TIM_EGR_UG;
+    TIM3->CR1=TIM_CR1_CEN;
+    HAL_NVIC_SetPriority(EXTI4_15_IRQn,2,0);
     HAL_GPIO_Init(GPIOA,&echo);
     unsigned seq=0,beat=start_t+5000;
     for (;;) {
