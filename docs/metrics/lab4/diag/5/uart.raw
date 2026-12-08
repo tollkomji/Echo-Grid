@@ -1,0 +1,10 @@
+BOOT EchoGrid git=1c06ca45 t=1
+RESTORE slot_plus1=0 id=0
+TEST exp=5
+STARVE elapsed=200068
+WINDOW name=Busy delta=0
+WINDOW name=Low delta=0
+WINDOW name=IDLE delta=0
+AFTER name=Busy us=307524
+AFTER name=IDLE us=7399
+AFTER name=Low us=2144

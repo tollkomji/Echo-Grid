@@ -1,0 +1,37 @@
+{
+  "mode": "late",
+  "valid": true,
+  "checks": {
+    "once": true,
+    "end": true,
+    "total": true,
+    "firmware": true,
+    "native": true,
+    "stats": true
+  },
+  "beats": 1,
+  "elapsed_mcu_ms": 0,
+  "first": [
+    [
+      1,
+      5098
+    ]
+  ],
+  "last": [
+    [
+      1,
+      5098
+    ]
+  ],
+  "end": [
+    "7440"
+  ],
+  "sha256": {
+    "model.hex": "8da09ea229c5ef821c1c0da80ce4fdb97a3ed5d124c7d653d5bff83a92c2a8d4",
+    "wokwi.vcd": "7657052743bffa71f1b5dd2e9e638cff6166635ba5f2df2b04f9a3239902f2f8",
+    "firmware.elf": "7098ecb44152332e23f4df9c4aa57284d501fd6a85a0dbb6445eeaa48bb1d5f2",
+    "uart.raw": "babe87b11837643d4d5d990bf343321cd87da5f439a3c5aa0ac31567cb02039f",
+    "firmware.hex": "a5037a719d0920393ae832b6309b8ee5f5cc80a29f1f80814a2d770cf1ef068a",
+    "input.jsonl": "29c7aeba8c71a85f1b384f791342d356cb2f087ad4db8e3e408c4bb0dee0e933"
+  }
+}

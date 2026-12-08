@@ -1,0 +1,5 @@
+BOOT EchoGrid git=1c06ca45 t=1
+RESTORE slot_plus1=0 id=0
+TEST exp=6
+HEAP bytes=256 request=1024
+FATAL n=9006 t=92

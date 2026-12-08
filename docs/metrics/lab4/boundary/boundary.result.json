@@ -1,0 +1,27 @@
+{
+  "mode": "boundary",
+  "valid": true,
+  "checks": {
+    "once": true,
+    "end": true,
+    "total": true,
+    "firmware": true,
+    "native": true,
+    "stats": true
+  },
+  "beats": 0,
+  "elapsed_mcu_ms": 0,
+  "first": [],
+  "last": [],
+  "end": [
+    "5199"
+  ],
+  "sha256": {
+    "model.hex": "8da09ea229c5ef821c1c0da80ce4fdb97a3ed5d124c7d653d5bff83a92c2a8d4",
+    "wokwi.vcd": "7e8b11baf330869eca87359ac015c5b4978ed6dc08505e925ab85b73ec5e27dd",
+    "firmware.elf": "7098ecb44152332e23f4df9c4aa57284d501fd6a85a0dbb6445eeaa48bb1d5f2",
+    "uart.raw": "85532310ad012e2e9050ce6179cd8ca891e909d457c72cf2fee8b57b0d15bd6e",
+    "firmware.hex": "a5037a719d0920393ae832b6309b8ee5f5cc80a29f1f80814a2d770cf1ef068a",
+    "input.jsonl": "a8ce2522d3e42047db39828f3e9413ba122f34fa8e51f10ef1301413b0d6910a"
+  }
+}

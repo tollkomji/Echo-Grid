@@ -1,0 +1,637 @@
+firmware.elf  :
+section               size        addr
+.isr_vector            192   134217728
+.text                21548   134217920
+.RamFunc                56   134239468
+.rodata               1136   134239524
+.ARM                     8   134240660
+.init_array              4   134240668
+.fini_array              4   134240672
+.data                   24   536870912
+.bss                  8408   536870936
+._user_heap_stack     2048   536879344
+.ARM.attributes         40           0
+.comment                51           0
+.debug_info         137645           0
+.debug_abbrev        19913           0
+.debug_loc           87328           0
+.debug_aranges        4600           0
+.debug_ranges         8352           0
+.debug_line          96169           0
+.debug_str           26246           0
+.debug_frame         12160           0
+Total               425932
+
+
+134222080 00000356 T HAL_RCC_ClockConfig
+134223184 00000360 T HAL_GPIO_Init
+134238380 00000376 T bench
+134223920 00000380 T UART_SetConfig
+536872244 00000400 b blocks
+134219624 00000406 T __udivmoddi4
+134235900 00000452 t read_inputs
+134227264 00000452 T xTaskCreateStatic
+134218996 00000460 T __divsi3
+536875536 00000464 b jobs
+134220200 00000508 T main
+536871496 00000512 b uxIdleTaskStack.2
+134225968 00000556 T HAL_ADC_ConfigChannel
+134225176 00000596 T HAL_ADC_Init
+134221348 00000660 T HAL_RCC_OscConfig
+536877644 00000896 b sense_stack
+536876180 00001024 b map_stack
+536874260 00001152 b flash_stack
+134237044 00001336 t commands
+536872644 00001600 b cmd_stack
+536871064 00000076 B hi2c1
+536870964 00000100 B axes
+536872064 00000100 b xIdleTaskTCB.3
+536875412 00000112 b grid
+536877208 00000112 b next_image
+536877332 00000128 b q
+536871140 00000144 B huart2
+536876008 00000160 b locks
+536871324 00000160 b pxReadyTasksLists
+536877460 00000160 b queues
+536878544 00000176 b stats
+536879088 00000256 b window
+536878776 00000288 b snapshot
+536872244 00000400 b blocks
+536875536 00000464 b jobs
+536871496 00000512 b uxIdleTaskStack.2
+536877644 00000896 b sense_stack
+536876180 00001024 b map_stack
+536874260 00001152 b flash_stack
+536872644 00001600 b cmd_stack
+  11822	      0	      0	  11822	   2e2e	stm32c0xx_hal_i2c.o
+   4239	      1	   6498	  10738	   29f2	product.o
+   8643	      0	      0	   8643	   21c3	stm32c0xx_hal_uart.o
+   6071	      4	   1528	   7603	   1db3	tasks.o
+   4156	      0	      0	   4156	   103c	stm32c0xx_hal_adc.o
+   2672	      0	      0	   2672	    a70	queue.o
+   1680	      0	      0	   1680	    690	stm32c0xx_hal_rcc.o
+   1508	      0	      0	   1508	    5e4	stm32c0xx_hal_dma.o
+    797	      0	    596	   1393	    571	schedule.o
+   1370	      0	      0	   1370	    55a	stm32c0xx_hal_uart_ex.o
+    634	      0	    320	    954	    3ba	main.o
+    928	      0	      0	    928	    3a0	stm32c0xx_hal_flash_ex.o
+    820	      0	      0	    820	    334	stm32c0xx_hal_rcc_ex.o
+    766	      0	      0	    766	    2fe	stm32c0xx_hal_exti.o
+    736	      0	      0	    736	    2e0	stm32c0xx_hal_gpio.o
+    680	      0	     24	    704	    2c0	stm32c0xx_hal_flash.o
+    624	      0	      1	    625	    271	bench.o
+    620	      0	      0	    620	    26c	grid.o
+    548	      8	      4	    560	    230	stm32c0xx_hal.o
+    550	      4	      0	    554	    22a	port.o
+Platform/product.c:285:13:commands	256	static
+Platform/product.c:91:13:emit	224	static
+Platform/product.c:261:13:send_maps	184	static
+App/grid.c:65:6:save	160	static
+App/grid.c:41:5:restore	160	static
+Platform/product.c:268:13:persist	144	static
+Platform/product.c:130:13:read_inputs	64	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2510:19:HAL_I2C_Mem_Read	64	static
+Core/Src/stm32c0xx_hal_msp.c:85:6:HAL_I2C_MspInit	64	static
+Core/Src/main.c:110:5:main	64	static
+Platform/schedule.c:64:6:report_tasks	56	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3607:19:HAL_I2C_Master_Seq_Receive_DMA	56	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3352:19:HAL_I2C_Master_Seq_Transmit_DMA	56	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3123:19:HAL_I2C_IsDeviceReady	56	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2980:19:HAL_I2C_Mem_Read_DMA	56	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2833:19:HAL_I2C_Mem_Write_DMA	56	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2741:19:HAL_I2C_Mem_Read_IT	56	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2647:19:HAL_I2C_Mem_Write_IT	56	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2373:19:HAL_I2C_Mem_Write	56	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1497:19:HAL_I2C_Slave_Receive	56	static
+Core/Src/main.c:160:6:SystemClock_Config	56	static
+Platform/product.c:208:13:status	48	static
+Middlewares/FreeRTOS/tasks.c:1309:18:xTaskCreateStatic	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1229:19:HAL_UART_Receive	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1124:19:HAL_UART_Transmit	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:785:6:HAL_RCC_MCOConfig	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2016:19:HAL_I2C_Master_Receive_DMA	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1869:19:HAL_I2C_Master_Transmit_DMA	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1354:19:HAL_I2C_Slave_Transmit	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1236:19:HAL_I2C_Master_Receive	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1117:19:HAL_I2C_Master_Transmit	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:170:6:HAL_GPIO_Init	48	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2200:19:HAL_ADC_ConfigChannel	48	static
+Platform/product.c:66:6:USART2_IRQHandler	40	static
+Platform/echo.c:21:8:ping	40	static
+Platform/bench.c:68:15:convert	40	static
+Platform/bench.c:30:8:imu_io	40	static
+Middlewares/FreeRTOS/tasks.c:3665:6:vTaskStartScheduler	40	static
+Middlewares/FreeRTOS/queue.c:939:12:xQueueGenericSend	40	static
+Middlewares/FreeRTOS/queue.c:376:19:xQueueGenericCreateStatic	40	static
+Middlewares/FreeRTOS/queue.c:2035:12:xQueueReceiveFromISR	40	static
+Middlewares/FreeRTOS/queue.c:1877:12:xQueuePeek	40	static
+Middlewares/FreeRTOS/queue.c:1652:12:xQueueSemaphoreTake	40	static
+Middlewares/FreeRTOS/queue.c:1502:12:xQueueReceive	40	static
+Middlewares/FreeRTOS/queue.c:1157:12:xQueueGenericSendFromISR	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:716:19:HAL_UARTEx_ReceiveToIdle	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:425:19:HAL_UARTEx_StopModeWakeUpSourceConfig	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4458:13:UART_RxISR_16BIT_FIFOEN	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4310:13:UART_RxISR_8BIT_FIFOEN	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:92:19:HAL_RCCEx_PeriphCLKConfig	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:434:6:HAL_RCCEx_EnableLSCO	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6545:26:I2C_IsErrorOccurred	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4146:19:HAL_I2C_Slave_Seq_Receive_DMA	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4050:19:HAL_I2C_Slave_Seq_Receive_IT	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3869:19:HAL_I2C_Slave_Seq_Transmit_DMA	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3773:19:HAL_I2C_Slave_Seq_Transmit_IT	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3520:19:HAL_I2C_Master_Seq_Receive_IT	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3265:19:HAL_I2C_Master_Seq_Transmit_IT	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1698:19:HAL_I2C_Master_Receive_IT	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1627:19:HAL_I2C_Master_Transmit_IT	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:298:6:HAL_GPIO_DeInit	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:593:19:HAL_DMA_PollForTransfer	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:105:19:HAL_ADCEx_Calibration_Start	40	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:387:19:HAL_ADC_Init	40	static
+Devices/instruments.c:3:8:wake	40	static
+Core/Src/stm32c0xx_hal_msp.c:162:6:HAL_UART_MspInit	40	static
+Platform/schedule.c:75:10:idle_total	32	static
+Middlewares/FreeRTOS/tasks.c:8415:13:prvAddCurrentTaskToDelayedList	32	static
+Middlewares/FreeRTOS/tasks.c:8118:10:vTaskGenericNotifyGiveFromISR	32	static
+Middlewares/FreeRTOS/tasks.c:7952:16:xTaskGenericNotifyFromISR	32	static
+Middlewares/FreeRTOS/tasks.c:7832:16:xTaskGenericNotify	32	static
+Middlewares/FreeRTOS/tasks.c:7717:16:xTaskGenericNotifyWait	32	static
+Middlewares/FreeRTOS/tasks.c:7614:14:ulTaskGenericNotifyTake	32	static
+Middlewares/FreeRTOS/tasks.c:6268:24:prvListTasksWithinSingleList	32	static
+Middlewares/FreeRTOS/tasks.c:4670:12:xTaskIncrementTick	32	static
+Middlewares/FreeRTOS/tasks.c:4385:17:uxTaskGetSystemState	32	static
+Middlewares/FreeRTOS/tasks.c:3414:16:xTaskResumeFromISR	32	static
+Middlewares/FreeRTOS/tasks.c:2485:16:eTaskGetState	32	static
+Middlewares/FreeRTOS/queue.c:1329:12:xQueueGiveFromISR	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:166:19:HAL_RS485Ex_Init	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3506:19:UART_Start_Receive_DMA	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3366:19:UART_WaitOnFlagUntilTimeout	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2326:6:HAL_UART_IRQHandler	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1477:19:HAL_UART_Transmit_DMA	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:589:19:HAL_RCC_ClockConfig	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5784:13:I2C_ITSlaveCplt	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5419:13:I2C_ITAddrCplt.constprop	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5370:26:I2C_RequestMemoryRead	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5315:26:I2C_RequestMemoryWrite	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5170:26:I2C_Slave_ISR_DMA	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4889:26:I2C_Slave_ISR_IT	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4743:26:I2C_Master_ISR_IT	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4380:19:HAL_I2C_Master_Abort_IT	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2265:19:HAL_I2C_Slave_Receive_DMA	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2161:19:HAL_I2C_Slave_Transmit_DMA	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:139:19:HAL_FLASHEx_Erase	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:222:19:HAL_FLASH_Program_IT	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:161:19:HAL_FLASH_Program	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:352:19:HAL_EXTI_ClearConfigLine	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:136:19:HAL_EXTI_SetConfigLine	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:393:19:HAL_DMA_Start_IT	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:346:19:HAL_DMA_Start	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2733:19:ADC_Enable	32	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2400:19:HAL_ADC_AnalogWDGConfig	32	static
+Devices/instruments.c:22:8:sample	32	static
+App/selection.c:3:6:select_cell	32	static
+Platform/product.c:34:13:erase	24	static
+Platform/product.c:324:6:bench	24	static
+Platform/product.c:249:13:sampler	24	static
+Platform/bench.c:9:10:micros	24	static
+Platform/bench.c:19:15:wait_i2c	24	static
+Middlewares/FreeRTOS/tasks.c:6580:16:xTaskPriorityInherit	24	static
+Middlewares/FreeRTOS/tasks.c:5434:6:vTaskRemoveFromUnorderedEventList	24	static
+Middlewares/FreeRTOS/tasks.c:5341:12:xTaskRemoveFromEventList	24	static
+Middlewares/FreeRTOS/tasks.c:5056:10:vTaskSwitchContext	24	static
+Middlewares/FreeRTOS/tasks.c:3956:12:xTaskResumeAll	24	static
+Middlewares/FreeRTOS/tasks.c:3353:10:vTaskResume	24	static
+Middlewares/FreeRTOS/tasks.c:3121:10:vTaskSuspend	24	static
+Middlewares/FreeRTOS/queue.c:303:12:xQueueGenericReset	24	static
+Middlewares/FreeRTOS/queue.c:2390:19:prvCopyDataToQueue	24	static
+Middlewares/FreeRTOS/queue.c:2135:12:xQueuePeekFromISR	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:654:19:HAL_UARTEx_SetRxFifoThreshold	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:605:19:HAL_UARTEx_SetTxFifoThreshold	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:1027:13:UARTEx_SetNbDataToProcess	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:548:19:HAL_MultiProcessor_Init	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4231:13:UART_RxISR_16BIT	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4154:13:UART_RxISR_8BIT	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3314:19:UART_CheckIdleState	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:284:19:HAL_RCC_OscConfig	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:308:6:HAL_I2CEx_EnableFastModePlus	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6472:26:I2C_WaitOnRXNEFlagUntilTimeout	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6437:26:I2C_WaitOnSTOPFlagUntilTimeout	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6399:26:I2C_WaitOnTXISFlagUntilTimeout	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6368:26:I2C_WaitOnFlagUntilTimeout	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5641:13:I2C_ITMasterCplt	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5030:26:I2C_Master_ISR_DMA	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1817:19:HAL_I2C_Slave_Receive_IT	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1767:19:HAL_I2C_Slave_Transmit_IT	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:270:19:HAL_FLASHEx_OBProgram	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:206:19:HAL_FLASHEx_Erase_IT	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:580:19:FLASH_WaitForLastOperation	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:725:6:HAL_DMA_IRQHandler	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:528:19:HAL_DMA_Abort_IT	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:242:19:HAL_DMA_DeInit	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1893:6:HAL_ADC_IRQHandler	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1694:19:HAL_ADC_Start_DMA	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1423:19:HAL_ADC_PollForEvent	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1296:19:HAL_ADC_PollForConversion	24	static
+App/grid.c:4:9:describe	24	static
+App/grid.c:14:6:accept	24	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3430:19:UART_Start_Receive_IT	20	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2963:19:HAL_HalfDuplex_EnableReceiver	20	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2940:19:HAL_HalfDuplex_EnableTransmitter	20	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1615:19:HAL_UART_DMAPause	20	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1331:19:HAL_UART_Transmit_IT	20	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:96:19:HAL_I2CEx_ConfigAnalogFilter	20	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:140:19:HAL_I2CEx_ConfigDigitalFilter	20	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:258:19:HAL_EXTI_GetConfigLine	20	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:987:13:DMA_SetConfig	20	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:467:19:HAL_DMA_Abort	20	static
+Platform/schedule.c:59:6:measure_delay	16	static
+Platform/schedule.c:54:6:os_trace	16	static
+Platform/schedule.c:47:6:switched	16	static
+Platform/schedule.c:17:6:clock_tick	16	static
+Platform/product.c:124:6:line	16	static
+Platform/product.c:115:6:raw_line	16	static
+Platform/echo.c:5:6:echo_irq	16	static
+Platform/bench.c:80:8:joystick	16	static
+Middlewares/FreeRTOS/tasks.c:8272:14:ulTaskGenericNotifyValueClear	16	static
+Middlewares/FreeRTOS/tasks.c:8234:16:xTaskGenericNotifyStateClear	16	static
+Middlewares/FreeRTOS/tasks.c:6777:10:vTaskPriorityDisinheritAfterTimeout	16	static
+Middlewares/FreeRTOS/tasks.c:6683:16:xTaskPriorityDisinherit	16	static
+Middlewares/FreeRTOS/tasks.c:6121:10:vTaskGetInfo	16	static
+Middlewares/FreeRTOS/tasks.c:5534:12:xTaskCheckForTimeOut	16	static
+Middlewares/FreeRTOS/tasks.c:5272:6:vTaskPlaceOnUnorderedEventList	16	static
+Middlewares/FreeRTOS/tasks.c:5243:6:vTaskPlaceOnEventList	16	static
+Middlewares/FreeRTOS/tasks.c:4479:18:xTaskGetIdleTaskHandleForCore	16	static
+Middlewares/FreeRTOS/tasks.c:4331:16:xTaskGetStaticBuffers	16	static
+Middlewares/FreeRTOS/tasks.c:2343:16:xTaskDelayUntil	16	static
+Middlewares/FreeRTOS/queue.c:815:16:xQueueTakeMutexRecursive	16	static
+Middlewares/FreeRTOS/queue.c:756:16:xQueueGiveMutexRecursive	16	static
+Middlewares/FreeRTOS/queue.c:664:19:xQueueCreateMutexStatic	16	static
+Middlewares/FreeRTOS/queue.c:446:16:xQueueGenericGetStaticBuffers	16	static
+Middlewares/FreeRTOS/queue.c:2494:13:prvUnlockQueue	16	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:643:13:prvTaskExitError	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:935:19:HAL_UARTEx_ReceiveToIdle_DMA	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:857:19:HAL_UARTEx_ReceiveToIdle_IT	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:559:19:HAL_UARTEx_DisableFifoMode	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:518:19:HAL_UARTEx_EnableFifoMode	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:387:19:HAL_MultiProcessorEx_AddressLength_Set	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:622:19:HAL_UART_DeInit	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:451:19:HAL_LIN_Init	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4088:13:UART_TxISR_16BIT_FIFOEN	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4048:13:UART_TxISR_8BIT_FIFOEN	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:378:19:HAL_HalfDuplex_Init	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3751:13:UART_DMAError	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3660:13:UART_DMAReceiveCplt	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3608:13:UART_DMATransmitCplt	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3094:19:UART_SetConfig	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:305:19:HAL_UART_Init	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2910:19:HAL_MultiProcessor_DisableMuteMode	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2890:19:HAL_MultiProcessor_EnableMuteMode	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2233:19:HAL_UART_AbortReceive_IT	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2142:19:HAL_UART_AbortTransmit_IT	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1989:19:HAL_UART_Abort_IT	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1921:19:HAL_UART_AbortReceive	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1862:19:HAL_UART_AbortTransmit	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1759:19:HAL_UART_Abort	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1684:19:HAL_UART_DMAStop	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1569:19:HAL_UART_Receive_DMA	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1421:19:HAL_UART_Receive_IT	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:196:19:HAL_RCC_DeInit	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:331:6:HAL_I2CEx_DisableFastModePlus	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:247:19:HAL_I2CEx_DisableWakeUp	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:208:19:HAL_I2CEx_EnableWakeUp	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:634:19:HAL_I2C_DeInit	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5994:13:I2C_ITError	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5514:13:I2C_ITMasterSeqCplt	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:524:19:HAL_I2C_Init	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4461:6:HAL_I2C_ER_IRQHandler	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4347:19:HAL_I2C_DisableListen_IT	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:491:6:HAL_GPIO_EXTI_IRQHandler	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:279:6:HAL_FLASH_IRQHandler	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:495:6:HAL_EXTI_IRQHandler	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:239:6:HAL_DMAEx_MUX_IRQHandler	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:151:19:HAL_DMA_Init	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:241:19:HAL_ADCEx_Calibration_SetValue	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:759:19:HAL_ADC_DeInit	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2820:19:ADC_Disable	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2683:19:ADC_ConversionStop	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1792:19:HAL_ADC_Stop_DMA	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1644:19:HAL_ADC_Stop_IT	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1550:19:HAL_ADC_Start_IT	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1242:19:HAL_ADC_Stop	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1172:19:HAL_ADC_Start	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:372:13:HAL_Delay	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:332:19:HAL_SetTickFreq	16	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:236:26:HAL_InitTick	16	static
+Core/Src/syscalls.c:80:27:_write	16	static
+Core/Src/syscalls.c:67:27:_read	16	static
+Core/Src/main.c:94:5:__io_putchar	16	static
+App/grid.c:30:17:checksum	16	static
+Middlewares/FreeRTOS/list.c:139:6:vListInsert	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987:13:UART_TxISR_8BIT.part.0	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3582:13:UART_EndRxTransfer	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3566:13:UART_EndTxTransfer	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3240:6:UART_AdvFeatureConfig	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2859:19:HAL_UART_DisableReceiverTimeout	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2828:19:HAL_UART_EnableReceiverTimeout	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1649:19:HAL_UART_DMAResume	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1005:6:HAL_RCC_GetClockConfig	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6689:13:I2C_TransferConfig	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:373:6:HAL_FLASHEx_OBGetConfig	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:653:24:FLASH_Program_Fast	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:94:19:HAL_DMAEx_ConfigMuxSync	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:871:19:HAL_DMA_UnRegisterCallback	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:819:19:HAL_DMA_RegisterCallback	12	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:132:6:HAL_NVIC_SetPriority	12	static
+Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h:3670:22:LL_ADC_SetAnalogWDMonitChannels	12	static
+Devices/instruments.c:35:6:still	12	static
+Platform/schedule.c:39:6:vApplicationMallocFailedHook	8	static
+Platform/schedule.c:35:6:vApplicationStackOverflowHook	8	static
+Platform/schedule.c:30:6:os_fault	8	static
+Platform/product.c:42:13:program	8	static
+Platform/product.c:119:13:acquire	8	static
+Platform/bench.c:89:6:trigger	8	static
+Middlewares/FreeRTOS/tasks.c:8379:33:ulTaskGetIdleRunTimePercent	8	static
+Middlewares/FreeRTOS/tasks.c:8324:33:ulTaskGetRunTimePercent	8	static
+Middlewares/FreeRTOS/tasks.c:5748:8:prvIdleTask	8	static
+Middlewares/FreeRTOS/tasks.c:5506:6:vTaskSetTimeOutState	8	static
+Middlewares/FreeRTOS/tasks.c:4546:12:xTaskCatchUpTicks	8	static
+Middlewares/FreeRTOS/tasks.c:4465:22:xTaskGetIdleTaskHandle	8	static
+Middlewares/FreeRTOS/tasks.c:4172:8:pcTaskGetName	8	static
+Middlewares/FreeRTOS/tasks.c:3768:6:vTaskEndScheduler	8	static
+Middlewares/FreeRTOS/tasks.c:3283:23:prvTaskIsTaskSuspended	8	static
+Middlewares/FreeRTOS/tasks.c:2435:10:vTaskDelay	8	static
+Middlewares/FreeRTOS/queue.c:2680:12:xQueueIsQueueFullFromISR	8	static
+Middlewares/FreeRTOS/queue.c:2635:12:xQueueIsQueueEmptyFromISR	8	static
+Middlewares/FreeRTOS/queue.c:2614:19:prvIsQueueEmpty	8	static
+Middlewares/FreeRTOS/queue.c:2473:13:prvCopyDataFromQueue	8	static
+Middlewares/FreeRTOS/queue.c:2254:6:vQueueDelete	8	static
+Middlewares/FreeRTOS/queue.c:2238:13:uxQueueMessagesWaitingFromISR	8	static
+Middlewares/FreeRTOS/queue.c:2217:13:uxQueueSpacesAvailable	8	static
+Middlewares/FreeRTOS/queue.c:2197:13:uxQueueMessagesWaiting	8	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:840:6:vPortSVCHandler_C	8	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:814:6:KernelTick	8	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:801:6:vPortExitCritical	8	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:1345:6:vPortEndScheduler	8	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:1265:12:xPortStartScheduler	8	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:1200:19:pxPortInitialiseStack	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:499:19:HAL_UARTEx_DisableStopMode	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:480:19:HAL_UARTEx_EnableStopMode	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4016:13:UART_TxISR_16BIT	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987:13:UART_TxISR_8BIT	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3954:13:UART_DMARxOnlyAbortCallback	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3921:13:UART_DMATxOnlyAbortCallback	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3869:13:UART_DMARxAbortCallback	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3814:13:UART_DMATxAbortCallback	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3791:13:UART_DMAAbortOnError	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3717:13:UART_DMARxHalfCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3642:13:UART_DMATxHalfCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2987:19:HAL_LIN_SendBreak	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:265:10:HAL_RCCEx_GetPeriphCLKFreq	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:935:6:HAL_RCC_GetOscConfig	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1075:6:HAL_RCC_NMI_IRQHandler	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6787:13:I2C_Disable_IRQ	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6716:13:I2C_Enable_IRQ	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6339:13:I2C_DMAAbort	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6321:13:I2C_DMAError	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6293:13:I2C_DMASlaveReceiveCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6243:13:I2C_DMAMasterReceiveCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6215:13:I2C_DMASlaveTransmitCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6165:13:I2C_DMAMasterTransmitCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6106:13:I2C_TreatErrorCallback	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5943:13:I2C_ITListenCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5567:13:I2C_ITSlaveSeqCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4442:6:HAL_I2C_EV_IRQHandler	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4323:19:HAL_I2C_EnableListen_IT	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:459:19:HAL_GPIO_LockPin	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:593:6:HAL_EXTI_ClearPending	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:549:10:HAL_EXTI_GetPending	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:144:19:HAL_DMAEx_ConfigMuxRequestGenerator	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:1030:13:DMA_CalcDMAMUXChannelBaseAndMask	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:368:6:HAL_MPU_ConfigRegion	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:309:6:HAL_SYSTICK_IRQHandler	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2974:13:ADC_DMAError	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2956:13:ADC_DMAHalfConvCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2878:13:ADC_DMAConvCplt	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:176:19:HAL_DeInit	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:139:19:HAL_Init	8	static
+Devices/instruments.c:47:8:distance	8	static
+Core/Src/sysmem.c:53:7:_sbrk	8	static
+Core/Src/syscalls.c:61:6:_exit	8	static
+Core/Src/syscalls.c:53:5:_kill	8	static
+Core/Src/syscalls.c:169:5:_execve	8	static
+Core/Src/syscalls.c:163:5:_fork	8	static
+Core/Src/syscalls.c:155:5:_link	8	static
+Core/Src/syscalls.c:135:5:_unlink	8	static
+Core/Src/syscalls.c:128:5:_wait	8	static
+Core/Src/stm32c0xx_it.c:99:6:SysTick_Handler	8	static
+Core/Src/stm32c0xx_it.c:121:6:EXTI4_15_IRQHandler	8	static
+Core/Src/stm32c0xx_hal_msp.c:63:6:HAL_MspInit	8	static
+Core/Src/stm32c0xx_hal_msp.c:198:6:HAL_UART_MspDeInit	8	static
+Core/Src/stm32c0xx_hal_msp.c:131:6:HAL_I2C_MspDeInit	8	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:284:19:HAL_PWREx_DisableGPIOPullDown	4	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:228:19:HAL_PWREx_EnableGPIOPullDown	4	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:171:19:HAL_PWREx_DisableGPIOPullUp	4	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:115:19:HAL_PWREx_EnableGPIOPullUp	4	static
+Platform/schedule.c:46:6:switch_begin	0	static
+Platform/schedule.c:15:6:vApplicationTickHook	0	static
+Platform/schedule.c:11:6:vPortSetupTimerInterrupt	0	static
+Platform/product.c:56:13:add	0	static
+Platform/product.c:22:6:paint	0	static
+Middlewares/FreeRTOS/tasks.c:8645:6:vTaskResetState	0	static
+Middlewares/FreeRTOS/tasks.c:8625:10:vApplicationGetTimerTaskMemory	0	static
+Middlewares/FreeRTOS/tasks.c:8584:10:vApplicationGetIdleTaskMemory	0	static
+Middlewares/FreeRTOS/tasks.c:8357:33:ulTaskGetIdleRunTimeCounter	0	static
+Middlewares/FreeRTOS/tasks.c:8306:33:ulTaskGetRunTimeCounter	0	static
+Middlewares/FreeRTOS/tasks.c:7589:18:pvTaskIncrementMutexHeldCount	0	static
+Middlewares/FreeRTOS/tasks.c:7569:12:uxTaskResetEventItemValue	0	static
+Middlewares/FreeRTOS/tasks.c:6515:18:xTaskGetCurrentTaskHandleForCore	0	static
+Middlewares/FreeRTOS/tasks.c:6480:22:xTaskGetCurrentTaskHandle	0	static
+Middlewares/FreeRTOS/tasks.c:6456:13:prvResetNextTaskUnblockTime	0	static
+Middlewares/FreeRTOS/tasks.c:6371:17:uxTaskGetStackHighWaterMark	0	static
+Middlewares/FreeRTOS/tasks.c:5643:10:vTaskSetTaskNumber	0	static
+Middlewares/FreeRTOS/tasks.c:5616:17:uxTaskGetTaskNumber	0	static
+Middlewares/FreeRTOS/tasks.c:5603:6:vTaskMissedYield	0	static
+Middlewares/FreeRTOS/tasks.c:5522:6:vTaskInternalSetTimeOutState	0	static
+Middlewares/FreeRTOS/tasks.c:4160:13:uxTaskGetNumberOfTasks	0	static
+Middlewares/FreeRTOS/tasks.c:4125:12:xTaskGetTickCountFromISR	0	static
+Middlewares/FreeRTOS/tasks.c:4106:12:xTaskGetTickCount	0	static
+Middlewares/FreeRTOS/tasks.c:3811:6:vTaskSuspendAll	0	static
+Middlewares/FreeRTOS/queue.c:2353:13:uxQueueGetQueueLength	0	static
+Middlewares/FreeRTOS/queue.c:2343:13:uxQueueGetQueueItemSize	0	static
+Middlewares/FreeRTOS/queue.c:2331:13:ucQueueGetQueueType	0	static
+Middlewares/FreeRTOS/queue.c:2316:10:vQueueSetQueueNumber	0	static
+Middlewares/FreeRTOS/queue.c:2302:17:uxQueueGetQueueNumber	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:497:10:SVC_Handler	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:392:10:PendSV_Handler	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:258:6:vClearInterruptMask	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:243:10:ulSetInterruptMask	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:222:6:vStartFirstTask	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:205:6:vResetPrivilege	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:188:6:vRaisePrivilege	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:165:12:xIsPrivileged	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:138:10:vRestoreContextOfFirstTask	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:788:6:vPortEnterCritical	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:775:6:vPortYield	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:614:32:vPortSetupTimerInterrupt	0	static
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:1545:12:xPortIsInsideInterrupt	0	static
+Middlewares/FreeRTOS/list.c:89:6:vListInitialiseItem	0	static
+Middlewares/FreeRTOS/list.c:49:6:vListInitialise	0	static
+Middlewares/FreeRTOS/list.c:215:13:uxListRemove	0	static
+Middlewares/FreeRTOS/list.c:105:6:vListInsertEnd	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:302:13:HAL_UARTEx_TxFifoEmptyCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:287:13:HAL_UARTEx_RxFifoFullCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:272:13:HAL_UARTEx_WakeupCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:683:13:HAL_UART_MspDeInit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:668:13:HAL_UART_MspInit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3048:10:HAL_UART_GetError	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3032:23:HAL_UART_GetState	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2930:6:HAL_MultiProcessor_EnterMuteMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2816:6:HAL_UART_ReceiverTimeout_Config	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2768:13:HAL_UARTEx_RxEventCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2751:13:HAL_UART_AbortReceiveCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2736:13:HAL_UART_AbortTransmitCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2721:13:HAL_UART_AbortCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2706:13:HAL_UART_ErrorCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2691:13:HAL_UART_RxHalfCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2676:13:HAL_UART_RxCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2661:13:HAL_UART_TxHalfCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2646:13:HAL_UART_TxCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:459:6:HAL_RCCEx_DisableLSCO	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:227:6:HAL_RCCEx_GetPeriphCLKConfig	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:922:10:HAL_RCC_GetPCLK1Freq	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:911:10:HAL_RCC_GetHCLKFreq	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:867:10:HAL_RCC_GetSysClockFreq	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1112:13:HAL_RCC_LSECSSCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1101:13:HAL_RCC_CSSCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1065:6:HAL_RCC_DisableLSECSS	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1054:6:HAL_RCC_EnableLSECSS	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1038:6:HAL_RCC_EnableCSS	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:90:6:HAL_PWREx_DisableInternalWakeUpLine	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:80:6:HAL_PWREx_EnableInternalWakeUpLine	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:463:10:HAL_PWREx_BKUPRead	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:442:6:HAL_PWREx_BKUPWrite	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:398:6:HAL_PWREx_EnterSHUTDOWNMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:373:6:HAL_PWREx_DisableFlashPowerDown	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:357:6:HAL_PWREx_EnableFlashPowerDown	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:343:6:HAL_PWREx_DisablePullUpPullDownConfig	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:332:6:HAL_PWREx_EnablePullUpPullDownConfig	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:73:6:HAL_PWR_DeInit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:412:6:HAL_PWR_DisableSEVOnPend	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:399:6:HAL_PWR_EnableSEVOnPend	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:385:6:HAL_PWR_DisableSleepOnExit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:371:6:HAL_PWR_EnableSleepOnExit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:344:6:HAL_PWR_EnterSTANDBYMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:300:6:HAL_PWR_EnterSTOPMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:251:6:HAL_PWR_EnterSLEEPMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:226:6:HAL_PWR_DisableWakeUpPin	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:205:6:HAL_PWR_EnableWakeUpPin	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:696:13:HAL_I2C_MspDeInit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6850:13:I2C_ConvertOtherXferOptions	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:680:13:HAL_I2C_MspInit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6144:13:I2C_Flush_TXDR	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4718:10:HAL_I2C_GetError	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4707:21:HAL_I2C_GetMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4695:22:HAL_I2C_GetState	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4660:13:HAL_I2C_AbortCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4644:13:HAL_I2C_ErrorCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4628:13:HAL_I2C_MemRxCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4612:13:HAL_I2C_MemTxCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4596:13:HAL_I2C_ListenCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4578:13:HAL_I2C_AddrCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4560:13:HAL_I2C_SlaveRxCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4544:13:HAL_I2C_SlaveTxCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4529:13:HAL_I2C_MasterRxCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4513:13:HAL_I2C_MasterTxCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:527:13:HAL_GPIO_EXTI_Falling_Callback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:512:13:HAL_GPIO_EXTI_Rising_Callback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:434:6:HAL_GPIO_TogglePin	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:412:6:HAL_GPIO_WritePin	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:378:15:HAL_GPIO_ReadPin	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:509:6:FLASH_FlushCaches	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:491:6:FLASH_PageErase	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:456:6:HAL_FLASHEx_EnableSecMemProtection	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:437:6:HAL_FLASHEx_ForceFlashEmpty	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:423:10:HAL_FLASHEx_FlashEmptyCheck	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:412:6:HAL_FLASHEx_DisableDebugger	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:401:6:HAL_FLASHEx_EnableDebugger	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:556:10:HAL_FLASH_GetError	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:513:19:HAL_FLASH_OB_Launch	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:493:19:HAL_FLASH_OB_Lock	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:469:19:HAL_FLASH_OB_Unlock	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:449:19:HAL_FLASH_Lock	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:425:19:HAL_FLASH_Unlock	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:392:13:HAL_FLASH_OperationErrorCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:374:13:HAL_FLASH_EndOfOperationCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:629:6:HAL_EXTI_GenerateSWI	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:454:19:HAL_EXTI_GetHandle	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:418:19:HAL_EXTI_RegisterCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:211:19:HAL_DMAEx_DisableMuxRequestGenerator	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:183:19:HAL_DMAEx_EnableMuxRequestGenerator	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:961:10:HAL_DMA_GetError	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:949:22:HAL_DMA_GetState	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:352:6:HAL_MPU_Disable	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:337:6:HAL_MPU_Enable	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:318:13:HAL_SYSTICK_Callback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:291:6:HAL_SYSTICK_CLKSourceConfig	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:274:6:HAL_NVIC_ClearPendingIRQ	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:257:10:HAL_NVIC_GetPendingIRQ	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:238:6:HAL_NVIC_SetPendingIRQ	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:224:10:HAL_NVIC_GetPriority	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:192:10:HAL_SYSTICK_Config	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:179:6:HAL_NVIC_SystemReset	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:166:6:HAL_NVIC_DisableIRQ	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:149:6:HAL_NVIC_EnableIRQ	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:356:19:HAL_ADCEx_DisableVoltageRegulator	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:333:13:HAL_ADCEx_ChannelConfigReadyCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:318:13:HAL_ADCEx_EndOfSamplingCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:302:13:HAL_ADCEx_LevelOutOfWindow3Callback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:287:13:HAL_ADCEx_LevelOutOfWindow2Callback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:225:10:HAL_ADCEx_Calibration_GetValue	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:905:13:HAL_ADC_MspDeInit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:888:13:HAL_ADC_MspInit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2656:10:HAL_ADC_GetError	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2642:10:HAL_ADC_GetState	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2154:13:HAL_ADC_ErrorCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2132:13:HAL_ADC_LevelOutOfWindowCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2117:13:HAL_ADC_ConvHalfCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2102:13:HAL_ADC_ConvCpltCallback	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1876:10:HAL_ADC_GetValue	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:613:10:HAL_SYSCFG_GetPinBinding	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:602:6:HAL_SYSCFG_SetPinBinding	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:589:6:HAL_SYSCFG_DisableRemap	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:574:6:HAL_SYSCFG_EnableRemap	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:561:6:HAL_SYSCFG_DisableIOAnalogSwitchBooster	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:552:6:HAL_SYSCFG_EnableIOAnalogSwitchBooster	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:524:6:HAL_DBGMCU_DisableDBGStandbyMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:515:6:HAL_DBGMCU_EnableDBGStandbyMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:506:6:HAL_DBGMCU_DisableDBGStopMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:497:6:HAL_DBGMCU_EnableDBGStopMode	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:469:10:HAL_GetUIDw2	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:460:10:HAL_GetUIDw1	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:451:10:HAL_GetUIDw0	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:442:10:HAL_GetDEVID	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:433:10:HAL_GetREVID	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:424:10:HAL_GetHalVersion	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:414:13:HAL_ResumeTick	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:398:13:HAL_SuspendTick	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:356:10:HAL_GetTickFreq	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:323:10:HAL_GetTickPrio	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:314:17:HAL_GetTick	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:303:13:HAL_IncTick	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:213:13:HAL_MspDeInit	0	static
+Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:202:13:HAL_MspInit	0	static
+Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h:4430:26:LL_ADC_REG_IsConversionOngoing	0	static
+Devices/instruments.c:58:9:band	0	static
+Core/Src/system_stm32c0xx.c:184:6:SystemCoreClockUpdate	0	static
+Core/Src/system_stm32c0xx.c:136:6:SystemInit	0	static
+Core/Src/syscalls.c:99:5:_fstat	0	static
+Core/Src/syscalls.c:92:5:_close	0	static
+Core/Src/syscalls.c:48:5:_getpid	0	static
+Core/Src/syscalls.c:44:6:initialise_monitor_handles	0	static
+Core/Src/syscalls.c:148:5:_stat	0	static
+Core/Src/syscalls.c:142:5:_times	0	static
+Core/Src/syscalls.c:120:5:_open	0	static
+Core/Src/syscalls.c:112:5:_lseek	0	static
+Core/Src/syscalls.c:106:5:_isatty	0	static
+Core/Src/stm32c0xx_it.c:84:6:HardFault_Handler	0	static
+Core/Src/stm32c0xx_it.c:69:6:NMI_Handler	0	static
+Core/Src/main.c:325:6:Error_Handler	0	static

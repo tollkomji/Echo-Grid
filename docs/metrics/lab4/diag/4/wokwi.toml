@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = 'firmware/build/diag4/model.hex'
+elf = 'firmware/build/diag4/firmware.elf'
+rfc2217ServerPort = 49731

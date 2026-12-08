@@ -1,0 +1,4 @@
+BOOT EchoGrid git=1c06ca45 t=1
+RESTORE slot_plus1=0 id=0
+TEST exp=4
+RESUME guard=beba0013 pad=beba005f
