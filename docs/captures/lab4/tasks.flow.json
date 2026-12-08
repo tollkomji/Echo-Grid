@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "language": "pseudocode",
+  "code": "PROTOCOL EchoGrid\nACTOR irq \"USART2 IRQ\\nLF і черга рядків\" LAYER 0\nACTOR ext \"EXTI9\\nФронти ECHO\" LAYER 0\nACTOR inputs \"4 · Inputs\\nКожні 20 мс\" LAYER 0\nACTOR command \"3 · Command\\nЗапит і стан карти\" LAYER 1\nACTOR bus \"ADC та MPU\" LAYER 1\nACTOR storage \"2 · Store\\nCRC і Flash\" LAYER 2\nACTOR map \"1 · Map\\nCSV\" LAYER 2\nACTOR port \"UART2\" LAYER 3\nMESSAGE lf irq -> command \"notify 0\" STYLE solid\nMESSAGE echo ext -> command \"notify 2\" STYLE solid\nMESSAGE inputLock inputs -> bus \"м’ютекс\" STYLE solid\nMESSAGE cmdLock command -> bus \"м’ютекс\" STYLE solid\nMESSAGE write command -> storage \"1 знімок\" STYLE solid\nMESSAGE done storage -> command \"notify 1\" STYLE dashed\nMESSAGE enqueue command -> map \"4 копії\" STYLE solid\nMESSAGE txMap map -> port \"м’ютекс\" STYLE solid\nMESSAGE txCmd command -> port \"м’ютекс\" STYLE solid\nEND PROTOCOL",
+  "layout": {
+    "preset": "print",
+    "fontSize": 20
+  },
+  "derived": {
+    "input": "sha256:6284a7ba531dec5694630e3bb3a6962c549057fac84921d4ed47aa2032d87cf2",
+    "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
+  }
+}
