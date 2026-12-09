@@ -23,11 +23,11 @@ static QState initial(Control *me,void const *par){
     QTimeEvt_armX(&me->beat,MS(5000),MS(5000));
     return Q_TRAN(&idle);
 }
-void init_control(Grid const *g){
+void init_control(void){
     QActive_ctor(control,Q_STATE_CAST(&initial));
     QTimeEvt_ctorX(&station.beat,control,BEAT,0);
     QTimeEvt_ctorX(&station.expiry,control,EXPIRE,0);
-    (void)g;
+
 }
 static void print(unsigned what,unsigned at,unsigned a,unsigned b,unsigned c,unsigned d,unsigned f){
     Msg *p=Q_NEW_X(Msg,2,PRINT);

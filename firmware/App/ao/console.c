@@ -7,6 +7,7 @@ typedef struct {
     int report;
     bool csv,reply;
     Msg state;
+    QTimeEvt watchdog;
 } Console;
 static Console output;
 QActive *const uart=&output.super;
@@ -15,11 +16,15 @@ static QState sending(Console *me,QEvt const *e);
 static QState initial(Console *me,void const *arg){
     (void)arg;return Q_TRAN(&ready);
 }
-void init_uart(void){QActive_ctor(uart,Q_STATE_CAST(&initial));}
+static unsigned txerr;
+void init_uart(void){
+    QActive_ctor(uart,Q_STATE_CAST(&initial));
+    QTimeEvt_ctorX(&output.watchdog,uart,TX_TIMEOUT,0);
+}
 static const char *names[]={"adc","imu","period","jitter","loop","echo","save","map","latency","cmd","tx"};
 static void state(Msg const *p){
-    tx_line("STATUS t=%u cell=%u ready=%u imu=%u errors=%u reject=%u rx=%u ore=%u drop=%u txerr=0",
-        now_ms(),p->a,p->b,p->c,p->d,p->f,rx,ore,dropped);
+    tx_line("STATUS t=%u cell=%u ready=%u imu=%u errors=%u reject=%u rx=%u ore=%u drop=%u txerr=%u",
+        now_ms(),p->a,p->b,p->c,p->d,p->f,rx,ore,dropped,txerr);
 }
 static void report(Console *me){
     unsigned i=me->report++;
@@ -67,7 +72,7 @@ static bool dispatch(Console *me){
     }else if(me->m){
         me->csv=true;
         if(!me->row){
-            recording=1;pin(3,true);
+            trace_started();pin(3,true);
             tx_line("scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count");
         }else{
             unsigned i=me->row-1;
@@ -76,6 +81,7 @@ static bool dispatch(Console *me){
             tx_line("%u,%u,%u,%u,%u,%u,%u,%u",c->id,i/3,i%3,r.median,r.spread,c->count!=0,r.valid,c->count);
         }
     }else return false;
+    QTimeEvt_rearm(&me->watchdog,MS(100));
     return true;
 }
 static void queue(Console *me,QEvt const *e){
@@ -94,6 +100,10 @@ static QState ready(Console *me,QEvt const *e){
 }
 static QState sending(Console *me,QEvt const *e){
     if(e->sig==PRINT || e->sig==MAP_REQ){queue(me,e);return Q_HANDLED();}
+    if(e->sig==TX_TIMEOUT){
+        txerr++;
+        Q_onError("uart",100);
+    }
     if(e->sig!=TX_DONE)return Q_SUPER(&QHsm_top);
     add(OUTPUT,micros()-me->begin);
     if(me->reply){reply_pin(false);me->reply=false;}
@@ -105,5 +115,6 @@ static QState sending(Console *me,QEvt const *e){
     }
     me->csv=false;
     if(dispatch(me))return Q_HANDLED();
+    QTimeEvt_disarm(&me->watchdog);
     return Q_TRAN(&ready);
 }

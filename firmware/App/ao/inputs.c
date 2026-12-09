@@ -88,6 +88,12 @@ static void address(Inputs *me){
 static QState reading(Inputs *me,QEvt const *e){
     switch(e->sig){
     case BUS_ON:case BUS_OFF:me->off=e->sig==BUS_OFF;return Q_HANDLED();
+    case BURST:
+        if(me->phase==6){
+            for(unsigned i=0;i<14;i++)me->data[i]=Q_EVT_CAST(Msg)->bytes[i];
+            me->phase=7;
+        }
+        return Q_HANDLED();
     case CHECK:me->pending=true;return Q_HANDLED();
     case TICK:missed++;return Q_HANDLED();
     case STEP:break;
@@ -123,6 +129,7 @@ static QState reading(Inputs *me,QEvt const *e){
         else{read_start(me->reg?14:1);me->phase=6;}
         break;
     case 6:
+        if(me->reg==4)break;
         v=reg_step(2,0);
         if(v==-2)return finish(me,NACK);
         if(v>=0){

@@ -1,8 +1,7 @@
 #include "bench.h"
 #include "main.h"
 #include "selection.h"
-#include <stdio.h>
-extern ADC_HandleTypeDef axes;
+
 extern I2C_HandleTypeDef hi2c1;
 
 uint32_t micros(void)
@@ -33,6 +32,7 @@ void reg_start(bool off,bool wr) {
 }
 void read_start(unsigned n) {
     I2C1->ICR=I2C_ICR_STOPCF;
+    if(n==14)I2C1->CR1|=I2C_CR1_RXIE;
     I2C1->CR2=0xd0|I2C_CR2_START|I2C_CR2_AUTOEND|I2C_CR2_RD_WRN|(n<<16);
 }
 // -2 fault, -1 no progress, otherwise data or completion
@@ -45,6 +45,7 @@ int reg_step(unsigned phase,unsigned byte) {
     return -1;
 }
 void reset_bus(void) {
+    I2C1->CR1&=~I2C_CR1_RXIE;
     __HAL_I2C_DISABLE(&hi2c1);
     __HAL_I2C_ENABLE(&hi2c1);
 }
@@ -76,3 +77,17 @@ int write_result(void) {
 void lamp(bool ready){GPIOA->BSRR=ready?GPIO_PIN_5:GPIO_PIN_5<<16;}
 void reply_pin(bool on){GPIOA->BSRR=on?GPIO_PIN_7:GPIO_PIN_7<<16;}
 unsigned now_ms(void){return HAL_GetTick();}
+void I2C1_IRQHandler(void){
+    static uint8_t data[14],i;
+    BaseType_t woken=pdFALSE;
+    if(I2C1->ISR&I2C_ISR_RXNE){
+        data[i++]=I2C1->RXDR;
+        if(i==14){
+            I2C1->CR1&=~I2C_CR1_RXIE;
+            Msg *p=Q_NEW_FROM_ISR(Msg,BURST);
+            for(unsigned j=0;j<14;j++)p->bytes[j]=data[j];
+            i=0;QACTIVE_POST_FROM_ISR(inputs,&p->super,&woken,0);
+        }
+    }
+    portYIELD_FROM_ISR(woken);
+}

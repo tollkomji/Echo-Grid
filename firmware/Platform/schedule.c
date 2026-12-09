@@ -42,6 +42,7 @@ static Switch window[32];
 static unsigned cursor;
 volatile int recording;
 static unsigned sw_start,dispatch_time;
+void trace_started(void){recording=1;}
 void switch_begin(void) { sw_start=SysTick->VAL; }
 void switched(void *who) {
     if (switches) dispatch_time+=((sw_start+48000-SysTick->VAL)%48000+24)/48;

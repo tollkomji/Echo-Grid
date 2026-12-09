@@ -5,14 +5,14 @@
 enum Signal {
     TICK=Q_USER_SIG, CHECK, STEP, SAMPLE, BUS_ON, BUS_OFF, EDGE, EXPIRE,
     LINE, BEAT, MAP_REQ, SAVE_REQ, SAVED, LOAD, LOADED, PRINT, TX_DONE,
-    DROP_TRIG, NEXT
+    DROP_TRIG, BURST, TX_TIMEOUT
 };
 enum Output { STATE, SCAN, READING, RELOAD, FAULT, HEART, REPORT, INVALID_CMD, FULL };
 typedef struct {
     QEvt super;
     unsigned at;
     union {
-        char text[12];
+        char text[12]; uint8_t bytes[14];
         struct { unsigned a,b,c,d,f,g; };
     };
 } Msg;
@@ -21,16 +21,17 @@ enum Metric { ADC_TIME,IMU_TIME,PERIOD,JITTER,LOOP,RANGE,SAVE,MAP,REACT,CMD,OUTP
 typedef struct { unsigned n,min,max,sum; } Stat;
 #define MS(n) (((n)*RATE+999u)/1000u)
 extern QActive *const inputs,*const control,*const store,*const uart;
-extern QEvt const step,check,tx_done,drop_trig,next;
+extern QEvt const step,check,tx_done,drop_trig;
 void init_inputs_ao(void);
-void init_control(Grid const *g);
+void init_control(void);
 void init_store(void);
+void trace_started(void);
 void init_uart(void);
 void add(enum Metric id,unsigned dt);
 extern Stat stats[NUM];
 extern unsigned missed,stored,lost,erases,erase_rc,word,start_t,uart_max,bus_max;
 extern volatile unsigned dropped,ore,rx;
-extern volatile int recording;
+
 uint32_t micros(void);
 unsigned stack_peak(void);
 void measure_delay(unsigned *max,unsigned start);

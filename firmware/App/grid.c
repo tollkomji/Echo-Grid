@@ -83,8 +83,7 @@ bool save(const Store *s, const Grid *in)
     unsigned offset=destination(s,&recycle);
     if (recycle) {
         unsigned page=offset/2048;
-        if (
-            (!s->erase(page) || !blank(s->base+offset,2048))) return false;
+        if (!s->erase(page) || !blank(s->base+offset,2048)) return false;
     }
     Record r;
     encode(&r,in);

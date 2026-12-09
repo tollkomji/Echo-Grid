@@ -2,7 +2,7 @@
 #include "bench.h"
 #include "grid.h"
 #include "schedule.h"
-extern volatile int recording;
+
 #include <string.h>
 #include <stdarg.h>
 
@@ -61,6 +61,7 @@ void vApplicationTickHook(void) {
     portYIELD_FROM_ISR(woken);
 }
 void QF_onStartup(void) {
+    HAL_NVIC_SetPriority(I2C1_IRQn,2,0);HAL_NVIC_EnableIRQ(I2C1_IRQn);
     HAL_NVIC_SetPriority(USART2_IRQn,2,0);
     HAL_NVIC_EnableIRQ(USART2_IRQn);
     USART2->CR1|=USART_CR1_RXNEIE_RXFNEIE;
@@ -138,7 +139,7 @@ void bench(void){
     QF_init();
     QF_poolInit(packets,sizeof packets,sizeof packets[0]);
     QF_poolInit(images,sizeof images,sizeof images[0]);
-    init_inputs_ao();init_control(&initial);init_store();init_uart();
+    init_inputs_ao();init_control();init_store();init_uart();
     START(uart,"Console",1,16,256);
     START(store,"Store",2,5,224);
     START(control,"Control",3,14,224);
