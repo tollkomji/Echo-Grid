@@ -13,3 +13,9 @@ typedef struct {
 } Store;
 int restore(const Store *s, Grid *out);
 bool save(const Store *s, const Grid *in);
+
+typedef struct { Grid grid; uint32_t crc, version; uint64_t seal; } Record;
+_Static_assert(sizeof(Record)==128,"layout changed");
+#define SEAL UINT64_C(0x475249442d454e44)
+void encode(Record *r, const Grid *g);
+int destination(const Store *s,bool *recycle);

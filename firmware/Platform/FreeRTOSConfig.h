@@ -47,3 +47,5 @@ void switched(void *t);
 #define configASSERT(x) do { if (!(x)) os_fault(__LINE__); } while(0)
 #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
 #define portGET_RUN_TIME_COUNTER_VALUE() micros()
+void queue_peak(const void *q,unsigned used);
+#define traceQUEUE_RECEIVE(q) queue_peak(q,(q)->uxMessagesWaiting)

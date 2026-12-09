@@ -2,7 +2,6 @@
 #include "main.h"
 #include "selection.h"
 #include <stdio.h>
-bool fault;
 extern ADC_HandleTypeDef axes;
 extern I2C_HandleTypeDef hi2c1;
 
@@ -16,81 +15,64 @@ uint32_t micros(void)
     return 1000u*a + (SysTick->LOAD - down)/48;
 }
 
-static Result wait_i2c(uint32_t flag, uint32_t start)
-{
-    for (;;) {
-        uint32_t status=I2C1->ISR;
-        if (status & I2C_ISR_NACKF) return NACK;
-        if (status & (I2C_ISR_BERR|I2C_ISR_ARLO)) return IO_ERROR;
-        if (status & flag) return OK;
-        if (HAL_GetTick()-start >= 5) return TIMEOUT;
-    }
+#include "ao/app.h"
+void pin(unsigned n,bool high) {
+    GPIOB->BSRR=1u<<(n+(high?0:16));
 }
-
-Result imu_io(bool write, uint8_t reg, uint8_t *buf, uint8_t n)
-{
-    HAL_GPIO_WritePin(GPIOB, GPIO_PIN_5, GPIO_PIN_SET);
-    uint32_t start=HAL_GetTick();
+void adc_start(unsigned ch) {
+    ADC1->ISR=ADC_ISR_EOC|ADC_ISR_EOS|ADC_ISR_OVR;
+    ADC1->CHSELR=(ADC1->CFGR1&ADC_CFGR1_CHSELRMOD)?(0xfffffff0u|ch):(1u<<ch);
+    ADC1->CR|=ADC_CR_ADSTART;
+}
+int adc_value(void) {
+    return ADC1->ISR&ADC_ISR_EOC?(int)ADC1->DR:-1;
+}
+void reg_start(bool off,bool wr) {
     I2C1->ICR=I2C_ICR_STOPCF|I2C_ICR_NACKCF|I2C_ICR_BERRCF|I2C_ICR_ARLOCF;
-    I2C1->CR2=(fault ? 0xd2u : 0xd0u)|I2C_CR2_START|I2C_CR2_AUTOEND|((write ? 2u : 1u)<<16);
-    Result r=wait_i2c(I2C_ISR_TXIS,start);
-    if (r==OK) I2C1->TXDR=reg;
-    if (write && r==OK) {
-        // TXIS may still belong to the register byte immediately after TXDR.
-        uint32_t sent=micros();
-        while (micros()-sent < 230) {}
-        r=wait_i2c(I2C_ISR_TXIS,start);
-        if (r==OK) I2C1->TXDR=buf[0];
+    I2C1->CR2=(off?0xd2u:0xd0u)|I2C_CR2_START|I2C_CR2_AUTOEND|((wr?2u:1u)<<16);
+}
+void read_start(unsigned n) {
+    I2C1->ICR=I2C_ICR_STOPCF;
+    I2C1->CR2=0xd0|I2C_CR2_START|I2C_CR2_AUTOEND|I2C_CR2_RD_WRN|(n<<16);
+}
+// -2 fault, -1 no progress, otherwise data or completion
+int reg_step(unsigned phase,unsigned byte) {
+    unsigned s=I2C1->ISR;
+    if(s&(I2C_ISR_NACKF|I2C_ISR_BERR|I2C_ISR_ARLO))return -2;
+    if(phase==0 && (s&I2C_ISR_TXIS)){I2C1->TXDR=byte;return 0;}
+    if(phase==1 && (s&I2C_ISR_STOPF))return 0;
+    if(phase==2 && (s&I2C_ISR_RXNE))return I2C1->RXDR;
+    return -1;
+}
+void reset_bus(void) {
+    __HAL_I2C_DISABLE(&hi2c1);
+    __HAL_I2C_ENABLE(&hi2c1);
+}
+#define AREA 0x08007000u
+static const Store journal={.base=(const uint8_t *)AREA};
+int load_grid(Grid *out) { return restore(&journal,out); }
+unsigned erases,erase_rc,word;
+bool start_write(unsigned off,const uint32_t *data) {
+    if(HAL_FLASH_Unlock()!=HAL_OK)return false;
+    FLASH->SR=FLASH_FLAG_ALL_ERRORS|FLASH_SR_EOP;
+    if(!data){
+        erases++;
+        MODIFY_REG(FLASH->CR,FLASH_CR_PNB,FLASH_CR_PER|((14+off/2048)<<FLASH_CR_PNB_Pos));
+        FLASH->CR|=FLASH_CR_STRT;
+    }else{
+        FLASH->CR|=FLASH_CR_PG;
+        volatile uint32_t *dst=(volatile uint32_t *)(AREA+off);
+        dst[0]=data[0]; __ISB(); dst[1]=data[1];
     }
-    if (r==OK) r=wait_i2c(I2C_ISR_STOPF,start);
-    // Leave the bus free after a completed STOP before starting the next address.
-    uint32_t idle = micros();
-    while (micros()-idle < 35) {}
-    if (r==OK && !write) {
-        I2C1->ICR=I2C_ICR_STOPCF;
-        I2C1->CR2=(fault ? 0xd2u : 0xd0u)|I2C_CR2_START|I2C_CR2_AUTOEND|I2C_CR2_RD_WRN|((uint32_t)n<<16);
-        for (uint8_t i=0; i<n && r==OK; ++i) {
-            r=wait_i2c(I2C_ISR_RXNE,start);
-            if (r==OK) buf[i]=I2C1->RXDR;
-        }
-        if (r==OK) r=wait_i2c(I2C_ISR_STOPF,start);
-    }
-    idle = micros();
-    while (micros()-idle < 35) {}
-    if (r!=OK) {
-        __HAL_I2C_DISABLE(&hi2c1);
-        __HAL_I2C_ENABLE(&hi2c1);
-    }
-    HAL_GPIO_WritePin(GPIOB, GPIO_PIN_5, GPIO_PIN_RESET);
-    return r;
+    return true;
 }
-
-static Result convert(uint32_t input, uint16_t *out)
-{
-    ADC_ChannelConfTypeDef channel = {.Channel=input, .Rank=ADC_REGULAR_RANK_1,
-        .SamplingTime=ADC_SAMPLINGTIME_COMMON_1};
-    if (HAL_ADC_ConfigChannel(&axes, &channel) != HAL_OK ||
-        HAL_ADC_Start(&axes) != HAL_OK) return IO_ERROR;
-    HAL_StatusTypeDef r = HAL_ADC_PollForConversion(&axes, 2);
-    if (r == HAL_OK) *out = HAL_ADC_GetValue(&axes);
-    if (HAL_ADC_Stop(&axes) != HAL_OK) return IO_ERROR;
-    return r == HAL_OK ? OK : TIMEOUT;
+int write_result(void) {
+    if(FLASH->SR&(FLASH_SR_BSY1|FLASH_SR_CFGBSY))return -1;
+    int ok=!(FLASH->SR&FLASH_FLAG_ALL_ERRORS);
+    CLEAR_BIT(FLASH->CR,FLASH_CR_PER|FLASH_CR_PNB|FLASH_CR_PG);
+    HAL_FLASH_Lock();
+    return ok;
 }
-
-Result joystick(uint16_t *x, uint16_t *y)
-{
-    HAL_GPIO_WritePin(GPIOB, GPIO_PIN_4, GPIO_PIN_SET);
-    Result r = convert(ADC_CHANNEL_0, x);
-    if (r == OK) r = convert(ADC_CHANNEL_1, y);
-    HAL_GPIO_WritePin(GPIOB, GPIO_PIN_4, GPIO_PIN_RESET);
-    return r;
-}
-
-void trigger(void)
-{
-    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_8, GPIO_PIN_SET);
-    uint32_t a = micros();
-    while (micros() - a < 12) {}
-    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_8, GPIO_PIN_RESET);
-}
-
+void lamp(bool ready){GPIOA->BSRR=ready?GPIO_PIN_5:GPIO_PIN_5<<16;}
+void reply_pin(bool on){GPIOA->BSRR=on?GPIO_PIN_7:GPIO_PIN_7<<16;}
+unsigned now_ms(void){return HAL_GetTick();}

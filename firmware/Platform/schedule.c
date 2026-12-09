@@ -6,7 +6,7 @@ extern void KernelTick(void);
 static volatile int running;
 volatile unsigned ticks, tick_counts, switches, tick_peak;
 unsigned irq_worst, switch_worst;
-TaskHandle_t console;
+
 
 void vPortSetupTimerInterrupt(void) {
     // Keep HAL at 1 kHz for both kernel tick settings.
@@ -50,31 +50,38 @@ void switched(void *who) {
         window[cursor++]=(Switch){micros(),who};
     }
 }
-void os_trace(void) {
-    recording=0;
-    for (unsigned i=0;i<cursor;i++)
-        line("CTX us=%u task=%s",window[i].t,pcTaskGetName(window[i].task));
-}
 void measure_delay(unsigned *max,unsigned start) {
     unsigned dt=micros()-start;
     if (dt>*max) *max=dt;
 }
 static TaskStatus_t snapshot[8];
-void report_tasks(void) {
-    configRUN_TIME_COUNTER_TYPE duration=0;
-    unsigned n=uxTaskGetSystemState(snapshot,8,&duration);
-    line("OS rate=%u ticks=%u tick_us=%u peak_cycles=%u sw=%u dispatch_us=%u notify_max=%u irq_max=%u runtime=%u heap=0",
-         RATE,ticks,tick_counts,tick_peak,switches,dispatch_time,switch_worst,irq_worst,duration);
-    for(unsigned i=0;i<n;i++) {
-        TaskStatus_t *s=snapshot+i;
-        line("TASKS name=%s pri=%u us=%u free_words=%u",s->pcTaskName,
-            s->uxCurrentPriority,s->ulRunTimeCounter,s->usStackHighWaterMark);
-    }
-}
 unsigned idle_total(void) {
     unsigned n=uxTaskGetSystemState(snapshot,8,NULL);
     for (unsigned i=0;i<n;i++) {
         if (snapshot[i].xHandle==xTaskGetIdleTaskHandle()) return snapshot[i].ulRunTimeCounter;
     }
     return 0;
+}
+#include "ao/app.h"
+extern unsigned peaks[5];
+bool diagnostic_line(unsigned i){
+    static unsigned count;
+    if(!i){
+        configRUN_TIME_COUNTER_TYPE duration=0;
+        count=uxTaskGetSystemState(snapshot,8,&duration);
+        recording=0;
+        tx_line("OS rate=%u ticks=%u tick_us=%u peak_cycles=%u sw=%u dispatch_us=%u notify_max=%u irq_max=%u runtime=%u heap=0",
+                RATE,ticks,tick_counts,tick_peak,switches,dispatch_time,switch_worst,irq_worst,duration);
+    }else if(i<=count){
+        TaskStatus_t *s=snapshot+i-1;
+        tx_line("TASKS name=%s pri=%u us=%u free_words=%u",s->pcTaskName,s->uxCurrentPriority,
+            s->ulRunTimeCounter,s->usStackHighWaterMark);
+    }else if(i==count+1){
+        tx_line("QSTAT Inputs=%u Control=%u Store=%u Console=%u small_free=%u image_free=%u",
+            peaks[4],peaks[3],peaks[2],peaks[1],QF_getPoolMin(1),QF_getPoolMin(2));
+    }else if(i-count-2<cursor){
+        Switch *s=window+(i-count-2);
+        tx_line("CTX us=%u task=%s",s->t,pcTaskGetName(s->task));
+    }else return false;
+    return true;
 }

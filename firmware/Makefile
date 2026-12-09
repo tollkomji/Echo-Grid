@@ -72,7 +72,7 @@ endif
 QPC = Middlewares/qpc
 C_SOURCES += $(wildcard $(QPC)/src/qf/*.c) $(QPC)/ports/freertos/qf_port.c
 CFLAGS += -I$(QPC)/include -I$(QPC)/ports/freertos
-C_SOURCES += $(wildcard App/*.c Devices/*.c Platform/*.c)
+C_SOURCES += $(wildcard App/ao/*.c App/*.c Devices/*.c Platform/*.c)
 # ASM sources
 ASM_SOURCES =  \
 startup_stm32c031xx.s
@@ -223,3 +223,4 @@ $(OBJECTS): $(BUILD_DIR)/config-$(RATE)-$(EXP)
 $(BUILD_DIR)/config-$(RATE)-$(EXP): | $(BUILD_DIR)
 	rm -f $(BUILD_DIR)/config-*
 	touch $@
+$(BUILD_DIR)/qf_port.o: CFLAGS += -Wno-unused-parameter

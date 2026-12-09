@@ -24,9 +24,6 @@ bool accept(Grid *g, uint8_t requested, const Selection *end, Result result, uin
 }
 
 // Two independent pages. A slot is eligible only after its final doubleword.
-typedef struct { Grid grid; uint32_t crc, version; uint64_t seal; } Record;
-_Static_assert(sizeof(Record)==128,"layout changed");
-#define SEAL UINT64_C(0x475249442d454e44)
 static uint32_t checksum(const Grid *g)
 {
     const uint8_t *p=(const uint8_t *)g;
@@ -62,8 +59,13 @@ static bool blank(const uint8_t *p, unsigned n)
     return true;
 }
 
-bool save(const Store *s, const Grid *in)
+void encode(Record *r,const Grid *g)
 {
+    *r=(Record){*g,checksum(g),1,SEAL};
+}
+int destination(const Store *s,bool *recycle)
+{
+    *recycle=false;
     int last=restore(s,0);
     unsigned page=last<0?0:(unsigned)last/16;
     unsigned offset=(last+1)*128;
@@ -71,10 +73,21 @@ bool save(const Store *s, const Grid *in)
     if (offset==(page+1)*2048) {
         page^=1;
         offset=page*2048;
-        if (!blank(s->base+offset,2048) &&
+        *recycle=!blank(s->base+offset,2048);
+    }
+    return offset;
+}
+bool save(const Store *s, const Grid *in)
+{
+    bool recycle;
+    unsigned offset=destination(s,&recycle);
+    if (recycle) {
+        unsigned page=offset/2048;
+        if (
             (!s->erase(page) || !blank(s->base+offset,2048))) return false;
     }
-    Record r={*in,checksum(in),1,SEAL};
+    Record r;
+    encode(&r,in);
     for (unsigned i=0;i<sizeof r;i+=8) {
         uint64_t word;
         memcpy(&word,(const uint8_t *)&r+i,8);
