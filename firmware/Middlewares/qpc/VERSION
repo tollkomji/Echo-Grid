@@ -1,0 +1,2 @@
+QP/C v8.1.6 https://github.com/QuantumLeaps/qpc/tree/1a078e8ff21e36ab7c3a2b98a09e43712f18ec9e
+Subset: include, src/qf (except qf_actq), ports/freertos. See LICENSE.txt and LICENSES.

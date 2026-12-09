@@ -12,7 +12,6 @@ void vPortSetupTimerInterrupt(void) {
     // Keep HAL at 1 kHz for both kernel tick settings.
     running=1;
 }
-void vApplicationTickHook(void) {}
 
 void clock_tick(void) {
     static unsigned phase;

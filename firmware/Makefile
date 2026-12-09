@@ -69,6 +69,9 @@ C_SOURCES += $(KERNEL)/tasks.c $(KERNEL)/queue.c $(KERNEL)/list.c $(PORT)/port.c
 ifeq ($(EXP),6)
 C_SOURCES += $(KERNEL)/portable/MemMang/heap_4.c
 endif
+QPC = Middlewares/qpc
+C_SOURCES += $(wildcard $(QPC)/src/qf/*.c) $(QPC)/ports/freertos/qf_port.c
+CFLAGS += -I$(QPC)/include -I$(QPC)/ports/freertos
 C_SOURCES += $(wildcard App/*.c Devices/*.c Platform/*.c)
 # ASM sources
 ASM_SOURCES =  \
