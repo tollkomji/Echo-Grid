@@ -1,7 +1,7 @@
 #include "app.h"
 typedef struct {
     QActive super;
-    QTimeEvt cadence;
+    QTimeEvt cadence,deadline;
     Selection sel;
     unsigned previous,begin,since,started,errors,tx;
     unsigned phase,reg,index;
@@ -22,6 +22,7 @@ static QState initial(Inputs *me,void const *arg){
 }
 void init_inputs_ao(void){
     QActive_ctor(inputs,Q_STATE_CAST(&initial));
+    QTimeEvt_ctorX(&sensor.deadline,inputs,EXPIRE,0);
     QTimeEvt_ctorX(&sensor.cadence,inputs,TICK,0);
 }
 static void again(void){QACTIVE_POST(inputs,&step,0);}
@@ -89,10 +90,14 @@ static QState reading(Inputs *me,QEvt const *e){
     switch(e->sig){
     case BUS_ON:case BUS_OFF:me->off=e->sig==BUS_OFF;return Q_HANDLED();
     case BURST:
-        if(me->phase==6){
+        if(me->phase==6 && me->reg==4){
+            QTimeEvt_disarm(&me->deadline);
             for(unsigned i=0;i<14;i++)me->data[i]=Q_EVT_CAST(Msg)->bytes[i];
-            me->phase=7;
+            me->phase=7;again();
         }
+        return Q_HANDLED();
+    case EXPIRE:
+        if(me->phase==6 && me->reg==4)return finish(me,TIMEOUT);
         return Q_HANDLED();
     case CHECK:me->pending=true;return Q_HANDLED();
     case TICK:missed++;return Q_HANDLED();
@@ -126,7 +131,15 @@ static QState reading(Inputs *me,QEvt const *e){
     case 5:
         if((uint16_t)(timer()-me->tx)<35)break;
         if(me->reg && me->reg<4){me->reg++;address(me);}
-        else{read_start(me->reg?14:1);me->phase=6;}
+        else{
+            me->phase=6;
+            if(me->reg==4){
+                QTimeEvt_armX(&me->deadline,MS(6)+1,0);
+                read_start(14);
+                return Q_HANDLED();
+            }
+            read_start(1);
+        }
         break;
     case 6:
         if(me->reg==4)break;

@@ -48,6 +48,7 @@ void reset_bus(void) {
     I2C1->CR1&=~I2C_CR1_RXIE;
     __HAL_I2C_DISABLE(&hi2c1);
     __HAL_I2C_ENABLE(&hi2c1);
+    NVIC_SetPendingIRQ(I2C1_IRQn);
 }
 #define AREA 0x08007000u
 static const Store journal={.base=(const uint8_t *)AREA};
@@ -80,7 +81,9 @@ unsigned now_ms(void){return HAL_GetTick();}
 void I2C1_IRQHandler(void){
     static uint8_t data[14],i;
     BaseType_t woken=pdFALSE;
-    if(I2C1->ISR&I2C_ISR_RXNE){
+    if(!(I2C1->CR1&I2C_CR1_RXIE)){
+        i=0;(void)I2C1->RXDR;
+    }else if(I2C1->ISR&I2C_ISR_RXNE){
         data[i++]=I2C1->RXDR;
         if(i==14){
             I2C1->CR1&=~I2C_CR1_RXIE;
