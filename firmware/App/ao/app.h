@@ -5,14 +5,14 @@
 enum Signal {
     TICK=Q_USER_SIG, CHECK, STEP, SAMPLE, BUS_ON, BUS_OFF, EDGE, EXPIRE,
     LINE, BEAT, MAP_REQ, SAVE_REQ, SAVED, LOAD, LOADED, PRINT, TX_DONE,
-    DROP_TRIG, BURST, TX_TIMEOUT
+    DROP_TRIG, TX_TIMEOUT
 };
 enum Output { STATE, SCAN, READING, RELOAD, FAULT, HEART, REPORT, INVALID_CMD, FULL };
 typedef struct {
     QEvt super;
     unsigned at;
     union {
-        char text[12]; uint8_t bytes[14];
+        char text[12];
         struct { unsigned a,b,c,d,f,g; };
     };
 } Msg;

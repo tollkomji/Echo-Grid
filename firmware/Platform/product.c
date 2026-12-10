@@ -61,7 +61,6 @@ void vApplicationTickHook(void) {
     portYIELD_FROM_ISR(woken);
 }
 void QF_onStartup(void) {
-    HAL_NVIC_SetPriority(I2C1_IRQn,1,0);HAL_NVIC_EnableIRQ(I2C1_IRQn);
     HAL_NVIC_SetPriority(USART2_IRQn,2,0);
     HAL_NVIC_EnableIRQ(USART2_IRQn);
     USART2->CR1|=USART_CR1_RXNEIE_RXFNEIE;
