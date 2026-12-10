@@ -109,8 +109,11 @@ static QState ranging(Control *me,QEvt const *e){
     switch(e->sig){
     case Q_ENTRY_SIG:
         me->last=micros();me->origin=timer();me->pulse=me->mm=0;
+        trigger_level(true);
         QTimeEvt_armX(&me->expiry,MS(30)+1,0);
-        trigger_level(true);QACTIVE_POST(control,&drop_trig,0);
+        // Avoid a second dispatch if the timer setup already met TRIG minimum.
+        if((uint16_t)(timer()-me->origin)>=20)trigger_level(false);
+        else QACTIVE_POST(control,&drop_trig,0);
         return Q_HANDLED();
     case DROP_TRIG:trigger_level(false);return Q_HANDLED();
     case Q_EXIT_SIG:QTimeEvt_disarm(&me->expiry);return Q_HANDLED();
