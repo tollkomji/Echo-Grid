@@ -91,8 +91,8 @@ void USART2_IRQHandler(void){
         if(c=='\n'){
             GPIOA->ODR^=GPIO_PIN_6;
             unsigned at=micros();
-            Msg *p=NULL;
-            if(len && len<12)Q_NEW_X_FROM_ISR(p,Msg,16,LINE);
+            Incoming *p=NULL;
+            if(len && len<12)Q_NEW_X_FROM_ISR(p,Incoming,2,LINE);
             if(p){
                 in[len]=0;memcpy(p->text,in,len+1);p->at=at;
                 if(!QACTIVE_POST_X_FROM_ISR(control,&p->super,3,&wake,0))dropped++;
@@ -117,7 +117,8 @@ void queue_peak(const void *q,unsigned used){
     for(unsigned i=1;i<=4;i++)
         if(owners[i] && owners[i]->eQueue==q && peaks[i]<used)peaks[i]=used;
 }
-static QF_MPOOL_EL(Msg) packets[24];
+static QF_MPOOL_EL(Incoming) arrivals[10];
+static QF_MPOOL_EL(Msg) packets[20];
 static QF_MPOOL_EL(Image) images[6];
 #define START(obj,caption,p,n,words) do { \
     static QEvtPtr q[n];static StackType_t stk[words]; \
@@ -136,6 +137,7 @@ void bench(void){
     HAL_NVIC_SetPriority(EXTI4_15_IRQn,2,0);HAL_GPIO_Init(GPIOA,&echo);
     ADC1->CR|=ADC_CR_ADEN;
     QF_init();
+    QF_poolInit(arrivals,sizeof arrivals,sizeof arrivals[0]);
     QF_poolInit(packets,sizeof packets,sizeof packets[0]);
     QF_poolInit(images,sizeof images,sizeof images[0]);
     init_inputs_ao();init_control();init_store();init_uart();

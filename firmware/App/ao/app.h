@@ -8,13 +8,12 @@ enum Signal {
     DROP_TRIG, TX_TIMEOUT
 };
 enum Output { STATE, SCAN, READING, RELOAD, FAULT, HEART, REPORT, INVALID_CMD, FULL };
+// IRQ allocation and task allocation use different block sizes.
+typedef struct { QEvt super; unsigned at; union { char text[12]; unsigned width; }; } Incoming;
 typedef struct {
     QEvt super;
     unsigned at;
-    union {
-        char text[12];
-        struct { unsigned a,b,c,d,f,g; };
-    };
+    unsigned a,b,c,d,f,g;
 } Msg;
 typedef struct { QEvt super; unsigned at; Grid copy; } Image;
 enum Metric { ADC_TIME,IMU_TIME,PERIOD,JITTER,LOOP,RANGE,SAVE,MAP,REACT,CMD,OUTPUT,NUM };

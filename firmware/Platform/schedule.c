@@ -78,8 +78,8 @@ bool diagnostic_line(unsigned i){
         tx_line("TASKS name=%s pri=%u us=%u free_words=%u",s->pcTaskName,s->uxCurrentPriority,
             s->ulRunTimeCounter,s->usStackHighWaterMark);
     }else if(i==count+1){
-        tx_line("QSTAT Inputs=%u Control=%u Store=%u Console=%u small_free=%u image_free=%u",
-            peaks[4],peaks[3],peaks[2],peaks[1],QF_getPoolMin(1),QF_getPoolMin(2));
+        tx_line("QSTAT Inputs=%u Control=%u Store=%u Console=%u irq_free=%u small_free=%u image_free=%u",
+            peaks[4],peaks[3],peaks[2],peaks[1],QF_getPoolMin(1),QF_getPoolMin(2),QF_getPoolMin(3));
     }else if(i-count-2<cursor){
         Switch *s=window+(i-count-2);
         tx_line("CTX us=%u task=%s",s->t,pcTaskGetName(s->task));

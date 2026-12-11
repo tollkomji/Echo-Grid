@@ -12,8 +12,8 @@ void echo_irq(void) {
     if (__HAL_GPIO_EXTI_GET_FALLING_IT(GPIO_PIN_9)) {
         __HAL_GPIO_EXTI_CLEAR_FALLING_IT(GPIO_PIN_9);
         unsigned at=timer();
-        Msg *p=Q_NEW_FROM_ISR(Msg,EDGE);
-        p->at=at;p->a=(uint16_t)(at-rise);
+        Incoming *p=Q_NEW_FROM_ISR(Incoming,EDGE);
+        p->at=at;p->width=(uint16_t)(at-rise);
         QACTIVE_POST_FROM_ISR(control,&p->super,&wake,0);
     }
     portYIELD_FROM_ISR(wake);

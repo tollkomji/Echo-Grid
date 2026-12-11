@@ -48,9 +48,8 @@ static void request(Control *me){
 }
 static QState online(Control *me,QEvt const *e){
     static QEvt const off=QEVT_INITIALIZER(BUS_OFF),on=QEVT_INITIALIZER(BUS_ON);
-    Msg const *p=Q_EVT_CAST(Msg);
     switch(e->sig){
-    case SAMPLE:update(me,p);return Q_HANDLED();
+    case SAMPLE:update(me,Q_EVT_CAST(Msg));return Q_HANDLED();
     case BEAT:
         print(HEART,micros(),++me->number,me->grid.seq,lost,missed,stack_peak());
         return Q_HANDLED();
@@ -61,6 +60,7 @@ static QState online(Control *me,QEvt const *e){
         if(me->pending_report){me->pending_report=false;status(me,REPORT);}
         return Q_HANDLED();}
     case LINE:{
+        Incoming const *p=Q_EVT_CAST(Incoming);
         measure_delay(&irq_worst,p->at);
         if(!strcmp(p->text,"MAP")){
             Image *r=Q_NEW_X(Image,2,MAP_REQ);
@@ -88,7 +88,7 @@ static QState online(Control *me,QEvt const *e){
 static QState idle(Control *me,QEvt const *e){
     static QEvt const load=QEVT_INITIALIZER(LOAD);
     if(e->sig==LINE){
-        Msg const *p=Q_EVT_CAST(Msg);
+        Incoming const *p=Q_EVT_CAST(Incoming);
         if(!strcmp(p->text,"SCAN")){
             measure_delay(&irq_worst,p->at);
             me->at=p->at;request(me);
@@ -126,8 +126,8 @@ static QState ranging(Control *me,QEvt const *e){
     case Q_EXIT_SIG:QTimeEvt_disarm(&me->expiry);return Q_HANDLED();
     case EDGE:case EXPIRE:
         me->result=TIMEOUT;
-        if(e->sig==EDGE && (uint16_t)(Q_EVT_CAST(Msg)->at-me->origin)<=30000){
-            me->pulse=Q_EVT_CAST(Msg)->a;
+        if(e->sig==EDGE && (uint16_t)(Q_EVT_CAST(Incoming)->at-me->origin)<=30000){
+            me->pulse=Q_EVT_CAST(Incoming)->width;
             me->result=distance(me->pulse,&me->mm);
         }
         add(RANGE,micros()-me->last);
