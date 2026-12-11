@@ -8,7 +8,7 @@ typedef struct {
     unsigned errors,refused,link,number,at,last,origin,requested,pulse,sent;
     uint16_t mm;
     Result result;
-    bool interrupted;
+    bool interrupted,reloading,pending_report;
 } Control;
 static Control station;
 QActive *const control=&station.super;
@@ -55,8 +55,10 @@ static QState online(Control *me,QEvt const *e){
         print(HEART,micros(),++me->number,me->grid.seq,lost,missed,stack_peak());
         return Q_HANDLED();
     case LOADED:{
+        me->reloading=false;
         Image const *copy=Q_EVT_CAST(Image);
         print(RELOAD,micros(),copy->at,copy->copy.seq,!memcmp(&me->grid,&copy->copy,sizeof(Grid)),0,0);
+        if(me->pending_report){me->pending_report=false;status(me,REPORT);}
         return Q_HANDLED();}
     case LINE:{
         measure_delay(&irq_worst,p->at);
@@ -70,7 +72,9 @@ static QState online(Control *me,QEvt const *e){
             me->refused++;print(SCAN,p->at,0,me->sel.cell,0,0,0);
         }else if(!strcmp(p->text,"STATUS"))status(me,STATE);
         else if(!strcmp(p->text,"STATS") || !strcmp(p->text,"TASKS") ||
-                !strcmp(p->text,"STACK") || !strcmp(p->text,"QSTAT"))status(me,REPORT);
+                !strcmp(p->text,"STACK") || !strcmp(p->text,"QSTAT")){
+            if(me->reloading)me->pending_report=true;else status(me,REPORT);
+        }
         else if(!strcmp(p->text,"OFF")||!strcmp(p->text,"ON")){
             bool bad=p->text[1]=='F';
             QACTIVE_POST(inputs,bad?&off:&on,0);
@@ -90,7 +94,10 @@ static QState idle(Control *me,QEvt const *e){
             me->at=p->at;request(me);
             return Q_TRAN(&gating);
         }
-        if(!strcmp(p->text,"RELOAD")){QACTIVE_POST(store,&load,0);return Q_HANDLED();}
+        if(!strcmp(p->text,"RELOAD") && !me->reloading){
+            me->reloading=true;
+            QACTIVE_POST(store,&load,0);return Q_HANDLED();
+        }
     }
     return Q_SUPER(&online);
 }

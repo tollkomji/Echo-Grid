@@ -92,7 +92,7 @@ void USART2_IRQHandler(void){
             GPIOA->ODR^=GPIO_PIN_6;
             unsigned at=micros();
             Msg *p=NULL;
-            if(len && len<12)Q_NEW_X_FROM_ISR(p,Msg,5,LINE);
+            if(len && len<12)Q_NEW_X_FROM_ISR(p,Msg,16,LINE);
             if(p){
                 in[len]=0;memcpy(p->text,in,len+1);p->at=at;
                 if(!QACTIVE_POST_X_FROM_ISR(control,&p->super,3,&wake,0))dropped++;
