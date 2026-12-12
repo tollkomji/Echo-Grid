@@ -1,8 +1,8 @@
 #include "app.h"
 typedef struct {
     QActive super;
-    Image const *maps[4];
-    Msg const *jobs[10];
+    Image maps[4];
+    Msg jobs[10];
     unsigned m,n,row,begin;
     int report;
     bool csv,reply;
@@ -64,11 +64,10 @@ static void line(Console *me,Msg const *p){
 static bool dispatch(Console *me){
     me->begin=micros();
     if(me->report)report(me);
-    else if(me->n && (!me->m || me->jobs[0]->g!=REPORT)){
-        line(me,me->jobs[0]);
-        Q_DELETE_REF(me->jobs[0]);
+    else if(me->n && (!me->m || me->jobs[0].g!=REPORT)){
+        line(me,&me->jobs[0]);
         for(unsigned i=1;i<me->n;i++)me->jobs[i-1]=me->jobs[i];
-        me->jobs[--me->n]=NULL;
+        --me->n;
     }else if(me->m){
         me->csv=true;
         if(!me->row){
@@ -76,7 +75,7 @@ static bool dispatch(Console *me){
             tx_line("scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count");
         }else{
             unsigned i=me->row-1;
-            Cell const *c=me->maps[0]->copy.cells+i;
+            Cell const *c=me->maps[0].copy.cells+i;
             Reading r=describe(c);
             tx_line("%u,%u,%u,%u,%u,%u,%u,%u",c->id,i/3,i%3,r.median,r.spread,c->count!=0,r.valid,c->count);
         }
@@ -86,10 +85,10 @@ static bool dispatch(Console *me){
 }
 static void queue(Console *me,QEvt const *e){
     if(e->sig==MAP_REQ){
-        if(me->m<4){Q_NEW_REF(me->maps[me->m],Image);me->m++;}
+        if(me->m<4){me->maps[me->m++]=*Q_EVT_CAST(Image);}
         else dropped++;
     }else if(me->n<10){
-        Q_NEW_REF(me->jobs[me->n],Msg);me->n++;
+        me->jobs[me->n++]=*Q_EVT_CAST(Msg);
     }else dropped++;
 }
 static QState ready(Console *me,QEvt const *e){
@@ -108,10 +107,9 @@ static QState sending(Console *me,QEvt const *e){
     add(OUTPUT,micros()-me->begin);
     if(me->reply){reply_pin(false);me->reply=false;}
     if(me->csv && ++me->row==10){
-        pin(3,false);me->row=0;add(MAP,micros()-me->maps[0]->at);
-        Q_DELETE_REF(me->maps[0]);
+        pin(3,false);me->row=0;add(MAP,micros()-me->maps[0].at);
         for(unsigned i=1;i<me->m;i++)me->maps[i-1]=me->maps[i];
-        me->maps[--me->m]=NULL;
+        --me->m;
     }
     me->csv=false;
     if(dispatch(me))return Q_HANDLED();

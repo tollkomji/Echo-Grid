@@ -141,10 +141,10 @@ void bench(void){
     QF_poolInit(packets,sizeof packets,sizeof packets[0]);
     QF_poolInit(images,sizeof images,sizeof images[0]);
     init_inputs_ao();init_control();init_store();init_uart();
-    START(uart,"Console",1,16,256);
-    START(store,"Store",2,5,224);
-    START(control,"Control",3,14,224);
-    START(inputs,"Inputs",4,6,200);
+    START(uart,"Console",1,16,216);
+    START(store,"Store",2,5,192);
+    START(control,"Control",3,14,184);
+    START(inputs,"Inputs",4,6,168);
     start_t=now_ms();
     QF_run();
 }
