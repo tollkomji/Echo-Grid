@@ -1,6 +1,7 @@
 """Replay S3 payloads in the resource-only experiment using simulator UART."""
 import datetime, json, socket, sys, time
 from pathlib import Path
+from serial_link import connect
 def run(d,s):
     payloads=[json.loads(row)[1] for row in Path('docs/metrics/lab4/S3/input.jsonl').read_text().splitlines()][:46]
     s.settimeout(.025)
@@ -21,4 +22,4 @@ def run(d,s):
             if b'END ignored=' in data:break
     assert index==46 and b'writes=46 ' in data and b'END ignored=' in data,data[-250:]
 if __name__=='__main__':
-    with socket.create_connection(('127.0.0.1',49731),timeout=5) as sock:run(Path(sys.argv[1]),sock)
+    with connect() as sock:run(Path(sys.argv[1]),sock)

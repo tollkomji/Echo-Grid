@@ -6,7 +6,7 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def validate(d, mode):
-    raw=(d/'uart.raw').read_text()
+    raw=(d/'uart.raw').read_text(errors='replace')
     beats=[(int(n),int(t)) for n,t in re.findall(r'^BEAT n=(\d+) t=(\d+)',raw,re.M)]
     end=re.findall(r'^END t=(\d+)',raw,re.M)
     total=re.findall(r'^TOTAL t=(\d+)',raw,re.M)
@@ -84,6 +84,8 @@ def capture(d,mode,control,port):
                     buffer+=data
                     while b'\n' in buffer:
                         row,buffer=buffer.split(b'\n',1)
+                        if row.startswith((b'ASSERT ',b'FATAL ')):
+                            raise RuntimeError(row.decode(errors='replace'))
                         if row.startswith(b'BOOT '):
                             if boot:raise ValueError('unexpected reset')
                             boot=last;next_time=last+.45
@@ -116,5 +118,14 @@ if __name__=='__main__':
     p.add_argument('--port',type=int,default=49731)
     a=p.parse_args()
     a.directory.mkdir(exist_ok=True,parents=True)
-    capture(a.directory,a.mode,a.control,a.port)
+    try:
+        capture(a.directory,a.mode,a.control,a.port)
+    except (OSError,RuntimeError,ValueError,EOFError) as err:
+        if (a.directory/'uart.raw').exists() and (a.directory/'firmware.elf').exists():
+            validate(a.directory,a.mode)
+            path=a.directory/(a.mode+'.result.json')
+            report=json.loads(path.read_text())
+            report.update(valid=False,error=str(err))
+            path.write_text(json.dumps(report,indent=2)+'\n')
+        raise
     if not validate(a.directory,a.mode):raise SystemExit(1)

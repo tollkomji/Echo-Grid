@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "language": "stategraph",
+  "code": "{\"version\":1,\"name\":\"Control\",\"model\":\"directed\",\"states\":[{\"id\":\"idle\",\"label\":\"idle\\nEDGE, EXPIRE\\nігнорувати\",\"initial\":true},{\"id\":\"gating\",\"label\":\"gating\\nчекати SAMPLE\"},{\"id\":\"ranging\",\"label\":\"ranging\\nentry / TRIG, arm\\nexit / disarm\"},{\"id\":\"verifying\",\"label\":\"verifying\\nчекати SAMPLE\"},{\"id\":\"saving\",\"label\":\"saving\\nчекати SAVED\"}],\"transitions\":[{\"id\":\"t0\",\"source\":\"idle\",\"target\":\"gating\",\"label\":\"LINE SCAN / CHECK\"},{\"id\":\"t1\",\"source\":\"gating\",\"target\":\"idle\",\"label\":\"SAMPLE [ні] / SCAN 0\"},{\"id\":\"t2\",\"source\":\"gating\",\"target\":\"ranging\",\"label\":\"SAMPLE [так] / SCAN 1\"},{\"id\":\"t3\",\"source\":\"ranging\",\"target\":\"verifying\",\"label\":\"EDGE або EXPIRE / CHECK\"},{\"id\":\"t4\",\"source\":\"verifying\",\"target\":\"idle\",\"label\":\"SAMPLE [відмова] / R\"},{\"id\":\"t5\",\"source\":\"verifying\",\"target\":\"saving\",\"label\":\"SAMPLE [прийнято] / SAVE_REQ\"},{\"id\":\"t6\",\"source\":\"saving\",\"target\":\"idle\",\"label\":\"SAVED / R\"}]}",
+  "layout": {
+    "preset": "print",
+    "fontSize": 17
+  },
+  "derived": {
+    "input": "sha256:a1f05c3cc31d5518b45722f6ff5315519db316850f99cf63a60dbc5e582761a5",
+    "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
+  }
+}

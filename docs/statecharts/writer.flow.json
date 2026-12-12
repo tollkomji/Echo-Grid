@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "language": "stategraph",
+  "code": "{\"version\":1,\"name\":\"Store\",\"model\":\"directed\",\"states\":[{\"id\":\"free_slot\",\"label\":\"free_slot\\nLOAD / LOADED\",\"initial\":true},{\"id\":\"programming\",\"label\":\"programming\\nSTEP · до 8 Б\\nLOAD ігнорується\"}],\"transitions\":[{\"id\":\"t0\",\"source\":\"free_slot\",\"target\":\"programming\",\"label\":\"SAVE_REQ / CRC\"},{\"id\":\"t1\",\"source\":\"programming\",\"target\":\"free_slot\",\"label\":\"STEP [кінець або збій] / SAVED\"}]}",
+  "layout": {
+    "preset": "print",
+    "fontSize": 20
+  },
+  "derived": {
+    "input": "sha256:9bc9c22e0eb7294bdffc49d405874e9663a0105e5c7203e35860cce0cb735e35",
+    "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
+  }
+}

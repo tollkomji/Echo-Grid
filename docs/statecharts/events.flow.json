@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "language": "pseudocode",
+  "code": "PROTOCOL EchoGrid\nACTOR serial \"USART2 IRQ\" LAYER 0\nACTOR exti \"EXTI9\" LAYER 0\nACTOR input \"4 · Inputs\\nADC та I2C\" LAYER 1\nACTOR main \"3 · Control\\nКарта, TRIG\" LAYER 2\nACTOR tx \"1 · Console\\nUART TX\" LAYER 3\nACTOR save \"2 · Store\\nFlash\" LAYER 3\nMESSAGE line serial -> main \"LINE\" STYLE solid\nMESSAGE txc serial -> tx \"TX_DONE\" STYLE solid\nMESSAGE edge exti -> main \"EDGE\" STYLE solid\nMESSAGE sample input -> main \"SAMPLE\" STYLE solid\nMESSAGE req main -> input \"CHECK, BUS_ON, BUS_OFF\" STYLE dashed\nMESSAGE write main -> save \"SAVE_REQ, LOAD\" STYLE solid\nMESSAGE ack save -> main \"SAVED, LOADED\" STYLE dashed\nMESSAGE show main -> tx \"MAP_REQ, PRINT\" STYLE solid\nEND PROTOCOL",
+  "layout": {
+    "preset": "print",
+    "fontSize": 19
+  },
+  "derived": {
+    "input": "sha256:9c4ec624bc6c84ab0c87ba566c04afbaabde481357ff82789dfff8702a943723",
+    "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "language": "stategraph",
+  "code": "{\"version\":1,\"name\":\"Inputs\",\"model\":\"directed\",\"states\":[{\"id\":\"waiting\",\"label\":\"waiting\\nCHECK / запит\",\"initial\":true},{\"id\":\"reading\",\"label\":\"reading\\nSTEP / фаза\\nTICK / пропуск\"},{\"id\":\"fault\",\"label\":\"fault\\nCHECK / запит\"}],\"transitions\":[{\"id\":\"t0\",\"source\":\"waiting\",\"target\":\"reading\",\"label\":\"TICK / ADC\"},{\"id\":\"t1\",\"source\":\"reading\",\"target\":\"waiting\",\"label\":\"STEP [OK] / SAMPLE\"},{\"id\":\"t2\",\"source\":\"reading\",\"target\":\"fault\",\"label\":\"STEP [збій] / SAMPLE\"},{\"id\":\"t3\",\"source\":\"fault\",\"target\":\"reading\",\"label\":\"TICK / повтор\"}]}",
+  "layout": {
+    "preset": "print",
+    "fontSize": 20
+  },
+  "derived": {
+    "input": "sha256:a1ccc5000c1e05cc24c13b2a9c3026e36a8ca45a1f597a9184842858009c6522",
+    "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
+  }
+}
