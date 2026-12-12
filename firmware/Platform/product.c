@@ -75,14 +75,18 @@ void raw_line(const char *fmt,...){
     va_list ap;va_start(ap,fmt);emit(fmt,ap);va_end(ap);
     HAL_UART_Transmit(&huart2,(uint8_t *)buf,strlen(buf),50);
 }
-// The BSP frame is immutable from enabling TXE until the completion event.
+// Only Console advances the BSP frame. IRQ handles the receiver only.
 void tx_line(const char *fmt,...){
     va_list ap;va_start(ap,fmt);emit(fmt,ap);va_end(ap);
-    USART2->CR1|=USART_CR1_TXEIE_TXFNFIE;
+}
+bool send_one(unsigned *pos){
+    if(!buf[*pos])return (USART2->ISR&USART_ISR_TC)!=0;
+    if(USART2->ISR&USART_ISR_TXE_TXFNF)USART2->TDR=buf[(*pos)++];
+    return false;
 }
 void USART2_IRQHandler(void){
     static char in[12];
-    static unsigned len,pos;
+    static unsigned len;
     BaseType_t wake=pdFALSE;
     unsigned flags=USART2->ISR;
     if(flags&USART_ISR_ORE){ore++;USART2->ICR=USART_ICR_ORECF;len=12;}
@@ -100,17 +104,10 @@ void USART2_IRQHandler(void){
             len=0;
         }else if(c!='\r' && len<12)in[len++]=c;
     }
-    if((flags&USART_ISR_TXE_TXFNF) && (USART2->CR1&USART_CR1_TXEIE_TXFNFIE)){
-        if(buf[pos])USART2->TDR=buf[pos++];
-        else{
-            pos=0;USART2->CR1&=~USART_CR1_TXEIE_TXFNFIE;
-            QACTIVE_POST_FROM_ISR(uart,&tx_done,&wake,0);
-        }
-    }
     portYIELD_FROM_ISR(wake);
 }
 QEvt const step=QEVT_INITIALIZER(STEP),check=QEVT_INITIALIZER(CHECK),
-    tx_done=QEVT_INITIALIZER(TX_DONE),drop_trig=QEVT_INITIALIZER(DROP_TRIG);
+    drop_trig=QEVT_INITIALIZER(DROP_TRIG);
 unsigned peaks[5];
 static QActive *owners[5];
 void queue_peak(const void *q,unsigned used){

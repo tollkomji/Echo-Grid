@@ -3,7 +3,7 @@ typedef struct {
     QActive super;
     Image maps[4];
     Msg jobs[10];
-    unsigned m,n,row,begin;
+    unsigned m,n,row,begin,pos;
     int report;
     bool csv,reply;
     Msg state;
@@ -80,7 +80,9 @@ static bool dispatch(Console *me){
             tx_line("%u,%u,%u,%u,%u,%u,%u,%u",c->id,i/3,i%3,r.median,r.spread,c->count!=0,r.valid,c->count);
         }
     }else return false;
-    QTimeEvt_rearm(&me->watchdog,MS(100));
+    me->pos=0;
+    QTimeEvt_rearm(&me->watchdog,MS(250));
+    QACTIVE_POST(uart,&step,0);
     return true;
 }
 static void queue(Console *me,QEvt const *e){
@@ -101,9 +103,13 @@ static QState sending(Console *me,QEvt const *e){
     if(e->sig==PRINT || e->sig==MAP_REQ){queue(me,e);return Q_HANDLED();}
     if(e->sig==TX_TIMEOUT){
         txerr++;
-        Q_onError("uart",100);
+        Q_onError("uart",250);
     }
-    if(e->sig!=TX_DONE)return Q_SUPER(&QHsm_top);
+    if(e->sig!=STEP)return Q_SUPER(&QHsm_top);
+    if(!send_one(&me->pos)){
+        QACTIVE_POST(uart,&step,0);
+        return Q_HANDLED();
+    }
     add(OUTPUT,micros()-me->begin);
     if(me->reply){reply_pin(false);me->reply=false;}
     if(me->csv && ++me->row==10){
