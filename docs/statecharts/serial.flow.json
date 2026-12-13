@@ -1,13 +1,13 @@
 {
   "version": 2,
   "language": "stategraph",
-  "code": "{\"version\":1,\"name\":\"Console\",\"model\":\"directed\",\"states\":[{\"id\":\"ready\",\"label\":\"ready\\nTX_DONE ігнорується\",\"initial\":true},{\"id\":\"sending\",\"label\":\"sending\\nPRINT, MAP_REQ / черга\\nTX_TIMEOUT / збій\\nTX_DONE / наступний рядок\"}],\"transitions\":[{\"id\":\"t0\",\"source\":\"ready\",\"target\":\"sending\",\"label\":\"PRINT або MAP_REQ / TX\"},{\"id\":\"t1\",\"source\":\"sending\",\"target\":\"ready\",\"label\":\"TX_DONE [немає роботи] / disarm\"}]}",
+  "code": "{\"version\":1,\"name\":\"Console\",\"model\":\"directed\",\"states\":[{\"id\":\"ready\",\"label\":\"ready\\nTX_DONE ігнорується\",\"initial\":true},{\"id\":\"sending\",\"label\":\"sending\\nPRINT, MAP_REQ / черга\\nTX_TIMEOUT / контроль TXEIE\\nкадр активний 250 мс / збій\"}],\"transitions\":[{\"id\":\"t0\",\"source\":\"ready\",\"target\":\"sending\",\"label\":\"PRINT або MAP_REQ / TX\"},{\"id\":\"t1\",\"source\":\"sending\",\"target\":\"ready\",\"label\":\"TX_DONE або таймер\\n[черга порожня, TXEIE=0]\"}]}",
   "layout": {
     "preset": "print",
     "fontSize": 20
   },
   "derived": {
-    "input": "sha256:85e76721e3a62fd6396639125caaf5ef9744375c52a88fa8358a38f73f2ddee5",
+    "input": "sha256:0258f7a54565004528fa9aa3ec0f7c98bd5e4f6577c6007ce0f16f2a8fb0e76e",
     "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
   }
 }

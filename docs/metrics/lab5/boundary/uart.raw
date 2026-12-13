@@ -1,0 +1,100 @@
+BOOT EchoGrid git=b9bad6c5 t=1
+RESTORE slot_plus1=0 id=0
+STATUS t=106 cell=0 ready=0 imu=0 errors=0 reject=0 rx=0 ore=0 drop=0 txerr=0
+STATUS t=523 cell=4 ready=1 imu=0 errors=0 reject=0 rx=7 ore=0 drop=0 txerr=0
+SCAN t=963 us=9170 go=0 cell=4
+SCAN t=983 us=28839 go=1 cell=4
+R id=1 pulse=4355 mm=740 code=0 accepted=1 saved=1
+FAULT t=1403 off=1
+STATUS t=1832 cell=4 ready=0 imu=1 errors=21 reject=1 rx=37 ore=0 drop=0 txerr=0
+SCAN t=1841 us=12116 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+1,1,1,0,0,1,0,1
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+FAULT t=2280 off=0
+STATUS t=2723 cell=4 ready=1 imu=0 errors=44 reject=2 rx=47 ore=0 drop=0 txerr=0
+STATUS t=3182 cell=4 ready=1 imu=0 errors=44 reject=2 rx=54 ore=0 drop=0 txerr=0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+STATUS t=3663 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3683 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3703 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3723 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3743 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3763 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3783 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3803 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3823 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3843 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+STATUS t=3863 cell=4 ready=1 imu=0 errors=44 reject=2 rx=287 ore=0 drop=22 txerr=0
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+1,1,1,0,0,1,0,1
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+STATUS t=4083 cell=4 ready=1 imu=0 errors=44 reject=2 rx=294 ore=0 drop=22 txerr=0
+RELOAD slot_plus1=1 id=1 equal=1
+TOTAL t=4966 active_us=2463455 elapsed_ms=4876 missed=0 msp=768 saved=1 lost=0 erase=0 rc=0 word=00000000
+STAT name=adc n=245 min_us=344 avg_us=359 max_us=509 sum=88035
+STAT name=imu n=245 min_us=198 avg_us=8651 max_us=13518 sum=2119660
+STAT name=period n=245 min_us=19920 avg_us=19999 max_us=20109 sum=4899945
+STAT name=jitter n=246 min_us=0 avg_us=4 max_us=109 sum=1012
+STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=echo n=1 min_us=4954 avg_us=4954 max_us=4954 sum=4954
+STAT name=save n=1 min_us=22798 avg_us=22798 max_us=22798 sum=22798
+STAT name=map n=2 min_us=42629 avg_us=177632 max_us=312635 sum=355264
+STAT name=latency n=3 min_us=9170 avg_us=16708 max_us=28839 sum=50125
+STAT name=cmd n=32 min_us=719 avg_us=12766 max_us=72065 sum=408541
+STAT name=tx n=55 min_us=2008 avg_us=10745 max_us=20134 sum=591011
+STATUS t=5123 cell=4 ready=1 imu=0 errors=44 reject=2 rx=307 ore=0 drop=22 txerr=0
+RESOURCE uart_max=213429 bus_max=19828
+OS rate=1000 ticks=5060 tick_us=178440 peak_cycles=8033 sw=885 dispatch_us=39011 notify_max=262 irq_max=33117 runtime=5150322 heap=0
+TASKS name=Console pri=1 us=56168 free_words=118
+TASKS name=IDLE pri=0 us=2472359 free_words=107
+TASKS name=Store pri=2 us=16690 free_words=99
+TASKS name=Inputs pri=4 us=2513264 free_words=100
+TASKS name=Control pri=3 us=88658 free_words=100
+QSTAT Inputs=1 Control=9 Store=1 Console=14 irq_free=2 small_free=5 image_free=5
+CTX us=1845589 task=IDLE
+CTX us=1851203 task=Inputs
+CTX us=1852425 task=Control
+CTX us=1852734 task=Console
+CTX us=1853356 task=IDLE
+CTX us=1854859 task=Console
+CTX us=1855480 task=IDLE
+CTX us=1856983 task=Console
+CTX us=1857591 task=IDLE
+CTX us=1859153 task=Console
+CTX us=1859698 task=IDLE
+CTX us=1861193 task=Console
+CTX us=1861744 task=IDLE
+CTX us=1863240 task=Console
+CTX us=1863792 task=IDLE
+CTX us=1865288 task=Console
+CTX us=1865853 task=IDLE
+CTX us=1867354 task=Console
+CTX us=1867922 task=IDLE
+CTX us=1869423 task=Console
+CTX us=1869990 task=IDLE
+CTX us=1871203 task=Inputs
+CTX us=1872397 task=Control
+CTX us=1872708 task=Console
+CTX us=1873197 task=IDLE
+CTX us=1891187 task=Inputs
+CTX us=1892307 task=Control
+CTX us=1892619 task=IDLE
+CTX us=1911187 task=Inputs
+CTX us=1912307 task=Control
+CTX us=1912619 task=IDLE
+CTX us=1931187 task=Inputs
+END t=5449

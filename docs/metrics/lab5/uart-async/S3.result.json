@@ -1,0 +1,36 @@
+{
+  "mode": "S3",
+  "valid": false,
+  "checks": {
+    "once": true,
+    "end": false,
+    "total": false,
+    "firmware": true,
+    "native": true,
+    "stats": false
+  },
+  "beats": 7,
+  "elapsed_mcu_ms": 30000,
+  "first": [
+    [
+      1,
+      5090
+    ]
+  ],
+  "last": [
+    [
+      7,
+      35090
+    ]
+  ],
+  "end": [],
+  "sha256": {
+    "model.hex": "441b594f296cfcb0765e13f950a22065670f7cb8b0b07cce3d5d10eb9a08db48",
+    "wokwi.vcd": "39560f0a6bc656f9596132cc79d8c2803689a1f009e352d858d56ea4f0df56b8",
+    "firmware.elf": "8222a1619427a2b9079fe49aca75cc9bf79337cf20bab85acbb06ee0fda53e0d",
+    "uart.raw": "b711cb11656f47992ab8cea6fe7c870a566bb5211dd9cf8cdd971a05bc805dd6",
+    "firmware.hex": "c12ee8b07c1b956600fe7cf0c94a35ff265cc515e776bc463bda9c30db900cf8",
+    "input.jsonl": "f2a46fc8bd63596161f06a847d36b0134fce09cf75995d8a15edff16e911a3fd"
+  },
+  "error": "ASSERT module=uart id=100\r"
+}

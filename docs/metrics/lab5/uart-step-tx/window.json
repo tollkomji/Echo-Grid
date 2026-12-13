@@ -1,0 +1,21 @@
+{
+  "scope": "paired prefix only",
+  "lf": 4,
+  "scans": 0,
+  "complete_maps": 1,
+  "reply_edges": 1,
+  "adc_period_us": {
+    "n": 34,
+    "min": 19937.85,
+    "avg": 19997.796,
+    "max": 20028.55,
+    "p99": 20028.55
+  },
+  "latency_us": {
+    "n": 0
+  },
+  "during_map_us": {
+    "n": 0
+  },
+  "cases": []
+}

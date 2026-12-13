@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "author": "EchoGrid",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-analog-joystick",
+      "id": "joy",
+      "left": -270,
+      "top": 15,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "level",
+      "left": 370,
+      "top": 25,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "range",
+      "left": 345,
+      "top": 235,
+      "attrs": {
+        "distance": "74"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "trace",
+      "left": -240,
+      "top": 300,
+      "attrs": {
+        "channelNames": "LF,REPLY,MAP,LD4,TRIG,ECHO,ADC,IMU"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "joy:VCC",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "joy:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "joy:HORZ",
+      "nucleo:PA0",
+      "green",
+      []
+    ],
+    [
+      "joy:VERT",
+      "nucleo:PA1",
+      "green",
+      []
+    ],
+    [
+      "level:VCC",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "level:GND",
+      "nucleo:GND.2",
+      "black",
+      []
+    ],
+    [
+      "level:AD0",
+      "nucleo:GND.2",
+      "black",
+      []
+    ],
+    [
+      "level:SCL",
+      "nucleo:PB8",
+      "green",
+      []
+    ],
+    [
+      "level:SDA",
+      "nucleo:PB9",
+      "green",
+      []
+    ],
+    [
+      "range:VCC",
+      "nucleo:5V",
+      "red",
+      []
+    ],
+    [
+      "range:GND",
+      "nucleo:GND.3",
+      "black",
+      []
+    ],
+    [
+      "range:TRIG",
+      "nucleo:PA8",
+      "green",
+      []
+    ],
+    [
+      "trace:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "trace:D0",
+      "nucleo:PA6",
+      "blue",
+      []
+    ],
+    [
+      "trace:D1",
+      "nucleo:PA7",
+      "blue",
+      []
+    ],
+    [
+      "trace:D2",
+      "nucleo:PB3",
+      "blue",
+      []
+    ],
+    [
+      "trace:D3",
+      "nucleo:PA5",
+      "blue",
+      []
+    ],
+    [
+      "trace:D4",
+      "nucleo:PA8",
+      "blue",
+      []
+    ],
+    [
+      "trace:D5",
+      "nucleo:PA9",
+      "blue",
+      []
+    ],
+    [
+      "trace:D6",
+      "nucleo:PB4",
+      "orange",
+      []
+    ],
+    [
+      "trace:D7",
+      "nucleo:PB5",
+      "purple",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

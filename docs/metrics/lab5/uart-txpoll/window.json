@@ -1,0 +1,51 @@
+{
+  "scope": "paired prefix only",
+  "lf": 72,
+  "scans": 23,
+  "complete_maps": 4,
+  "reply_edges": 23,
+  "adc_period_us": {
+    "n": 1240,
+    "min": 19814.85,
+    "avg": 19999.532,
+    "max": 20184.05,
+    "p99": 20101.1
+  },
+  "latency_us": {
+    "n": 3,
+    "min": 22457.15,
+    "avg": 50326.475,
+    "max": 71631.825,
+    "p99": 71631.825
+  },
+  "during_map_us": {
+    "n": 2,
+    "min": 22457.15,
+    "avg": 39673.8,
+    "max": 56890.45,
+    "p99": 56890.45
+  },
+  "cases": [
+    {
+      "request": 554965950,
+      "response": 611856400,
+      "vcd_us": 56890.45,
+      "mcu_us": 56860,
+      "inside": true
+    },
+    {
+      "request": 1602704700,
+      "response": 1674336525,
+      "vcd_us": 71631.825,
+      "mcu_us": 71598,
+      "inside": false
+    },
+    {
+      "request": 2668468425,
+      "response": 2690925575,
+      "vcd_us": 22457.15,
+      "mcu_us": 22422,
+      "inside": true
+    }
+  ]
+}

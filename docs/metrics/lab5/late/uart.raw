@@ -1,0 +1,112 @@
+BOOT EchoGrid git=b9bad6c5 t=1
+RESTORE slot_plus1=0 id=0
+STATUS t=93 cell=0 ready=0 imu=1 errors=1 reject=0 rx=0 ore=0 drop=0 txerr=0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+STATUS t=530 cell=4 ready=0 imu=1 errors=22 reject=0 rx=11 ore=0 drop=0 txerr=0
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+0,1,1,0,0,0,0,0
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+SCAN t=732 us=19424 go=0 cell=4
+SCAN t=932 us=11616 go=0 cell=4
+SCAN t=1132 us=2782 go=0 cell=4
+SCAN t=1332 us=11100 go=0 cell=4
+SCAN t=1532 us=11097 go=0 cell=4
+SCAN t=1732 us=2591 go=0 cell=4
+SCAN t=1932 us=3384 go=0 cell=4
+SCAN t=2132 us=2730 go=0 cell=4
+SCAN t=2332 us=3572 go=0 cell=4
+SCAN t=2532 us=3537 go=0 cell=4
+SCAN t=2732 us=3560 go=0 cell=4
+SCAN t=2932 us=2787 go=0 cell=4
+SCAN t=3132 us=3148 go=0 cell=4
+SCAN t=3332 us=11041 go=0 cell=4
+SCAN t=3532 us=2735 go=0 cell=4
+SCAN t=3732 us=2794 go=0 cell=4
+SCAN t=3952 us=14323 go=0 cell=4
+SCAN t=4132 us=3616 go=0 cell=4
+SCAN t=4332 us=3310 go=0 cell=4
+SCAN t=4532 us=3003 go=0 cell=4
+SCAN t=4732 us=3496 go=0 cell=4
+SCAN t=4932 us=10988 go=0 cell=4
+BEAT n=1 t=5090 id=0 lost=0 missed=0 msp=644
+SCAN t=5132 us=11784 go=0 cell=4
+SCAN t=5332 us=2591 go=0 cell=4
+SCAN t=5532 us=10971 go=0 cell=4
+SCAN t=5732 us=2730 go=0 cell=4
+SCAN t=5932 us=3259 go=0 cell=4
+SCAN t=6132 us=11850 go=0 cell=4
+SCAN t=6332 us=10947 go=0 cell=4
+SCAN t=6532 us=10940 go=0 cell=4
+SCAN t=6732 us=11834 go=0 cell=4
+SCAN t=6932 us=3330 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+RELOAD slot_plus1=0 id=0 equal=1
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+0,1,1,0,0,0,0,0
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+TOTAL t=7168 active_us=574475 elapsed_ms=7078 missed=0 msp=664 saved=0 lost=0 erase=0 rc=0 word=00000000
+STAT name=adc n=355 min_us=344 avg_us=354 max_us=378 sum=125732
+STAT name=imu n=355 min_us=199 avg_us=200 max_us=215 sum=71168
+STAT name=period n=355 min_us=19906 avg_us=19999 max_us=20095 sum=7099947
+STAT name=jitter n=355 min_us=0 avg_us=3 max_us=95 sum=1183
+STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=echo n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=save n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=map n=2 min_us=34898 avg_us=35210 max_us=35522 sum=70420
+STAT name=latency n=32 min_us=2591 avg_us=6777 max_us=19424 sum=216870
+STAT name=cmd n=4 min_us=382 avg_us=731 max_us=1532 sum=2925
+STAT name=tx n=67 min_us=1999 avg_us=4104 max_us=14770 sum=275024
+STATUS t=7253 cell=4 ready=0 imu=1 errors=353 reject=32 rx=188 ore=0 drop=0 txerr=0
+RESOURCE uart_max=30673 bus_max=18644
+OS rate=1000 ticks=7180 tick_us=248522 peak_cycles=5446 sw=1380 dispatch_us=59296 notify_max=0 irq_max=1469 runtime=7270087 heap=0
+TASKS name=Console pri=1 us=67097 free_words=118
+TASKS name=IDLE pri=0 us=6582180 free_words=107
+TASKS name=Store pri=2 us=2077 free_words=112
+TASKS name=Inputs pri=4 us=490438 free_words=94
+TASKS name=Control pri=3 us=125729 free_words=104
+QSTAT Inputs=1 Control=2 Store=1 Console=3 irq_free=8 small_free=18 image_free=4
+CTX us=523745 task=IDLE
+CTX us=529925 task=Console
+CTX us=530815 task=IDLE
+CTX us=531203 task=Inputs
+CTX us=532391 task=Control
+CTX us=532715 task=IDLE
+CTX us=538268 task=Console
+CTX us=538823 task=IDLE
+CTX us=540321 task=Console
+CTX us=540878 task=IDLE
+CTX us=542380 task=Console
+CTX us=542939 task=IDLE
+CTX us=544440 task=Console
+CTX us=544996 task=IDLE
+CTX us=546497 task=Console
+CTX us=546054 task=IDLE
+CTX us=548556 task=Console
+CTX us=549179 task=IDLE
+CTX us=550613 task=Console
+CTX us=551203 task=Inputs
+CTX us=552383 task=Control
+CTX us=552740 task=Console
+CTX us=553437 task=IDLE
+CTX us=554939 task=Console
+CTX us=555559 task=IDLE
+CTX us=556061 task=Console
+CTX us=557539 task=IDLE
+CTX us=571187 task=Inputs
+CTX us=572307 task=Control
+CTX us=572619 task=IDLE
+CTX us=591187 task=Inputs
+CTX us=592308 task=Control
+END t=7419

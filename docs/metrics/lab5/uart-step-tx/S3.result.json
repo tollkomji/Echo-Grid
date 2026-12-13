@@ -1,0 +1,26 @@
+{
+  "mode": "S3",
+  "valid": false,
+  "checks": {
+    "once": false,
+    "end": false,
+    "total": false,
+    "firmware": true,
+    "native": true,
+    "stats": false
+  },
+  "beats": 0,
+  "elapsed_mcu_ms": 0,
+  "first": [],
+  "last": [],
+  "end": [],
+  "sha256": {
+    "model.hex": "15f2efdd587f2a6877bc6a640e305d8f93f0e8fbcbe7fea7f286d14f3be58b59",
+    "wokwi.vcd": "636d4331c7270243b424f48c6a3a5b18a30fe5a8b7e8343bee6560597d877d9b",
+    "firmware.elf": "9ff332a941ac8d2a79b6a1f35733f563adbb93a0c6458ca1658904036a48a098",
+    "uart.raw": "7c89e38850c7d5e04ba653a7f2e3f8a01f177109014fef9f86c22fddccbfbe50",
+    "firmware.hex": "50741d0a0aae8a7c2f015f2e2ac97a647aa9dda3c8b12909482a726516214bf2",
+    "input.jsonl": "3f8ea644c83b11a4eb668ee96f5bff994ecd6238c6240723db1324063d04532b"
+  },
+  "error": "no UART"
+}
