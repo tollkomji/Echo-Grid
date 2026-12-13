@@ -7,7 +7,7 @@ typedef struct {
     int report;
     bool csv,reply;
     Msg state;
-    QTimeEvt poll;
+    QTimeEvt watchdog;
 } Console;
 static Console output;
 QActive *const uart=&output.super;
@@ -19,7 +19,7 @@ static QState initial(Console *me,void const *arg){
 static unsigned txerr;
 void init_uart(void){
     QActive_ctor(uart,Q_STATE_CAST(&initial));
-    QTimeEvt_ctorX(&output.poll,uart,TX_POLL,0);
+    QTimeEvt_ctorX(&output.watchdog,uart,TX_TIMEOUT,0);
 }
 static const char *names[]={"adc","imu","period","jitter","loop","echo","save","map","latency","cmd","tx"};
 static void state(Msg const *p){
@@ -80,7 +80,7 @@ static bool dispatch(Console *me){
             tx_line("%u,%u,%u,%u,%u,%u,%u,%u",c->id,i/3,i%3,r.median,r.spread,c->count!=0,r.valid,c->count);
         }
     }else return false;
-    QTimeEvt_rearm(&me->poll,1);
+    QTimeEvt_rearm(&me->watchdog,MS(50));
     return true;
 }
 static void queue(Console *me,QEvt const *e){
@@ -99,13 +99,16 @@ static QState ready(Console *me,QEvt const *e){
 }
 static QState sending(Console *me,QEvt const *e){
     if(e->sig==PRINT || e->sig==MAP_REQ){queue(me,e);return Q_HANDLED();}
-    if(e->sig!=TX_POLL)return Q_SUPER(&QHsm_top);
-    if(!sent()){
-        if(micros()-me->begin>250000u){
-            txerr++;
-            Q_onError("uart",250);
+    if(e->sig!=TX_DONE && e->sig!=TX_TIMEOUT)return Q_SUPER(&QHsm_top);
+    // A delayed completion for the previous line cannot release a live frame.
+    if(tx_pending()){
+        if(e->sig==TX_TIMEOUT){
+            if(micros()-me->begin>=250000u){
+                txerr++;
+                Q_onError("uart",250);
+            }
+            QTimeEvt_rearm(&me->watchdog,MS(50));
         }
-        QTimeEvt_rearm(&me->poll,1);
         return Q_HANDLED();
     }
     add(OUTPUT,micros()-me->begin);
@@ -117,5 +120,6 @@ static QState sending(Console *me,QEvt const *e){
     }
     me->csv=false;
     if(dispatch(me))return Q_HANDLED();
+    QTimeEvt_disarm(&me->watchdog);
     return Q_TRAN(&ready);
 }

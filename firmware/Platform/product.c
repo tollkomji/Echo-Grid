@@ -75,13 +75,13 @@ void raw_line(const char *fmt,...){
     va_list ap;va_start(ap,fmt);emit(fmt,ap);va_end(ap);
     HAL_UART_Transmit(&huart2,(uint8_t *)buf,strlen(buf),50);
 }
-// The BSP frame is immutable from enabling TXE until TXEIE clears and TC is set.
+// The BSP frame is immutable from enabling TXE until the completion event.
 void tx_line(const char *fmt,...){
     va_list ap;va_start(ap,fmt);emit(fmt,ap);va_end(ap);
     USART2->CR1|=USART_CR1_TXEIE_TXFNFIE;
 }
-bool sent(void){
-    return !(USART2->CR1&USART_CR1_TXEIE_TXFNFIE) && (USART2->ISR&USART_ISR_TC);
+bool tx_pending(void){
+    return (USART2->CR1&USART_CR1_TXEIE_TXFNFIE)!=0;
 }
 void USART2_IRQHandler(void){
     static char in[12];
@@ -107,13 +107,13 @@ void USART2_IRQHandler(void){
         if(buf[pos])USART2->TDR=buf[pos++];
         else{
             pos=0;USART2->CR1&=~USART_CR1_TXEIE_TXFNFIE;
-
+            QACTIVE_POST_FROM_ISR(uart,&tx_done,&wake,0);
         }
     }
     portYIELD_FROM_ISR(wake);
 }
 QEvt const step=QEVT_INITIALIZER(STEP),check=QEVT_INITIALIZER(CHECK),
-    drop_trig=QEVT_INITIALIZER(DROP_TRIG);
+    tx_done=QEVT_INITIALIZER(TX_DONE),drop_trig=QEVT_INITIALIZER(DROP_TRIG);
 unsigned peaks[5];
 static QActive *owners[5];
 void queue_peak(const void *q,unsigned used){

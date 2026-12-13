@@ -4,8 +4,8 @@
 
 enum Signal {
     TICK=Q_USER_SIG, CHECK, STEP, SAMPLE, BUS_ON, BUS_OFF, EDGE, EXPIRE,
-    LINE, BEAT, MAP_REQ, SAVE_REQ, SAVED, LOAD, LOADED, PRINT,
-    DROP_TRIG, TX_POLL
+    LINE, BEAT, MAP_REQ, SAVE_REQ, SAVED, LOAD, LOADED, PRINT, TX_DONE,
+    DROP_TRIG, TX_TIMEOUT
 };
 enum Output { STATE, SCAN, READING, RELOAD, FAULT, HEART, REPORT, INVALID_CMD, FULL };
 // IRQ allocation and task allocation use different block sizes.
@@ -20,7 +20,7 @@ enum Metric { ADC_TIME,IMU_TIME,PERIOD,JITTER,LOOP,RANGE,SAVE,MAP,REACT,CMD,OUTP
 typedef struct { unsigned n,min,max,sum; } Stat;
 #define MS(n) (((n)*RATE+999u)/1000u)
 extern QActive *const inputs,*const control,*const store,*const uart;
-extern QEvt const step,check,drop_trig;
+extern QEvt const step,check,tx_done,drop_trig;
 void init_inputs_ao(void);
 void init_control(void);
 void init_store(void);
@@ -35,7 +35,7 @@ uint32_t micros(void);
 unsigned stack_peak(void);
 void measure_delay(unsigned *max,unsigned start);
 extern unsigned irq_worst,switch_worst;
-bool sent(void);
+bool tx_pending(void);
 void tx_line(const char *fmt,...);
 bool diagnostic_line(unsigned i);
 void adc_start(unsigned channel);
