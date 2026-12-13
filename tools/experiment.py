@@ -84,7 +84,7 @@ def capture(d,mode,control,port):
                     buffer+=data
                     while b'\n' in buffer:
                         row,buffer=buffer.split(b'\n',1)
-                        if row.startswith((b'ASSERT ',b'FATAL ')):
+                        if b'ASSERT ' in row or b'FATAL ' in row:
                             raise RuntimeError(row.decode(errors='replace'))
                         if row.startswith(b'BOOT '):
                             if boot:raise ValueError('unexpected reset')

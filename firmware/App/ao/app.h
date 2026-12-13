@@ -5,7 +5,7 @@
 enum Signal {
     TICK=Q_USER_SIG, CHECK, STEP, SAMPLE, BUS_ON, BUS_OFF, EDGE, EXPIRE,
     LINE, BEAT, MAP_REQ, SAVE_REQ, SAVED, LOAD, LOADED, PRINT,
-    DROP_TRIG, TX_TIMEOUT
+    DROP_TRIG, TX_POLL
 };
 enum Output { STATE, SCAN, READING, RELOAD, FAULT, HEART, REPORT, INVALID_CMD, FULL };
 // IRQ allocation and task allocation use different block sizes.
@@ -35,7 +35,7 @@ uint32_t micros(void);
 unsigned stack_peak(void);
 void measure_delay(unsigned *max,unsigned start);
 extern unsigned irq_worst,switch_worst;
-bool send_one(unsigned *pos);
+bool sent(void);
 void tx_line(const char *fmt,...);
 bool diagnostic_line(unsigned i);
 void adc_start(unsigned channel);
