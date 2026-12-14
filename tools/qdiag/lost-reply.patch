@@ -1,0 +1,12 @@
+--- a/firmware/App/ao/inputs.c
++++ b/firmware/App/ao/inputs.c
+@@ -73,7 +73,8 @@
+     Msg *p=Q_NEW(Msg,SAMPLE);
+     p->at=me->begin;
+     p->a=me->sel.cell;p->b=me->sel.ready;p->c=result;p->d=me->errors;
+-    p->f=me->request;p->g=me->initial;
++    static unsigned replies;
++    p->f=me->request && ++replies!=2;p->g=me->initial;
+     me->initial=me->request=false;
+     QACTIVE_POST(control,&p->super,0);
+     if(result!=OK)return Q_TRAN(&fault);
