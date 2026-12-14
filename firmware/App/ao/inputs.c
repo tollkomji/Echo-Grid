@@ -71,6 +71,7 @@ static QState finish(Inputs *me,Result result){
     select_cell(&me->sel,me->phase<2?TIMEOUT:OK,me->x,me->y,result,&m);
     lamp(me->sel.ready);
     Msg *p=Q_NEW(Msg,SAMPLE);
+    p->at=me->begin;
     p->a=me->sel.cell;p->b=me->sel.ready;p->c=result;p->d=me->errors;
     p->f=me->request;p->g=me->initial;
     me->initial=me->request=false;

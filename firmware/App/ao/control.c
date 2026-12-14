@@ -101,8 +101,13 @@ static QState idle(Control *me,QEvt const *e){
     }
     return Q_SUPER(&online);
 }
+// A marked reply may be lost. A later sampling cycle then closes the
+// outstanding transaction instead of keeping Control busy indefinitely.
+static bool answers(Control const *me,Msg const *p){
+    return p->f || (int32_t)(p->at-me->sent)>=20000;
+}
 static QState gating(Control *me,QEvt const *e){
-    if(e->sig==SAMPLE && Q_EVT_CAST(Msg)->f){
+    if(e->sig==SAMPLE && answers(me,Q_EVT_CAST(Msg))){
         update(me,Q_EVT_CAST(Msg));measure_delay(&bus_max,me->sent);
         bool go=me->sel.ready && (!me->last || micros()-me->last>=65050);
         print(SCAN,me->at,go,me->sel.cell,0,0,0);
@@ -141,8 +146,10 @@ static void result(Control *me,bool saved){
     add(CMD,micros()-me->at);
 }
 static QState verifying(Control *me,QEvt const *e){
-    if(e->sig==SAMPLE && Q_EVT_CAST(Msg)->f){
+    if(e->sig==SAMPLE && answers(me,Q_EVT_CAST(Msg))){
         update(me,Q_EVT_CAST(Msg));measure_delay(&bus_max,me->sent);
+        // A gap across ECHO cannot prove uninterrupted orientation.
+        if(!Q_EVT_CAST(Msg)->f)me->interrupted=true;
         if(!me->interrupted && accept(&me->grid,me->requested,&me->sel,me->result,me->mm)){
             Image *r=Q_NEW(Image,SAVE_REQ);r->copy=me->grid;
             QACTIVE_POST(store,&r->super,0);
