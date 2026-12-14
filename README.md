@@ -30,3 +30,5 @@ RELOAD порівнює останній цілий знімок із карто
 [Схема взаємодії задач FreeRTOS, обробників переривань і спільних ресурсів](docs/captures/lab4/tasks.svg).
 
 [ЛР5](docs/lab5-report.md) — QP/C 8.1.6 на тому самому ядрі. [Активні об’єкти](docs/qp-design.md) і [зіставлення трьох реалізацій](docs/comparison.md). TASKS, STACK, QSTAT та STATS друкують спільний діагностичний блок до END. Для повторення попередніх реалізацій використовувати теги lab3 і lab4 з їхніми власними командами.
+
+У проєкті використано вихідні файли [QP/C v8.1.6](firmware/Middlewares/qpc/VERSION) за [GPL-3.0-or-later](firmware/Middlewares/qpc/LICENSE.txt). Потрібні модулі та порт FreeRTOS включені у дерево джерел.

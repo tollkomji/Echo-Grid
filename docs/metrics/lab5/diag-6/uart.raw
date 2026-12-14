@@ -1,0 +1,4 @@
+BOOT test=6 git=d0ca6a0c
+DIAG id=6 t=1106 requests=0 done=0 writes=1 wait=0 jitter=0 missed=0
+PEAK sensor=0 logger=10 bus=0 loss=0 fill=9 alarm=26358 finish=30921 stop=0
+END ignored=0 next_done=0

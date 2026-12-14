@@ -1,0 +1,37 @@
+{
+  "mode": "S3",
+  "valid": true,
+  "checks": {
+    "once": true,
+    "end": true,
+    "total": true,
+    "firmware": true,
+    "native": true,
+    "stats": true
+  },
+  "beats": 13,
+  "elapsed_mcu_ms": 60036,
+  "first": [
+    [
+      1,
+      5090
+    ]
+  ],
+  "last": [
+    [
+      13,
+      65126
+    ]
+  ],
+  "end": [
+    "65632"
+  ],
+  "sha256": {
+    "model.hex": "f82575238509c632b08f2849663aa8e6bad47fdbbf0cf8dcbf27c9a8a420fe81",
+    "wokwi.vcd": "a4b1a7fc2b2ea37be876698e9740e30dfda0710d393446010000bbdaf1d7aad5",
+    "firmware.elf": "23a8511fa59bd4e0c4fd8df51ff2a6455467f46f08b73ced40c396384fac6d8c",
+    "uart.raw": "150ae92710a81589e44d2a3c9fbeff1296cc736cc2ba9da2116267ae42a90bdc",
+    "firmware.hex": "5f81ed6c62ad281120270c963b64f7afe6eac3af08f656732ed59d5a1a94c6ea",
+    "input.jsonl": "b0ebe7cebb95ae72a8c5a660c85dcd7dd306fefeac10c54a4c37f62a542fa175"
+  }
+}

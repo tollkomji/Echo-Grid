@@ -1,0 +1,10 @@
+BOOT test=15 git=d0ca6a0c
+STARVE us=206688 events=1288
+WINDOW Sensor us=0
+WINDOW Logger us=0
+WINDOW IDLE us=0
+WINDOW Bus us=0
+WINDOW Middle us=0
+DIAG id=15 t=1106 requests=0 done=0 writes=0 wait=0 jitter=0 missed=0
+PEAK sensor=1 logger=1 bus=0 loss=0 fill=1 alarm=0 finish=0 stop=0
+END ignored=0 next_done=0

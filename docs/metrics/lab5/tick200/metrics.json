@@ -1,0 +1,631 @@
+{
+  "mode": "S3",
+  "git": "BOOT EchoGrid git=b9bad6c5 t=1",
+  "total": {
+    "t": 65169,
+    "active_us": 38168028,
+    "elapsed_ms": 65079,
+    "missed": 0,
+    "msp": 768,
+    "saved": 32,
+    "lost": 14,
+    "erase": 14,
+    "rc": 0,
+    "word": 1
+  },
+  "stats": {
+    "adc": {
+      "n": 3255,
+      "min_us": 340,
+      "avg_us": 355,
+      "max_us": 523,
+      "sum": 1155843
+    },
+    "imu": {
+      "n": 3255,
+      "min_us": 10129,
+      "avg_us": 10247,
+      "max_us": 13013,
+      "sum": 33355697
+    },
+    "period": {
+      "n": 3255,
+      "min_us": 19848,
+      "avg_us": 20000,
+      "max_us": 20173,
+      "sum": 65100020
+    },
+    "jitter": {
+      "n": 3256,
+      "min_us": 0,
+      "avg_us": 3,
+      "max_us": 173,
+      "sum": 11047
+    },
+    "loop": {
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "sum": 0
+    },
+    "echo": {
+      "n": 46,
+      "min_us": 4960,
+      "avg_us": 20295,
+      "max_us": 39871,
+      "sum": 933578
+    },
+    "save": {
+      "n": 46,
+      "min_us": 6854,
+      "avg_us": 19899,
+      "max_us": 39868,
+      "sum": 915372
+    },
+    "map": {
+      "n": 46,
+      "min_us": 73801,
+      "avg_us": 108844,
+      "max_us": 154079,
+      "sum": 5006831
+    },
+    "latency": {
+      "n": 46,
+      "min_us": 17152,
+      "avg_us": 51195,
+      "max_us": 80211,
+      "sum": 2355003
+    },
+    "cmd": {
+      "n": 139,
+      "min_us": 473,
+      "avg_us": 53919,
+      "max_us": 239792,
+      "sum": 7494858
+    },
+    "tx": {
+      "n": 623,
+      "min_us": 733,
+      "avg_us": 7665,
+      "max_us": 57904,
+      "sum": 4775694
+    }
+  },
+  "uart": {
+    "t": 65314,
+    "cell": 4,
+    "ready": 1,
+    "imu": 0,
+    "errors": 0,
+    "reject": 0,
+    "rx": 5361,
+    "ore": 0,
+    "drop": 0,
+    "txerr": 0
+  },
+  "active_pct": 58.649,
+  "widths_us": {
+    "ADC": {
+      "n": 3282,
+      "min": 308.95,
+      "avg": 313.358,
+      "max": 479.85,
+      "p99": 333.0
+    },
+    "IMU": {
+      "n": 3281,
+      "min": 10098.975,
+      "avg": 10217.517,
+      "max": 12982.125,
+      "p99": 10472.05
+    },
+    "TRIG": {
+      "n": 46,
+      "min": 22.0,
+      "avg": 22.484,
+      "max": 23.0,
+      "p99": 23.0
+    },
+    "ECHO": {
+      "n": 46,
+      "min": 4352.7,
+      "avg": 4352.7,
+      "max": 4352.7,
+      "p99": 4352.7
+    },
+    "MAP": {
+      "n": 46,
+      "min": 65370.275,
+      "avg": 97998.208,
+      "max": 140161.925,
+      "p99": 140161.925
+    }
+  },
+  "first_us": {
+    "LD4": 4776.025,
+    "ADC": 99889.55,
+    "IMU": 100234.35,
+    "LF": 525389.625,
+    "MAP": 531946.725,
+    "TRIG": 551680.65,
+    "ECHO": 552002.9,
+    "REPLY": 554165.45
+  },
+  "trigger_spacing_us": {
+    "n": 45,
+    "min": 519940.9,
+    "avg": 1040411.852,
+    "max": 1079975.975,
+    "p99": 1079975.975
+  },
+  "adc_spacing_us": {
+    "n": 3281,
+    "min": 19846.925,
+    "avg": 19999.587,
+    "max": 20184.825,
+    "p99": 20052.4
+  },
+  "scans": 46,
+  "accepted": 46,
+  "mm": {
+    "n": 46,
+    "min": 740,
+    "avg": 740,
+    "max": 740,
+    "p99": 740
+  },
+  "reload": [],
+  "ready_edges_ms": [
+    [
+      4.776025,
+      1
+    ],
+    [
+      113.316725,
+      0
+    ],
+    [
+      190.5523,
+      1
+    ]
+  ],
+  "cases": [
+    {
+      "begin": 531946725,
+      "end": 635294100,
+      "request": 534339525,
+      "response": 554165450,
+      "inside": true,
+      "vcd_us": 19825.925,
+      "mcu_us": 19791
+    },
+    {
+      "begin": 1593042950,
+      "end": 1717229150,
+      "request": 1586572300,
+      "response": 1657325375,
+      "inside": false,
+      "vcd_us": 70753.075,
+      "mcu_us": 70719
+    },
+    {
+      "begin": 2652698875,
+      "end": 2777199550,
+      "request": 2643106300,
+      "response": 2717241025,
+      "inside": false,
+      "vcd_us": 74134.725,
+      "mcu_us": 74100
+    },
+    {
+      "begin": 3711859550,
+      "end": 3815380475,
+      "request": 3716543125,
+      "response": 3733847525,
+      "inside": true,
+      "vcd_us": 17304.4,
+      "mcu_us": 18266
+    },
+    {
+      "begin": 4772247225,
+      "end": 4897366950,
+      "request": 4762042625,
+      "response": 4836992875,
+      "inside": false,
+      "vcd_us": 74950.25,
+      "mcu_us": 37445
+    },
+    {
+      "begin": 5817939275,
+      "end": 5933286450,
+      "request": 5825978400,
+      "response": 5853703925,
+      "inside": true,
+      "vcd_us": 27725.525,
+      "mcu_us": 27696
+    },
+    {
+      "begin": 6876266200,
+      "end": 6997395200,
+      "request": 6888157825,
+      "response": 6913693850,
+      "inside": true,
+      "vcd_us": 25536.025,
+      "mcu_us": 25505
+    },
+    {
+      "begin": 7952122075,
+      "end": 8077322950,
+      "request": 7957553325,
+      "response": 8017266625,
+      "inside": true,
+      "vcd_us": 59713.3,
+      "mcu_us": 59679
+    },
+    {
+      "begin": 9011734650,
+      "end": 9119382225,
+      "request": 9014191350,
+      "response": 9033734600,
+      "inside": true,
+      "vcd_us": 19543.25,
+      "mcu_us": 19509
+    },
+    {
+      "begin": 10072648300,
+      "end": 10212810225,
+      "request": 10065859050,
+      "response": 10137189700,
+      "inside": false,
+      "vcd_us": 71330.65,
+      "mcu_us": 71296
+    },
+    {
+      "begin": 10576316500,
+      "end": 10693228950,
+      "request": 10583048250,
+      "response": 10613366350,
+      "inside": true,
+      "vcd_us": 30318.1,
+      "mcu_us": 30280
+    },
+    {
+      "begin": 11211748875,
+      "end": 11335259575,
+      "request": 11223782025,
+      "response": 11253593175,
+      "inside": true,
+      "vcd_us": 29811.15,
+      "mcu_us": 29779
+    },
+    {
+      "begin": 12254833600,
+      "end": 12377288100,
+      "request": 12268993600,
+      "response": 12293571275,
+      "inside": true,
+      "vcd_us": 24577.675,
+      "mcu_us": 24545
+    },
+    {
+      "begin": 13311532050,
+      "end": 13435215575,
+      "request": 13325801100,
+      "response": 13353565175,
+      "inside": true,
+      "vcd_us": 27764.075,
+      "mcu_us": 27732
+    },
+    {
+      "begin": 14391647975,
+      "end": 14515199050,
+      "request": 14399321575,
+      "response": 14433531175,
+      "inside": true,
+      "vcd_us": 34209.6,
+      "mcu_us": 35177
+    },
+    {
+      "begin": 15451501925,
+      "end": 15575179200,
+      "request": 15463295475,
+      "response": 15493509850,
+      "inside": true,
+      "vcd_us": 30214.375,
+      "mcu_us": 31182
+    },
+    {
+      "begin": 16511524900,
+      "end": 16639209325,
+      "request": 16528077975,
+      "response": 16553379775,
+      "inside": true,
+      "vcd_us": 25301.8,
+      "mcu_us": 25270
+    },
+    {
+      "begin": 17571506800,
+      "end": 17679220900,
+      "request": 17576353725,
+      "response": 17593541700,
+      "inside": true,
+      "vcd_us": 17187.975,
+      "mcu_us": 17152
+    },
+    {
+      "begin": 18631481225,
+      "end": 18755104725,
+      "request": 18642996175,
+      "response": 18673442600,
+      "inside": true,
+      "vcd_us": 30446.425,
+      "mcu_us": 30414
+    },
+    {
+      "begin": 19692786850,
+      "end": 19817135350,
+      "request": 19703354725,
+      "response": 19733416525,
+      "inside": true,
+      "vcd_us": 30061.8,
+      "mcu_us": 30029
+    },
+    {
+      "begin": 20772605375,
+      "end": 20857076700,
+      "request": 20766039625,
+      "response": 20813334525,
+      "inside": false,
+      "vcd_us": 47294.9,
+      "mcu_us": 47262
+    },
+    {
+      "begin": 21811514350,
+      "end": 21895313225,
+      "request": 21817790975,
+      "response": 21873216925,
+      "inside": true,
+      "vcd_us": 55425.95,
+      "mcu_us": 55395
+    },
+    {
+      "begin": 22892233450,
+      "end": 22977035275,
+      "request": 22884839850,
+      "response": 22933208850,
+      "inside": false,
+      "vcd_us": 48369.0,
+      "mcu_us": 48338
+    },
+    {
+      "begin": 23951776750,
+      "end": 24032919050,
+      "request": 23952184075,
+      "response": 23993294775,
+      "inside": true,
+      "vcd_us": 41110.7,
+      "mcu_us": 41080
+    },
+    {
+      "begin": 25012756300,
+      "end": 25134961075,
+      "request": 25007609875,
+      "response": 25053245675,
+      "inside": false,
+      "vcd_us": 45635.8,
+      "mcu_us": 45604
+    },
+    {
+      "begin": 26071375525,
+      "end": 26152878625,
+      "request": 26076395425,
+      "response": 26113252850,
+      "inside": true,
+      "vcd_us": 36857.425,
+      "mcu_us": 36826
+    },
+    {
+      "begin": 27132158125,
+      "end": 27216946450,
+      "request": 27127076175,
+      "response": 27173140525,
+      "inside": false,
+      "vcd_us": 46064.35,
+      "mcu_us": 46032
+    },
+    {
+      "begin": 28191252800,
+      "end": 28272833475,
+      "request": 28194044725,
+      "response": 28233212175,
+      "inside": true,
+      "vcd_us": 39167.45,
+      "mcu_us": 39136
+    },
+    {
+      "begin": 29251671125,
+      "end": 29332809375,
+      "request": 29254657050,
+      "response": 29293184850,
+      "inside": true,
+      "vcd_us": 38527.8,
+      "mcu_us": 38496
+    },
+    {
+      "begin": 30311257525,
+      "end": 30393129675,
+      "request": 30321524725,
+      "response": 30373075100,
+      "inside": true,
+      "vcd_us": 51550.375,
+      "mcu_us": 51518
+    },
+    {
+      "begin": 31371583000,
+      "end": 31436953275,
+      "request": 31370680600,
+      "response": 31450927175,
+      "inside": false,
+      "vcd_us": 80246.575,
+      "mcu_us": 80211
+    },
+    {
+      "begin": 32435948125,
+      "end": 32510800575,
+      "request": 32434763200,
+      "response": 32511064300,
+      "inside": false,
+      "vcd_us": 76301.1,
+      "mcu_us": 76272
+    },
+    {
+      "begin": 33497082525,
+      "end": 33570777000,
+      "request": 33495903325,
+      "response": 33571041725,
+      "inside": false,
+      "vcd_us": 75138.4,
+      "mcu_us": 75108
+    },
+    {
+      "begin": 34571778400,
+      "end": 34652565800,
+      "request": 34559304425,
+      "response": 34632983600,
+      "inside": false,
+      "vcd_us": 73679.175,
+      "mcu_us": 73650
+    },
+    {
+      "begin": 35635254225,
+      "end": 35710740175,
+      "request": 35633953700,
+      "response": 35711004400,
+      "inside": false,
+      "vcd_us": 77050.7,
+      "mcu_us": 77022
+    },
+    {
+      "begin": 36692068700,
+      "end": 36774565675,
+      "request": 36685599300,
+      "response": 36752938925,
+      "inside": false,
+      "vcd_us": 67339.625,
+      "mcu_us": 67310
+    },
+    {
+      "begin": 37751618900,
+      "end": 37832499550,
+      "request": 37740044450,
+      "response": 37812918850,
+      "inside": false,
+      "vcd_us": 72874.4,
+      "mcu_us": 72845
+    },
+    {
+      "begin": 38813329025,
+      "end": 38890673675,
+      "request": 38812143575,
+      "response": 38890937650,
+      "inside": false,
+      "vcd_us": 78794.075,
+      "mcu_us": 78765
+    },
+    {
+      "begin": 39871585225,
+      "end": 39952453125,
+      "request": 39863868225,
+      "response": 39932873175,
+      "inside": false,
+      "vcd_us": 69004.95,
+      "mcu_us": 68976
+    },
+    {
+      "begin": 40916288450,
+      "end": 40990630675,
+      "request": 40914838775,
+      "response": 40990894650,
+      "inside": false,
+      "vcd_us": 76055.875,
+      "mcu_us": 76027
+    },
+    {
+      "begin": 41995888450,
+      "end": 42070608400,
+      "request": 41994706325,
+      "response": 42070872150,
+      "inside": false,
+      "vcd_us": 76165.825,
+      "mcu_us": 76137
+    },
+    {
+      "begin": 43053200425,
+      "end": 43130586325,
+      "request": 43051891750,
+      "response": 43130850050,
+      "inside": false,
+      "vcd_us": 78958.3,
+      "mcu_us": 78930
+    },
+    {
+      "begin": 44114558575,
+      "end": 44190564250,
+      "request": 44110642450,
+      "response": 44190827975,
+      "inside": false,
+      "vcd_us": 80185.525,
+      "mcu_us": 80157
+    },
+    {
+      "begin": 45171478550,
+      "end": 45252344700,
+      "request": 45164452225,
+      "response": 45232762775,
+      "inside": false,
+      "vcd_us": 68310.55,
+      "mcu_us": 68281
+    },
+    {
+      "begin": 46231437175,
+      "end": 46312324625,
+      "request": 46221376700,
+      "response": 46292740925,
+      "inside": false,
+      "vcd_us": 71364.225,
+      "mcu_us": 71335
+    },
+    {
+      "begin": 47293191600,
+      "end": 47370498000,
+      "request": 47292009175,
+      "response": 47370761725,
+      "inside": false,
+      "vcd_us": 78752.55,
+      "mcu_us": 78724
+    }
+  ],
+  "inside": {
+    "n": 22,
+    "min": 17187.975,
+    "avg": 32371.868,
+    "max": 59713.3,
+    "p99": 59713.3
+  },
+  "delta": {
+    "n": 46,
+    "min": -967.625,
+    "avg": 781.146,
+    "max": 37505.25,
+    "p99": 37505.25
+  },
+  "files": {
+    "model.hex": "f82575238509c632b08f2849663aa8e6bad47fdbbf0cf8dcbf27c9a8a420fe81",
+    "wokwi.vcd": "a4b1a7fc2b2ea37be876698e9740e30dfda0710d393446010000bbdaf1d7aad5",
+    "firmware.elf": "23a8511fa59bd4e0c4fd8df51ff2a6455467f46f08b73ced40c396384fac6d8c",
+    "uart.raw": "150ae92710a81589e44d2a3c9fbeff1296cc736cc2ba9da2116267ae42a90bdc",
+    "firmware.hex": "5f81ed6c62ad281120270c963b64f7afe6eac3af08f656732ed59d5a1a94c6ea",
+    "input.jsonl": "b0ebe7cebb95ae72a8c5a660c85dcd7dd306fefeac10c54a4c37f62a542fa175"
+  }
+}
