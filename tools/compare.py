@@ -3,7 +3,16 @@ from pathlib import Path
 import json,re
 def load(root,scenario):
     d=Path(root)/scenario
-    v=json.loads((d/'metrics.json').read_text())
+    # Archived runs can have a prefix, e.g. guard-S2/S2.result.json.
+    results=list(d.glob('*.result.json'))
+    if len(results)>1:
+        raise ValueError(f'Ambiguous verdict in {d}')
+    verdict=json.loads(results[0].read_text()) if results else {}
+    failed=verdict.get('valid') is False
+    path=d/('observed.json' if failed else 'metrics.json')
+    v=json.loads(path.read_text())
+    if failed:
+        v['failed']=[k for k,passed in verdict['checks'].items() if not passed]
     raw=(d/'uart.raw').read_text()
     def get(pattern):
         return [dict((k,int(z)) for k,z in re.findall(r'(\w+)=(\d+)\b',s))
@@ -22,9 +31,10 @@ if __name__=='__main__':
     for m in sys.argv[1:] or ['S1','S2','S3','noecho','boundary','sweep']:
         for lab in [3,4,5]:
             root=Path('docs/metrics')/f'lab{lab}'
-            if not (root/m/'metrics.json').exists():continue
+            if not any((root/m/name).exists() for name in ('metrics.json','observed.json')):continue
             v=load(root,m)
-            print(m,lab, 'n,latency,jitter,missed,active,drop,saved,stack,idle,OS',
+            label=['FAILED ('+', '.join(v['failed'])+')'] if 'failed' in v else []
+            print(m,lab,*label, 'n,latency,jitter,missed,active,drop,saved,stack,idle,OS',
                   v['stats']['period']['n'],v['stats']['latency']['max_us'],
                   v['stats']['jitter']['max_us'],v['total']['missed'],
                   v['active_pct'],v['uart']['drop'],v['total']['saved'],v['total']['msp'],

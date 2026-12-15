@@ -1,0 +1,2150 @@
+BOOT EchoGrid git=9dc54b5d t=1
+RESTORE slot_plus1=0 id=0
+STATUS t=106 cell=0 ready=0 imu=0 errors=0 reject=0 rx=0 ore=0 drop=0 txerr=0
+BEAT n=1 t=5090 id=0 lost=0 missed=0 msp=584
+SCAN t=5143 us=30437 go=1 cell=4
+R id=1 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=2 t=10090 id=1 lost=0 missed=0 msp=584
+SCAN t=10143 us=30288 go=1 cell=4
+R id=2 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=3 t=15090 id=2 lost=0 missed=0 msp=596
+SCAN t=15143 us=30427 go=1 cell=4
+R id=3 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=4 t=20090 id=3 lost=0 missed=0 msp=620
+SCAN t=20143 us=30065 go=1 cell=4
+R id=4 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=5 t=25090 id=4 lost=0 missed=0 msp=620
+SCAN t=25143 us=30002 go=1 cell=4
+R id=5 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=6 t=30090 id=5 lost=0 missed=0 msp=620
+SCAN t=30143 us=30838 go=1 cell=4
+R id=6 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=7 t=35090 id=6 lost=0 missed=0 msp=620
+SCAN t=35143 us=30676 go=1 cell=4
+R id=7 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=8 t=40090 id=7 lost=0 missed=0 msp=620
+SCAN t=40143 us=29710 go=1 cell=4
+R id=8 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=9 t=45090 id=8 lost=0 missed=0 msp=620
+SCAN t=45143 us=29548 go=1 cell=4
+R id=9 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=10 t=50090 id=9 lost=0 missed=0 msp=620
+SCAN t=50143 us=30189 go=1 cell=4
+R id=10 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=11 t=55090 id=10 lost=0 missed=0 msp=620
+SCAN t=55143 us=29326 go=1 cell=4
+R id=11 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=12 t=60090 id=11 lost=0 missed=0 msp=620
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+SCAN t=60145 us=32026 go=1 cell=4
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+R id=12 pulse=4354 mm=740 code=0 accepted=1 saved=1
+0,1,0,0,0,0,0,0
+11,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=13 t=65090 id=12 lost=0 missed=0 msp=620
+SCAN t=65143 us=29012 go=1 cell=4
+R id=13 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=14 t=70090 id=13 lost=0 missed=0 msp=620
+SCAN t=70143 us=28949 go=1 cell=4
+R id=14 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=15 t=75090 id=14 lost=0 missed=0 msp=644
+SCAN t=75143 us=28776 go=1 cell=4
+R id=15 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=16 t=80090 id=15 lost=0 missed=0 msp=644
+SCAN t=80143 us=28705 go=1 cell=4
+R id=16 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=17 t=85090 id=16 lost=0 missed=0 msp=644
+SCAN t=85143 us=28541 go=1 cell=4
+R id=17 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=18 t=90090 id=17 lost=0 missed=0 msp=644
+SCAN t=90143 us=28573 go=1 cell=4
+R id=18 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=19 t=95090 id=18 lost=0 missed=0 msp=644
+SCAN t=95143 us=28610 go=1 cell=4
+R id=19 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=20 t=100090 id=19 lost=0 missed=0 msp=644
+SCAN t=100143 us=28249 go=1 cell=4
+R id=20 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=21 t=105090 id=20 lost=0 missed=0 msp=644
+SCAN t=105143 us=28578 go=1 cell=4
+R id=21 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=22 t=110090 id=21 lost=0 missed=0 msp=644
+SCAN t=110143 us=27910 go=1 cell=4
+R id=22 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=23 t=115090 id=22 lost=0 missed=0 msp=644
+SCAN t=115143 us=27845 go=1 cell=4
+R id=23 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=24 t=120090 id=23 lost=0 missed=0 msp=644
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+SCAN t=120145 us=29639 go=1 cell=4
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+R id=24 pulse=4354 mm=740 code=0 accepted=1 saved=1
+0,1,0,0,0,0,0,0
+23,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=25 t=125090 id=24 lost=0 missed=0 msp=644
+SCAN t=125143 us=27714 go=1 cell=4
+R id=25 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=26 t=130090 id=25 lost=0 missed=0 msp=644
+SCAN t=130143 us=27547 go=1 cell=4
+R id=26 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=27 t=135090 id=26 lost=0 missed=0 msp=644
+SCAN t=135143 us=27375 go=1 cell=4
+R id=27 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=28 t=140090 id=27 lost=0 missed=0 msp=644
+SCAN t=140143 us=27208 go=1 cell=4
+R id=28 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=29 t=145090 id=28 lost=0 missed=0 msp=644
+SCAN t=145143 us=27133 go=1 cell=4
+R id=29 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=30 t=150090 id=29 lost=0 missed=0 msp=644
+SCAN t=150143 us=27129 go=1 cell=4
+R id=30 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=31 t=155090 id=30 lost=0 missed=0 msp=644
+SCAN t=155143 us=26363 go=1 cell=4
+R id=31 pulse=4354 mm=740 code=0 accepted=1 saved=1
+BEAT n=32 t=160090 id=31 lost=0 missed=0 msp=644
+SCAN t=160143 us=27097 go=1 cell=4
+R id=32 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=33 t=165090 id=32 lost=0 missed=0 msp=664
+SCAN t=165123 us=14515 go=1 cell=4
+R id=33 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=34 t=170090 id=33 lost=1 missed=0 msp=664
+SCAN t=170123 us=14451 go=1 cell=4
+R id=34 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=35 t=175090 id=34 lost=2 missed=0 msp=664
+SCAN t=175123 us=14682 go=1 cell=4
+R id=35 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=36 t=180090 id=35 lost=3 missed=0 msp=664
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+SCAN t=180125 us=16785 go=1 cell=4
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+R id=36 pulse=4354 mm=740 code=0 accepted=1 saved=0
+0,1,0,0,0,0,0,0
+35,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=37 t=185090 id=36 lost=4 missed=0 msp=664
+SCAN t=185123 us=14155 go=1 cell=4
+R id=37 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=38 t=190090 id=37 lost=5 missed=0 msp=664
+SCAN t=190123 us=14385 go=1 cell=4
+R id=38 pulse=4355 mm=740 code=0 accepted=1 saved=0
+BEAT n=39 t=195090 id=38 lost=6 missed=0 msp=664
+SCAN t=195123 us=13915 go=1 cell=4
+R id=39 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=40 t=200090 id=39 lost=7 missed=0 msp=664
+SCAN t=200143 us=29866 go=1 cell=4
+R id=40 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=41 t=205090 id=40 lost=8 missed=0 msp=664
+SCAN t=205143 us=29302 go=1 cell=4
+R id=41 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=42 t=210090 id=41 lost=9 missed=0 msp=664
+SCAN t=210143 us=29233 go=1 cell=4
+R id=42 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=43 t=215090 id=42 lost=10 missed=0 msp=664
+SCAN t=215143 us=28966 go=1 cell=4
+R id=43 pulse=4355 mm=740 code=0 accepted=1 saved=0
+BEAT n=44 t=220090 id=43 lost=11 missed=0 msp=664
+SCAN t=220143 us=29004 go=1 cell=4
+R id=44 pulse=4355 mm=740 code=0 accepted=1 saved=0
+BEAT n=45 t=225090 id=44 lost=12 missed=0 msp=664
+SCAN t=225143 us=28834 go=1 cell=4
+R id=45 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=46 t=230090 id=45 lost=13 missed=0 msp=664
+SCAN t=230143 us=29662 go=1 cell=4
+R id=46 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=47 t=235090 id=46 lost=14 missed=0 msp=664
+SCAN t=235143 us=28598 go=1 cell=4
+R id=47 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=48 t=240090 id=47 lost=15 missed=0 msp=664
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+47,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+SCAN t=240145 us=35029 go=1 cell=4
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+R id=48 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=49 t=245090 id=48 lost=16 missed=0 msp=664
+SCAN t=245183 us=72659 go=1 cell=4
+R id=48 pulse=4355 mm=740 code=0 accepted=0 saved=0
+BEAT n=50 t=250090 id=48 lost=16 missed=0 msp=664
+SCAN t=250145 us=34557 go=1 cell=4
+R id=49 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=51 t=255090 id=49 lost=17 missed=0 msp=664
+SCAN t=255163 us=52236 go=1 cell=4
+R id=50 pulse=4354 mm=740 code=0 accepted=1 saved=0
+BEAT n=52 t=260090 id=50 lost=18 missed=0 msp=664
+BEAT n=53 t=265090 id=50 lost=18 missed=248 msp=664
+SCAN t=265099 us=814 go=0 cell=4
+BEAT n=54 t=270090 id=50 lost=18 missed=498 msp=664
+SCAN t=270103 us=809 go=0 cell=4
+BEAT n=55 t=275090 id=50 lost=18 missed=748 msp=664
+SCAN t=275103 us=806 go=0 cell=4
+BEAT n=56 t=280090 id=50 lost=18 missed=998 msp=664
+SCAN t=280103 us=747 go=0 cell=4
+BEAT n=57 t=285090 id=50 lost=18 missed=1248 msp=664
+SCAN t=285104 us=756 go=0 cell=4
+BEAT n=58 t=290090 id=50 lost=18 missed=1498 msp=664
+SCAN t=290099 us=746 go=0 cell=4
+BEAT n=59 t=295090 id=50 lost=18 missed=1748 msp=664
+SCAN t=295112 us=815 go=0 cell=4
+BEAT n=60 t=300090 id=50 lost=18 missed=1998 msp=664
+SCAN t=300100 us=1241 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=61 t=305090 id=50 lost=18 missed=2248 msp=664
+SCAN t=305100 us=805 go=0 cell=4
+BEAT n=62 t=310090 id=50 lost=18 missed=2498 msp=664
+SCAN t=310100 us=813 go=0 cell=4
+BEAT n=63 t=315090 id=50 lost=18 missed=2748 msp=664
+SCAN t=315100 us=813 go=0 cell=4
+BEAT n=64 t=320090 id=50 lost=18 missed=2998 msp=664
+SCAN t=320100 us=814 go=0 cell=4
+BEAT n=65 t=325090 id=50 lost=18 missed=3248 msp=664
+SCAN t=325100 us=814 go=0 cell=4
+BEAT n=66 t=330090 id=50 lost=18 missed=3498 msp=664
+SCAN t=330100 us=804 go=0 cell=4
+BEAT n=67 t=335090 id=50 lost=18 missed=3748 msp=664
+SCAN t=335105 us=814 go=0 cell=4
+BEAT n=68 t=340090 id=50 lost=18 missed=3998 msp=664
+SCAN t=340105 us=812 go=0 cell=4
+BEAT n=69 t=345090 id=50 lost=18 missed=4248 msp=664
+SCAN t=345105 us=808 go=0 cell=4
+BEAT n=70 t=350090 id=50 lost=18 missed=4498 msp=664
+SCAN t=350105 us=812 go=0 cell=4
+BEAT n=71 t=355090 id=50 lost=18 missed=4748 msp=664
+SCAN t=355105 us=814 go=0 cell=4
+BEAT n=72 t=360090 id=50 lost=18 missed=4998 msp=664
+SCAN t=360106 us=1293 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=73 t=365090 id=50 lost=18 missed=5248 msp=664
+SCAN t=365105 us=810 go=0 cell=4
+BEAT n=74 t=370090 id=50 lost=18 missed=5498 msp=664
+SCAN t=370104 us=752 go=0 cell=4
+BEAT n=75 t=375090 id=50 lost=18 missed=5748 msp=664
+SCAN t=375101 us=809 go=0 cell=4
+BEAT n=76 t=380090 id=50 lost=18 missed=5998 msp=664
+SCAN t=380101 us=811 go=0 cell=4
+BEAT n=77 t=385090 id=50 lost=18 missed=6248 msp=664
+SCAN t=385101 us=752 go=0 cell=4
+BEAT n=78 t=390090 id=50 lost=18 missed=6498 msp=664
+SCAN t=390101 us=812 go=0 cell=4
+BEAT n=79 t=395090 id=50 lost=18 missed=6748 msp=664
+SCAN t=395102 us=813 go=0 cell=4
+BEAT n=80 t=400090 id=50 lost=18 missed=6998 msp=664
+SCAN t=400106 us=808 go=0 cell=4
+BEAT n=81 t=405090 id=50 lost=18 missed=7248 msp=664
+SCAN t=405106 us=817 go=0 cell=4
+BEAT n=82 t=410090 id=50 lost=18 missed=7498 msp=664
+SCAN t=410106 us=810 go=0 cell=4
+BEAT n=83 t=415090 id=50 lost=18 missed=7748 msp=664
+SCAN t=415106 us=813 go=0 cell=4
+BEAT n=84 t=420090 id=50 lost=18 missed=7998 msp=664
+SCAN t=420103 us=1291 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=85 t=425090 id=50 lost=18 missed=8248 msp=664
+SCAN t=425102 us=808 go=0 cell=4
+BEAT n=86 t=430090 id=50 lost=18 missed=8498 msp=664
+SCAN t=430102 us=748 go=0 cell=4
+BEAT n=87 t=435090 id=50 lost=18 missed=8748 msp=664
+SCAN t=435102 us=752 go=0 cell=4
+BEAT n=88 t=440090 id=50 lost=18 missed=8998 msp=664
+SCAN t=440103 us=810 go=0 cell=4
+BEAT n=89 t=445090 id=50 lost=18 missed=9248 msp=664
+SCAN t=445102 us=749 go=0 cell=4
+BEAT n=90 t=450090 id=50 lost=18 missed=9498 msp=664
+SCAN t=450099 us=810 go=0 cell=4
+BEAT n=91 t=455090 id=50 lost=18 missed=9748 msp=664
+SCAN t=455099 us=814 go=0 cell=4
+BEAT n=92 t=460090 id=50 lost=18 missed=9998 msp=664
+SCAN t=460099 us=820 go=0 cell=4
+BEAT n=93 t=465090 id=50 lost=18 missed=10248 msp=664
+SCAN t=465103 us=812 go=0 cell=4
+BEAT n=94 t=470090 id=50 lost=18 missed=10498 msp=664
+SCAN t=470099 us=813 go=0 cell=4
+BEAT n=95 t=475090 id=50 lost=18 missed=10748 msp=664
+SCAN t=475099 us=813 go=0 cell=4
+BEAT n=96 t=480090 id=50 lost=18 missed=10998 msp=664
+SCAN t=480100 us=1287 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=97 t=485090 id=50 lost=18 missed=11248 msp=664
+SCAN t=485099 us=813 go=0 cell=4
+BEAT n=98 t=490090 id=50 lost=18 missed=11498 msp=664
+SCAN t=490099 us=747 go=0 cell=4
+BEAT n=99 t=495090 id=50 lost=18 missed=11748 msp=664
+SCAN t=495104 us=815 go=0 cell=4
+BEAT n=100 t=500090 id=50 lost=18 missed=11998 msp=664
+SCAN t=500104 us=818 go=0 cell=4
+BEAT n=101 t=505090 id=50 lost=18 missed=12248 msp=664
+SCAN t=505104 us=812 go=0 cell=4
+BEAT n=102 t=510090 id=50 lost=18 missed=12498 msp=664
+SCAN t=510108 us=813 go=0 cell=4
+BEAT n=103 t=515090 id=50 lost=18 missed=12748 msp=664
+SCAN t=515103 us=751 go=0 cell=4
+BEAT n=104 t=520090 id=50 lost=18 missed=12998 msp=664
+SCAN t=520104 us=808 go=0 cell=4
+BEAT n=105 t=525090 id=50 lost=18 missed=13248 msp=664
+SCAN t=525104 us=778 go=0 cell=4
+BEAT n=106 t=530090 id=50 lost=18 missed=13498 msp=664
+SCAN t=530104 us=813 go=0 cell=4
+BEAT n=107 t=535090 id=50 lost=18 missed=13748 msp=664
+SCAN t=535104 us=814 go=0 cell=4
+BEAT n=108 t=540090 id=50 lost=18 missed=13998 msp=664
+SCAN t=540105 us=1242 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=109 t=545090 id=50 lost=18 missed=14248 msp=664
+SCAN t=545112 us=811 go=0 cell=4
+BEAT n=110 t=550090 id=50 lost=18 missed=14498 msp=664
+SCAN t=550105 us=819 go=0 cell=4
+BEAT n=111 t=555090 id=50 lost=18 missed=14748 msp=664
+SCAN t=555105 us=807 go=0 cell=4
+BEAT n=112 t=560090 id=50 lost=18 missed=14998 msp=664
+SCAN t=560105 us=814 go=0 cell=4
+BEAT n=113 t=565090 id=50 lost=18 missed=15248 msp=664
+SCAN t=565101 us=813 go=0 cell=4
+BEAT n=114 t=570090 id=50 lost=18 missed=15498 msp=664
+SCAN t=570101 us=812 go=0 cell=4
+BEAT n=115 t=575090 id=50 lost=18 missed=15748 msp=664
+SCAN t=575105 us=774 go=0 cell=4
+BEAT n=116 t=580090 id=50 lost=18 missed=15998 msp=664
+SCAN t=580105 us=752 go=0 cell=4
+BEAT n=117 t=585090 id=50 lost=18 missed=16248 msp=664
+SCAN t=585105 us=807 go=0 cell=4
+BEAT n=118 t=590090 id=50 lost=18 missed=16498 msp=664
+SCAN t=590105 us=751 go=0 cell=4
+BEAT n=119 t=595090 id=50 lost=18 missed=16748 msp=664
+SCAN t=595106 us=808 go=0 cell=4
+BEAT n=120 t=600090 id=50 lost=18 missed=16998 msp=664
+SCAN t=600105 us=1243 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=121 t=605090 id=50 lost=18 missed=17248 msp=664
+SCAN t=605106 us=813 go=0 cell=4
+BEAT n=122 t=610090 id=50 lost=18 missed=17498 msp=664
+SCAN t=610106 us=814 go=0 cell=4
+BEAT n=123 t=615090 id=50 lost=18 missed=17748 msp=664
+SCAN t=615101 us=811 go=0 cell=4
+BEAT n=124 t=620090 id=50 lost=18 missed=17998 msp=664
+SCAN t=620102 us=809 go=0 cell=4
+BEAT n=125 t=625090 id=50 lost=18 missed=18248 msp=664
+SCAN t=625102 us=770 go=0 cell=4
+BEAT n=126 t=630090 id=50 lost=18 missed=18498 msp=664
+SCAN t=630102 us=750 go=0 cell=4
+BEAT n=127 t=635090 id=50 lost=18 missed=18748 msp=664
+SCAN t=635111 us=1201 go=0 cell=4
+BEAT n=128 t=640090 id=50 lost=18 missed=18998 msp=664
+SCAN t=640103 us=812 go=0 cell=4
+BEAT n=129 t=645090 id=50 lost=18 missed=19248 msp=664
+SCAN t=645103 us=812 go=0 cell=4
+BEAT n=130 t=650090 id=50 lost=18 missed=19498 msp=664
+SCAN t=650107 us=815 go=0 cell=4
+BEAT n=131 t=655090 id=50 lost=18 missed=19748 msp=664
+SCAN t=655099 us=812 go=0 cell=4
+BEAT n=132 t=660090 id=50 lost=18 missed=19998 msp=664
+SCAN t=660099 us=1236 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=133 t=665090 id=50 lost=18 missed=20248 msp=664
+SCAN t=665099 us=813 go=0 cell=4
+BEAT n=134 t=670090 id=50 lost=18 missed=20498 msp=664
+SCAN t=670115 us=814 go=0 cell=4
+BEAT n=135 t=675090 id=50 lost=18 missed=20748 msp=664
+SCAN t=675099 us=816 go=0 cell=4
+BEAT n=136 t=680090 id=50 lost=18 missed=20998 msp=664
+SCAN t=680098 us=795 go=0 cell=4
+BEAT n=137 t=685090 id=50 lost=18 missed=21248 msp=664
+SCAN t=685132 us=20551 go=0 cell=4
+BEAT n=138 t=690090 id=50 lost=18 missed=21498 msp=664
+SCAN t=690104 us=813 go=0 cell=4
+BEAT n=139 t=695090 id=50 lost=18 missed=21748 msp=664
+SCAN t=695112 us=942 go=0 cell=4
+BEAT n=140 t=700090 id=50 lost=18 missed=21998 msp=664
+SCAN t=700112 us=813 go=0 cell=4
+BEAT n=141 t=705090 id=50 lost=18 missed=22248 msp=664
+SCAN t=705108 us=807 go=0 cell=4
+BEAT n=142 t=710090 id=50 lost=18 missed=22498 msp=664
+SCAN t=710108 us=806 go=0 cell=4
+BEAT n=143 t=715090 id=50 lost=18 missed=22748 msp=664
+SCAN t=715108 us=813 go=0 cell=4
+BEAT n=144 t=720090 id=50 lost=18 missed=22998 msp=664
+SCAN t=720101 us=1245 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=145 t=725090 id=50 lost=18 missed=23248 msp=664
+SCAN t=725101 us=808 go=0 cell=4
+BEAT n=146 t=730090 id=50 lost=18 missed=23498 msp=664
+SCAN t=730101 us=806 go=0 cell=4
+BEAT n=147 t=735090 id=50 lost=18 missed=23748 msp=664
+SCAN t=735101 us=814 go=0 cell=4
+BEAT n=148 t=740090 id=50 lost=18 missed=23998 msp=664
+SCAN t=740100 us=810 go=0 cell=4
+BEAT n=149 t=745090 id=50 lost=18 missed=24248 msp=664
+SCAN t=745100 us=811 go=0 cell=4
+BEAT n=150 t=750090 id=50 lost=18 missed=24498 msp=664
+SCAN t=750101 us=1794 go=0 cell=4
+BEAT n=151 t=755090 id=50 lost=18 missed=24748 msp=664
+SCAN t=755100 us=814 go=0 cell=4
+BEAT n=152 t=760090 id=50 lost=18 missed=24998 msp=664
+SCAN t=760110 us=811 go=0 cell=4
+BEAT n=153 t=765090 id=50 lost=18 missed=25248 msp=664
+SCAN t=765110 us=806 go=0 cell=4
+BEAT n=154 t=770090 id=50 lost=18 missed=25498 msp=664
+SCAN t=770102 us=813 go=0 cell=4
+BEAT n=155 t=775090 id=50 lost=18 missed=25748 msp=664
+SCAN t=775102 us=812 go=0 cell=4
+BEAT n=156 t=780090 id=50 lost=18 missed=25998 msp=664
+SCAN t=780103 us=1291 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=157 t=785090 id=50 lost=18 missed=26248 msp=664
+SCAN t=785103 us=810 go=0 cell=4
+BEAT n=158 t=790090 id=50 lost=18 missed=26498 msp=664
+SCAN t=790115 us=812 go=0 cell=4
+BEAT n=159 t=795090 id=50 lost=18 missed=26748 msp=664
+SCAN t=795107 us=813 go=0 cell=4
+BEAT n=160 t=800090 id=50 lost=18 missed=26998 msp=664
+SCAN t=800107 us=812 go=0 cell=4
+BEAT n=161 t=805090 id=50 lost=18 missed=27248 msp=664
+SCAN t=805111 us=1195 go=0 cell=4
+BEAT n=162 t=810090 id=50 lost=18 missed=27498 msp=664
+SCAN t=810103 us=794 go=0 cell=4
+BEAT n=163 t=815090 id=50 lost=18 missed=27748 msp=664
+SCAN t=815102 us=814 go=0 cell=4
+BEAT n=164 t=820090 id=50 lost=18 missed=27998 msp=664
+SCAN t=820101 us=1800 go=0 cell=4
+BEAT n=165 t=825090 id=50 lost=18 missed=28248 msp=664
+SCAN t=825103 us=813 go=0 cell=4
+BEAT n=166 t=830090 id=50 lost=18 missed=28498 msp=664
+SCAN t=830103 us=811 go=0 cell=4
+BEAT n=167 t=835090 id=50 lost=18 missed=28748 msp=664
+SCAN t=835103 us=813 go=0 cell=4
+BEAT n=168 t=840090 id=50 lost=18 missed=28998 msp=664
+SCAN t=840112 us=1039 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=169 t=850090 id=50 lost=18 missed=29498 msp=664
+BEAT n=170 t=850102 id=50 lost=18 missed=29499 msp=664
+SCAN t=850111 us=9598 go=0 cell=4
+SCAN t=855090 us=4980433 go=0 cell=4
+BEAT n=171 t=860090 id=50 lost=18 missed=29998 msp=664
+BEAT n=172 t=860103 id=50 lost=18 missed=29999 msp=664
+SCAN t=860119 us=15811 go=0 cell=4
+SCAN t=865090 us=4972231 go=0 cell=4
+BEAT n=173 t=870090 id=50 lost=18 missed=30498 msp=664
+BEAT n=174 t=870102 id=50 lost=18 missed=30499 msp=664
+SCAN t=870112 us=10594 go=0 cell=4
+SCAN t=875090 us=4978731 go=0 cell=4
+BEAT n=175 t=880090 id=50 lost=18 missed=30998 msp=664
+BEAT n=176 t=880103 id=50 lost=18 missed=30999 msp=664
+SCAN t=880112 us=9350 go=0 cell=4
+SCAN t=885090 us=4978630 go=0 cell=4
+BEAT n=177 t=890090 id=50 lost=18 missed=31498 msp=664
+BEAT n=178 t=890103 id=50 lost=18 missed=31499 msp=664
+SCAN t=890112 us=9615 go=0 cell=4
+SCAN t=895090 us=4979029 go=0 cell=4
+BEAT n=179 t=900090 id=50 lost=18 missed=31998 msp=664
+BEAT n=180 t=900111 id=50 lost=18 missed=32000 msp=664
+SCAN t=900121 us=10862 go=0 cell=4
+SCAN t=900125 us=5264 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=181 t=910090 id=50 lost=18 missed=32498 msp=664
+BEAT n=182 t=910104 id=50 lost=18 missed=32499 msp=664
+SCAN t=910122 us=17805 go=0 cell=4
+SCAN t=915090 us=4969327 go=0 cell=4
+BEAT n=183 t=920090 id=50 lost=18 missed=32998 msp=664
+BEAT n=184 t=920104 id=50 lost=18 missed=32999 msp=664
+SCAN t=920113 us=9101 go=0 cell=4
+SCAN t=925090 us=4977727 go=0 cell=4
+BEAT n=185 t=930090 id=50 lost=18 missed=33498 msp=664
+BEAT n=186 t=930105 id=50 lost=18 missed=33499 msp=664
+SCAN t=930129 us=24618 go=0 cell=4
+SCAN t=935090 us=4962025 go=0 cell=4
+BEAT n=187 t=940090 id=50 lost=18 missed=33998 msp=664
+BEAT n=188 t=940105 id=50 lost=18 missed=33999 msp=664
+SCAN t=940114 us=9107 go=0 cell=4
+SCAN t=945090 us=4977324 go=0 cell=4
+BEAT n=189 t=950090 id=50 lost=18 missed=34498 msp=664
+BEAT n=190 t=950105 id=50 lost=18 missed=34499 msp=664
+SCAN t=950113 us=9051 go=0 cell=4
+SCAN t=955090 us=4977624 go=0 cell=4
+BEAT n=191 t=960090 id=50 lost=18 missed=34998 msp=664
+BEAT n=192 t=960105 id=50 lost=18 missed=34999 msp=664
+SCAN t=960123 us=18116 go=0 cell=4
+SCAN t=960127 us=5262 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=193 t=970090 id=50 lost=18 missed=35498 msp=664
+BEAT n=194 t=970114 id=50 lost=18 missed=35500 msp=664
+SCAN t=970123 us=9107 go=0 cell=4
+SCAN t=975090 us=4968322 go=0 cell=4
+BEAT n=195 t=980090 id=50 lost=18 missed=35998 msp=664
+BEAT n=196 t=980106 id=50 lost=18 missed=35999 msp=664
+SCAN t=980115 us=9112 go=0 cell=4
+SCAN t=985090 us=4976422 go=0 cell=4
+BEAT n=197 t=990090 id=50 lost=18 missed=36498 msp=664
+BEAT n=198 t=990105 id=50 lost=18 missed=36499 msp=664
+SCAN t=990114 us=8857 go=0 cell=4
+SCAN t=995090 us=4977521 go=0 cell=4
+BEAT n=199 t=1000090 id=50 lost=18 missed=36998 msp=664
+BEAT n=200 t=1000105 id=50 lost=18 missed=36999 msp=664
+SCAN t=1000115 us=10615 go=0 cell=4
+SCAN t=1005090 us=4976021 go=0 cell=4
+BEAT n=201 t=1010090 id=50 lost=18 missed=37498 msp=664
+BEAT n=202 t=1010106 id=50 lost=18 missed=37499 msp=664
+SCAN t=1010115 us=9119 go=0 cell=4
+SCAN t=1015090 us=4975820 go=0 cell=4
+BEAT n=203 t=1020090 id=50 lost=18 missed=37998 msp=664
+BEAT n=204 t=1020098 id=50 lost=18 missed=37999 msp=664
+SCAN t=1020116 us=18012 go=0 cell=4
+SCAN t=1020120 us=5311 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=205 t=1030090 id=50 lost=18 missed=38498 msp=664
+BEAT n=206 t=1030106 id=50 lost=18 missed=38499 msp=664
+SCAN t=1030124 us=17456 go=0 cell=4
+SCAN t=1035090 us=4967518 go=0 cell=4
+BEAT n=207 t=1040090 id=50 lost=18 missed=38998 msp=664
+BEAT n=208 t=1040099 id=50 lost=18 missed=38999 msp=664
+SCAN t=1040107 us=8914 go=0 cell=4
+SCAN t=1045090 us=4983819 go=0 cell=4
+BEAT n=209 t=1050090 id=50 lost=18 missed=39498 msp=664
+BEAT n=210 t=1050099 id=50 lost=18 missed=39499 msp=664
+SCAN t=1050108 us=9213 go=0 cell=4
+SCAN t=1055090 us=4983318 go=0 cell=4
+BEAT n=211 t=1060090 id=50 lost=18 missed=39998 msp=664
+BEAT n=212 t=1060099 id=50 lost=18 missed=39999 msp=664
+SCAN t=1060108 us=8817 go=0 cell=4
+SCAN t=1065090 us=4983120 go=0 cell=4
+BEAT n=213 t=1070090 id=50 lost=18 missed=40498 msp=664
+BEAT n=214 t=1070099 id=50 lost=18 missed=40499 msp=664
+SCAN t=1070108 us=9215 go=0 cell=4
+SCAN t=1075090 us=4982816 go=0 cell=4
+BEAT n=215 t=1080090 id=50 lost=18 missed=40998 msp=664
+BEAT n=216 t=1080099 id=50 lost=18 missed=40999 msp=664
+SCAN t=1080117 us=17917 go=0 cell=4
+SCAN t=1080121 us=5369 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=217 t=1090090 id=50 lost=18 missed=41498 msp=664
+BEAT n=218 t=1090098 id=50 lost=18 missed=41499 msp=664
+SCAN t=1090116 us=18014 go=0 cell=4
+SCAN t=1095090 us=4975214 go=0 cell=4
+BEAT n=219 t=1100090 id=50 lost=18 missed=41998 msp=664
+BEAT n=220 t=1100100 id=50 lost=18 missed=41999 msp=664
+SCAN t=1100117 us=17420 go=0 cell=4
+SCAN t=1105090 us=4974001 go=0 cell=4
+BEAT n=221 t=1110090 id=50 lost=18 missed=42498 msp=664
+BEAT n=222 t=1110100 id=50 lost=18 missed=42499 msp=664
+SCAN t=1110109 us=9211 go=0 cell=4
+SCAN t=1115090 us=4982013 go=0 cell=4
+BEAT n=223 t=1120090 id=50 lost=18 missed=42998 msp=664
+BEAT n=224 t=1120100 id=50 lost=18 missed=42999 msp=664
+SCAN t=1120118 us=17811 go=0 cell=4
+SCAN t=1125090 us=4973113 go=0 cell=4
+BEAT n=225 t=1130090 id=50 lost=18 missed=43498 msp=664
+BEAT n=226 t=1130100 id=50 lost=18 missed=43499 msp=664
+SCAN t=1130117 us=17478 go=0 cell=4
+SCAN t=1135090 us=4973711 go=0 cell=4
+BEAT n=227 t=1140090 id=50 lost=18 missed=43998 msp=664
+BEAT n=228 t=1140101 id=50 lost=18 missed=43999 msp=664
+SCAN t=1140117 us=16510 go=0 cell=4
+SCAN t=1140121 us=5306 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=229 t=1150090 id=50 lost=18 missed=44498 msp=664
+BEAT n=230 t=1150101 id=50 lost=18 missed=44499 msp=664
+SCAN t=1150109 us=9053 go=0 cell=4
+SCAN t=1155090 us=4981609 go=0 cell=4
+BEAT n=231 t=1160090 id=50 lost=18 missed=44998 msp=664
+BEAT n=232 t=1160101 id=50 lost=18 missed=44999 msp=664
+SCAN t=1160110 us=9113 go=0 cell=4
+SCAN t=1165090 us=4981108 go=0 cell=4
+BEAT n=233 t=1170090 id=50 lost=18 missed=45498 msp=664
+BEAT n=234 t=1170101 id=50 lost=18 missed=45499 msp=664
+SCAN t=1170119 us=18312 go=0 cell=4
+SCAN t=1175090 us=4972106 go=0 cell=4
+BEAT n=235 t=1180090 id=50 lost=18 missed=45998 msp=664
+BEAT n=236 t=1180102 id=50 lost=18 missed=45999 msp=664
+SCAN t=1180111 us=9157 go=0 cell=4
+SCAN t=1185090 us=4980504 go=0 cell=4
+BEAT n=237 t=1190090 id=50 lost=18 missed=46498 msp=664
+BEAT n=238 t=1190102 id=50 lost=18 missed=46499 msp=664
+SCAN t=1190111 us=9546 go=0 cell=4
+SCAN t=1195090 us=4980309 go=0 cell=4
+BEAT n=239 t=1200090 id=50 lost=18 missed=46998 msp=664
+BEAT n=240 t=1200098 id=50 lost=18 missed=46999 msp=664
+SCAN t=1200107 us=9214 go=0 cell=4
+SCAN t=1200131 us=25138 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=241 t=1210090 id=50 lost=18 missed=47498 msp=664
+BEAT n=242 t=1210101 id=50 lost=18 missed=47499 msp=664
+SCAN t=1210110 us=9507 go=0 cell=4
+SCAN t=1215090 us=4981002 go=0 cell=4
+BEAT n=243 t=1220090 id=50 lost=18 missed=47998 msp=664
+BEAT n=244 t=1220102 id=50 lost=18 missed=47999 msp=664
+SCAN t=1220111 us=9801 go=0 cell=4
+SCAN t=1225090 us=4980401 go=0 cell=4
+BEAT n=245 t=1230090 id=50 lost=18 missed=48498 msp=664
+BEAT n=246 t=1230102 id=50 lost=18 missed=48499 msp=664
+SCAN t=1230111 us=10000 go=0 cell=4
+SCAN t=1235090 us=4980200 go=0 cell=4
+BEAT n=247 t=1240090 id=50 lost=18 missed=48998 msp=664
+BEAT n=248 t=1240102 id=50 lost=18 missed=48999 msp=664
+SCAN t=1240111 us=10100 go=0 cell=4
+SCAN t=1245090 us=4979999 go=0 cell=4
+BEAT n=249 t=1250090 id=50 lost=18 missed=49498 msp=664
+BEAT n=250 t=1250102 id=50 lost=18 missed=49499 msp=664
+SCAN t=1250112 us=9485 go=0 cell=4
+SCAN t=1255090 us=4979799 go=0 cell=4
+BEAT n=251 t=1260090 id=50 lost=18 missed=49998 msp=664
+BEAT n=252 t=1260110 id=50 lost=18 missed=49999 msp=664
+SCAN t=1260120 us=10213 go=0 cell=4
+SCAN t=1260124 us=5369 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=253 t=1270090 id=50 lost=18 missed=50498 msp=664
+BEAT n=254 t=1270103 id=50 lost=18 missed=50499 msp=664
+SCAN t=1270112 us=9160 go=0 cell=4
+SCAN t=1275090 us=4979397 go=0 cell=4
+BEAT n=255 t=1280090 id=50 lost=18 missed=50998 msp=664
+BEAT n=256 t=1280103 id=50 lost=18 missed=50999 msp=664
+SCAN t=1280120 us=17413 go=0 cell=4
+SCAN t=1285090 us=4970895 go=0 cell=4
+BEAT n=257 t=1290090 id=50 lost=18 missed=51498 msp=664
+BEAT n=258 t=1290111 id=50 lost=18 missed=51500 msp=664
+SCAN t=1290120 us=9750 go=0 cell=4
+SCAN t=1295090 us=4970595 go=0 cell=4
+BEAT n=259 t=1300090 id=50 lost=18 missed=51998 msp=664
+BEAT n=260 t=1300099 id=50 lost=18 missed=51999 msp=664
+SCAN t=1300108 us=9218 go=0 cell=4
+SCAN t=1305090 us=4982894 go=0 cell=4
+BEAT n=261 t=1310090 id=50 lost=18 missed=52498 msp=664
+BEAT n=262 t=1310099 id=50 lost=18 missed=52499 msp=664
+SCAN t=1310117 us=17414 go=0 cell=4
+SCAN t=1315090 us=4974493 go=0 cell=4
+BEAT n=263 t=1320090 id=50 lost=18 missed=52998 msp=664
+BEAT n=264 t=1320100 id=50 lost=18 missed=52999 msp=664
+SCAN t=1320109 us=9609 go=0 cell=4
+SCAN t=1320113 us=5193 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=265 t=1330090 id=50 lost=18 missed=53498 msp=664
+BEAT n=266 t=1330112 id=50 lost=18 missed=53500 msp=664
+SCAN t=1330121 us=9307 go=0 cell=4
+SCAN t=1335090 us=4969792 go=0 cell=4
+BEAT n=267 t=1340090 id=50 lost=18 missed=53998 msp=664
+BEAT n=268 t=1340104 id=50 lost=18 missed=53999 msp=664
+SCAN t=1340113 us=9113 go=0 cell=4
+SCAN t=1345090 us=4977991 go=0 cell=4
+BEAT n=269 t=1350090 id=50 lost=18 missed=54498 msp=664
+BEAT n=270 t=1350104 id=50 lost=18 missed=54499 msp=664
+SCAN t=1350113 us=9163 go=0 cell=4
+SCAN t=1355090 us=4977690 go=0 cell=4
+BEAT n=271 t=1360090 id=50 lost=18 missed=54998 msp=664
+BEAT n=272 t=1360105 id=50 lost=18 missed=54999 msp=664
+SCAN t=1360113 us=8955 go=0 cell=4
+SCAN t=1365090 us=4977590 go=0 cell=4
+BEAT n=273 t=1370090 id=50 lost=18 missed=55498 msp=664
+BEAT n=274 t=1370105 id=50 lost=18 missed=55499 msp=664
+SCAN t=1370114 us=9112 go=0 cell=4
+SCAN t=1375090 us=4977289 go=0 cell=4
+BEAT n=275 t=1380090 id=50 lost=18 missed=55998 msp=664
+BEAT n=276 t=1380105 id=50 lost=18 missed=55999 msp=664
+SCAN t=1380114 us=9517 go=0 cell=4
+SCAN t=1380118 us=5267 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=277 t=1390090 id=50 lost=18 missed=56498 msp=664
+BEAT n=278 t=1390105 id=50 lost=18 missed=56499 msp=664
+SCAN t=1390114 us=9812 go=0 cell=4
+SCAN t=1395090 us=4976788 go=0 cell=4
+BEAT n=279 t=1400090 id=50 lost=18 missed=56998 msp=664
+BEAT n=280 t=1400113 id=50 lost=18 missed=57000 msp=664
+SCAN t=1400123 us=9615 go=0 cell=4
+SCAN t=1405090 us=4968287 go=0 cell=4
+BEAT n=281 t=1410090 id=50 lost=18 missed=57498 msp=664
+BEAT n=282 t=1410114 id=50 lost=18 missed=57500 msp=664
+SCAN t=1410123 us=9375 go=0 cell=4
+SCAN t=1415090 us=4968186 go=0 cell=4
+BEAT n=283 t=1420090 id=50 lost=18 missed=57998 msp=664
+BEAT n=284 t=1420106 id=50 lost=18 missed=57999 msp=664
+SCAN t=1420114 us=8618 go=0 cell=4
+SCAN t=1425090 us=4976886 go=0 cell=4
+BEAT n=285 t=1430090 id=50 lost=18 missed=58498 msp=664
+BEAT n=286 t=1430106 id=50 lost=18 missed=58499 msp=664
+SCAN t=1430115 us=8813 go=0 cell=4
+SCAN t=1435090 us=4976386 go=0 cell=4
+BEAT n=287 t=1440090 id=50 lost=18 missed=58998 msp=664
+BEAT n=288 t=1440106 id=50 lost=18 missed=58999 msp=664
+SCAN t=1440116 us=9564 go=0 cell=4
+SCAN t=1440120 us=5300 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=289 t=1450090 id=50 lost=18 missed=59498 msp=664
+BEAT n=290 t=1450098 id=50 lost=18 missed=59499 msp=664
+SCAN t=1450107 us=9209 go=0 cell=4
+SCAN t=1455090 us=4983983 go=0 cell=4
+BEAT n=291 t=1460090 id=50 lost=18 missed=59998 msp=664
+BEAT n=292 t=1460098 id=50 lost=18 missed=59999 msp=664
+SCAN t=1460107 us=9118 go=0 cell=4
+SCAN t=1465090 us=4983782 go=0 cell=4
+BEAT n=293 t=1470090 id=50 lost=18 missed=60498 msp=664
+BEAT n=294 t=1470103 id=50 lost=18 missed=60499 msp=664
+SCAN t=1470112 us=9387 go=0 cell=4
+SCAN t=1475090 us=4979781 go=0 cell=4
+BEAT n=295 t=1480090 id=50 lost=18 missed=60998 msp=664
+BEAT n=296 t=1480103 id=50 lost=18 missed=60999 msp=664
+SCAN t=1480112 us=9115 go=0 cell=4
+SCAN t=1485090 us=4979179 go=0 cell=4
+BEAT n=297 t=1490090 id=50 lost=18 missed=61498 msp=664
+BEAT n=298 t=1490099 id=50 lost=18 missed=61499 msp=664
+SCAN t=1490108 us=9015 go=0 cell=4
+SCAN t=1495090 us=4983179 go=0 cell=4
+BEAT n=299 t=1500090 id=50 lost=18 missed=61998 msp=664
+BEAT n=300 t=1500099 id=50 lost=18 missed=61999 msp=664
+SCAN t=1500117 us=17812 go=0 cell=4
+SCAN t=1500121 us=5307 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=301 t=1510090 id=50 lost=18 missed=62498 msp=664
+BEAT n=302 t=1510099 id=50 lost=18 missed=62499 msp=664
+SCAN t=1510108 us=9147 go=0 cell=4
+SCAN t=1515090 us=4982677 go=0 cell=4
+BEAT n=303 t=1520090 id=50 lost=18 missed=62998 msp=664
+BEAT n=304 t=1520100 id=50 lost=18 missed=62999 msp=664
+SCAN t=1520108 us=8956 go=0 cell=4
+SCAN t=1525090 us=4982575 go=0 cell=4
+BEAT n=305 t=1530090 id=50 lost=18 missed=63498 msp=664
+BEAT n=306 t=1530100 id=50 lost=18 missed=63499 msp=664
+SCAN t=1530109 us=9213 go=0 cell=4
+SCAN t=1535090 us=4982277 go=0 cell=4
+BEAT n=307 t=1540090 id=50 lost=18 missed=63998 msp=664
+BEAT n=308 t=1540100 id=50 lost=18 missed=63999 msp=664
+SCAN t=1540109 us=9214 go=0 cell=4
+SCAN t=1545090 us=4982073 go=0 cell=4
+BEAT n=309 t=1550090 id=50 lost=18 missed=64498 msp=664
+BEAT n=310 t=1550104 id=50 lost=18 missed=64499 msp=664
+SCAN t=1550113 us=9147 go=0 cell=4
+SCAN t=1555090 us=4977673 go=0 cell=4
+BEAT n=311 t=1560090 id=50 lost=18 missed=64998 msp=664
+BEAT n=312 t=1560101 id=50 lost=18 missed=64999 msp=664
+SCAN t=1560110 us=9512 go=0 cell=4
+SCAN t=1560114 us=5250 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=313 t=1570090 id=50 lost=18 missed=65498 msp=664
+BEAT n=314 t=1570105 id=50 lost=18 missed=65499 msp=664
+SCAN t=1570114 us=9217 go=0 cell=4
+SCAN t=1575090 us=4977269 go=0 cell=4
+BEAT n=315 t=1580090 id=50 lost=18 missed=65998 msp=664
+BEAT n=316 t=1580101 id=50 lost=18 missed=65999 msp=664
+SCAN t=1580110 us=9206 go=0 cell=4
+SCAN t=1585090 us=4981167 go=0 cell=4
+BEAT n=317 t=1590090 id=50 lost=18 missed=66498 msp=664
+BEAT n=318 t=1590101 id=50 lost=18 missed=66499 msp=664
+SCAN t=1590110 us=8614 go=0 cell=4
+SCAN t=1595090 us=4981566 go=0 cell=4
+BEAT n=319 t=1600090 id=50 lost=18 missed=66998 msp=664
+BEAT n=320 t=1600101 id=50 lost=18 missed=66999 msp=664
+SCAN t=1600110 us=9816 go=0 cell=4
+SCAN t=1605090 us=4980766 go=0 cell=4
+BEAT n=321 t=1610090 id=50 lost=18 missed=67498 msp=664
+BEAT n=322 t=1610110 id=50 lost=18 missed=67499 msp=664
+SCAN t=1610119 us=9124 go=0 cell=4
+SCAN t=1615090 us=4972265 go=0 cell=4
+BEAT n=323 t=1620090 id=50 lost=18 missed=67998 msp=664
+BEAT n=324 t=1620102 id=50 lost=18 missed=67999 msp=664
+SCAN t=1620111 us=9804 go=0 cell=4
+SCAN t=1620115 us=5660 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=325 t=1630090 id=50 lost=18 missed=68498 msp=664
+BEAT n=326 t=1630106 id=50 lost=18 missed=68499 msp=664
+SCAN t=1630123 us=17447 go=0 cell=4
+SCAN t=1635090 us=4967664 go=0 cell=4
+BEAT n=327 t=1640090 id=50 lost=18 missed=68998 msp=664
+BEAT n=328 t=1640106 id=50 lost=18 missed=68999 msp=664
+SCAN t=1640115 us=9120 go=0 cell=4
+SCAN t=1645090 us=4975762 go=0 cell=4
+BEAT n=329 t=1650090 id=50 lost=18 missed=69498 msp=664
+BEAT n=330 t=1650102 id=50 lost=18 missed=69499 msp=664
+SCAN t=1650111 us=9501 go=0 cell=4
+SCAN t=1655090 us=4980062 go=0 cell=4
+BEAT n=331 t=1660090 id=50 lost=18 missed=69998 msp=664
+BEAT n=332 t=1660098 id=50 lost=18 missed=69999 msp=664
+SCAN t=1660107 us=9121 go=0 cell=4
+SCAN t=1665090 us=4983763 go=0 cell=4
+BEAT n=333 t=1670090 id=50 lost=18 missed=70498 msp=664
+BEAT n=334 t=1670098 id=50 lost=18 missed=70499 msp=664
+SCAN t=1670107 us=9105 go=0 cell=4
+SCAN t=1675090 us=4984161 go=0 cell=4
+BEAT n=335 t=1680090 id=50 lost=18 missed=70998 msp=664
+BEAT n=336 t=1680103 id=50 lost=18 missed=70999 msp=664
+SCAN t=1680112 us=9618 go=0 cell=4
+SCAN t=1680116 us=5265 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=337 t=1690090 id=50 lost=18 missed=71498 msp=664
+BEAT n=338 t=1690103 id=50 lost=18 missed=71499 msp=664
+SCAN t=1690112 us=9065 go=0 cell=4
+SCAN t=1695090 us=4978959 go=0 cell=4
+BEAT n=339 t=1700090 id=50 lost=18 missed=71998 msp=664
+BEAT n=340 t=1700103 id=50 lost=18 missed=71999 msp=664
+SCAN t=1700112 us=9121 go=0 cell=4
+SCAN t=1705090 us=4978758 go=0 cell=4
+BEAT n=341 t=1710090 id=50 lost=18 missed=72498 msp=664
+BEAT n=342 t=1710103 id=50 lost=18 missed=72499 msp=664
+SCAN t=1710113 us=9813 go=0 cell=4
+SCAN t=1715090 us=4978457 go=0 cell=4
+BEAT n=343 t=1720090 id=50 lost=18 missed=72998 msp=664
+BEAT n=344 t=1720112 id=50 lost=18 missed=73000 msp=664
+SCAN t=1720121 us=9595 go=0 cell=4
+SCAN t=1725090 us=4969854 go=0 cell=4
+BEAT n=345 t=1730090 id=50 lost=18 missed=73498 msp=664
+BEAT n=346 t=1730104 id=50 lost=18 missed=73499 msp=664
+SCAN t=1730113 us=9214 go=0 cell=4
+SCAN t=1735090 us=4978054 go=0 cell=4
+BEAT n=347 t=1740090 id=50 lost=18 missed=73998 msp=664
+BEAT n=348 t=1740112 id=50 lost=18 missed=74000 msp=664
+SCAN t=1740122 us=9891 go=0 cell=4
+SCAN t=1740126 us=5217 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=349 t=1750090 id=50 lost=18 missed=74498 msp=664
+BEAT n=350 t=1750105 id=50 lost=18 missed=74499 msp=664
+SCAN t=1750113 us=8816 go=0 cell=4
+SCAN t=1755090 us=4977952 go=0 cell=4
+BEAT n=351 t=1760090 id=50 lost=18 missed=74998 msp=664
+BEAT n=352 t=1760112 id=50 lost=18 missed=75000 msp=664
+SCAN t=1760122 us=10115 go=0 cell=4
+SCAN t=1765090 us=4969052 go=0 cell=4
+BEAT n=353 t=1770090 id=50 lost=18 missed=75498 msp=664
+BEAT n=354 t=1770105 id=50 lost=18 missed=75499 msp=664
+SCAN t=1770114 us=9208 go=0 cell=4
+SCAN t=1775090 us=4977151 go=0 cell=4
+BEAT n=355 t=1780090 id=50 lost=18 missed=75998 msp=664
+BEAT n=356 t=1780113 id=50 lost=18 missed=76000 msp=664
+SCAN t=1780122 us=9236 go=0 cell=4
+SCAN t=1785090 us=4968649 go=0 cell=4
+BEAT n=357 t=1790090 id=50 lost=18 missed=76498 msp=664
+BEAT n=358 t=1790105 id=50 lost=18 missed=76499 msp=664
+SCAN t=1790114 us=9111 go=0 cell=4
+SCAN t=1795090 us=4976848 go=0 cell=4
+BEAT n=359 t=1800090 id=50 lost=18 missed=76998 msp=664
+BEAT n=360 t=1800106 id=50 lost=18 missed=76999 msp=664
+SCAN t=1800115 us=9512 go=0 cell=4
+SCAN t=1800119 us=5226 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=361 t=1810090 id=50 lost=18 missed=77498 msp=664
+BEAT n=362 t=1810106 id=50 lost=18 missed=77499 msp=664
+SCAN t=1810115 us=9215 go=0 cell=4
+SCAN t=1815090 us=4976346 go=0 cell=4
+BEAT n=363 t=1820090 id=50 lost=18 missed=77998 msp=664
+BEAT n=364 t=1820106 id=50 lost=18 missed=77999 msp=664
+SCAN t=1820115 us=9210 go=0 cell=4
+SCAN t=1825090 us=4976146 go=0 cell=4
+BEAT n=365 t=1830090 id=50 lost=18 missed=78498 msp=664
+BEAT n=366 t=1830106 id=50 lost=18 missed=78499 msp=664
+SCAN t=1830123 us=17111 go=0 cell=4
+SCAN t=1835090 us=4967944 go=0 cell=4
+BEAT n=367 t=1840090 id=50 lost=18 missed=78998 msp=664
+BEAT n=368 t=1840106 id=50 lost=18 missed=78999 msp=664
+SCAN t=1840115 us=9115 go=0 cell=4
+SCAN t=1845090 us=4975843 go=0 cell=4
+BEAT n=369 t=1850090 id=50 lost=18 missed=79498 msp=664
+BEAT n=370 t=1850098 id=50 lost=18 missed=79499 msp=664
+SCAN t=1850107 us=9307 go=0 cell=4
+SCAN t=1855090 us=4983843 go=0 cell=4
+BEAT n=371 t=1860090 id=50 lost=18 missed=79998 msp=664
+BEAT n=372 t=1860099 id=50 lost=18 missed=79999 msp=664
+SCAN t=1860108 us=9465 go=0 cell=4
+SCAN t=1860112 us=6313 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=373 t=1870090 id=50 lost=18 missed=80498 msp=664
+BEAT n=374 t=1870103 id=50 lost=18 missed=80499 msp=664
+SCAN t=1870120 us=17417 go=0 cell=4
+SCAN t=1875090 us=4971042 go=0 cell=4
+BEAT n=375 t=1880090 id=50 lost=18 missed=80998 msp=664
+BEAT n=376 t=1880103 id=50 lost=18 missed=80999 msp=664
+SCAN t=1880112 us=8993 go=0 cell=4
+SCAN t=1885090 us=4979240 go=0 cell=4
+BEAT n=377 t=1890090 id=50 lost=18 missed=81498 msp=664
+BEAT n=378 t=1890103 id=50 lost=18 missed=81499 msp=664
+SCAN t=1890112 us=9178 go=0 cell=4
+SCAN t=1895090 us=4978939 go=0 cell=4
+BEAT n=379 t=1900090 id=50 lost=18 missed=81998 msp=664
+BEAT n=380 t=1900103 id=50 lost=18 missed=81999 msp=664
+SCAN t=1900112 us=9650 go=0 cell=4
+SCAN t=1905090 us=4978639 go=0 cell=4
+BEAT n=381 t=1910090 id=50 lost=18 missed=82498 msp=664
+BEAT n=382 t=1910104 id=50 lost=18 missed=82499 msp=664
+SCAN t=1910113 us=9955 go=0 cell=4
+SCAN t=1915090 us=4978536 go=0 cell=4
+BEAT n=383 t=1920090 id=50 lost=18 missed=82998 msp=664
+BEAT n=384 t=1920099 id=50 lost=18 missed=82999 msp=664
+SCAN t=1920109 us=10314 go=0 cell=4
+SCAN t=1920113 us=5304 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=385 t=1930090 id=50 lost=18 missed=83498 msp=664
+BEAT n=386 t=1930100 id=50 lost=18 missed=83499 msp=664
+SCAN t=1930117 us=17507 go=0 cell=4
+SCAN t=1935090 us=4973834 go=0 cell=4
+BEAT n=387 t=1940090 id=50 lost=18 missed=83998 msp=664
+BEAT n=388 t=1940104 id=50 lost=18 missed=83999 msp=664
+SCAN t=1940113 us=9214 go=0 cell=4
+SCAN t=1945090 us=4977833 go=0 cell=4
+BEAT n=389 t=1950090 id=50 lost=18 missed=84498 msp=664
+BEAT n=390 t=1950104 id=50 lost=18 missed=84499 msp=664
+SCAN t=1950113 us=9103 go=0 cell=4
+SCAN t=1955090 us=4977733 go=0 cell=4
+BEAT n=391 t=1960090 id=50 lost=18 missed=84998 msp=664
+BEAT n=392 t=1960105 id=50 lost=18 missed=84999 msp=664
+SCAN t=1960121 us=16706 go=0 cell=4
+SCAN t=1965090 us=4969832 go=0 cell=4
+BEAT n=393 t=1970090 id=50 lost=18 missed=85498 msp=664
+BEAT n=394 t=1970100 id=50 lost=18 missed=85499 msp=664
+SCAN t=1970110 us=10007 go=0 cell=4
+SCAN t=1975090 us=4981331 go=0 cell=4
+BEAT n=395 t=1980090 id=50 lost=18 missed=85998 msp=664
+BEAT n=396 t=1980101 id=50 lost=18 missed=85999 msp=664
+SCAN t=1980110 us=9636 go=0 cell=4
+SCAN t=1980115 us=6170 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=397 t=1990090 id=50 lost=18 missed=86498 msp=664
+BEAT n=398 t=1990105 id=50 lost=18 missed=86499 msp=664
+SCAN t=1990114 us=9115 go=0 cell=4
+SCAN t=1995090 us=4976829 go=0 cell=4
+BEAT n=399 t=2000090 id=50 lost=18 missed=86998 msp=664
+BEAT n=400 t=2000106 id=50 lost=18 missed=86999 msp=664
+SCAN t=2000123 us=17404 go=0 cell=4
+SCAN t=2005090 us=4968331 go=0 cell=4
+BEAT n=401 t=2010090 id=50 lost=18 missed=87498 msp=664
+BEAT n=402 t=2010106 id=50 lost=18 missed=87499 msp=664
+SCAN t=2010114 us=8803 go=0 cell=4
+SCAN t=2015090 us=4976727 go=0 cell=4
+BEAT n=403 t=2020090 id=50 lost=18 missed=87998 msp=664
+BEAT n=404 t=2020106 id=50 lost=18 missed=87999 msp=664
+SCAN t=2020115 us=9213 go=0 cell=4
+SCAN t=2025090 us=4976127 go=0 cell=4
+BEAT n=405 t=2030090 id=50 lost=18 missed=88498 msp=664
+BEAT n=406 t=2030114 id=50 lost=18 missed=88500 msp=664
+SCAN t=2030124 us=10103 go=0 cell=4
+SCAN t=2035090 us=4967527 go=0 cell=4
+BEAT n=407 t=2040090 id=50 lost=18 missed=88998 msp=664
+BEAT n=408 t=2040106 id=50 lost=18 missed=88999 msp=664
+SCAN t=2040116 us=9564 go=0 cell=4
+SCAN t=2040120 us=5305 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=409 t=2050090 id=50 lost=18 missed=89498 msp=664
+BEAT n=410 t=2050098 id=50 lost=18 missed=89499 msp=664
+SCAN t=2050107 us=9416 go=0 cell=4
+SCAN t=2055090 us=4983924 go=0 cell=4
+BEAT n=411 t=2060090 id=50 lost=18 missed=89998 msp=664
+BEAT n=412 t=2060098 id=50 lost=18 missed=89999 msp=664
+SCAN t=2060107 us=9099 go=0 cell=4
+SCAN t=2065090 us=4983723 go=0 cell=4
+BEAT n=413 t=2070090 id=50 lost=18 missed=90498 msp=664
+BEAT n=414 t=2070099 id=50 lost=18 missed=90499 msp=664
+SCAN t=2070108 us=9113 go=0 cell=4
+SCAN t=2075090 us=4983423 go=0 cell=4
+BEAT n=415 t=2080090 id=50 lost=18 missed=90998 msp=664
+BEAT n=416 t=2080099 id=50 lost=18 missed=90999 msp=664
+SCAN t=2080108 us=9007 go=0 cell=4
+SCAN t=2085090 us=4983322 go=0 cell=4
+BEAT n=417 t=2090090 id=50 lost=18 missed=91498 msp=664
+BEAT n=418 t=2090098 id=50 lost=18 missed=91499 msp=664
+SCAN t=2090108 us=9817 go=0 cell=4
+SCAN t=2095090 us=4983122 go=0 cell=4
+BEAT n=419 t=2100090 id=50 lost=18 missed=91998 msp=664
+BEAT n=420 t=2100099 id=50 lost=18 missed=91999 msp=664
+SCAN t=2100108 us=9519 go=0 cell=4
+SCAN t=2100112 us=5276 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=421 t=2110090 id=50 lost=18 missed=92498 msp=664
+BEAT n=422 t=2110104 id=50 lost=18 missed=92499 msp=664
+SCAN t=2110121 us=17614 go=0 cell=4
+SCAN t=2115090 us=4970118 go=0 cell=4
+BEAT n=423 t=2120090 id=50 lost=18 missed=92998 msp=664
+BEAT n=424 t=2120100 id=50 lost=18 missed=92999 msp=664
+SCAN t=2120117 us=17615 go=0 cell=4
+SCAN t=2125090 us=4974018 go=0 cell=4
+BEAT n=425 t=2130090 id=50 lost=18 missed=93498 msp=664
+BEAT n=426 t=2130100 id=50 lost=18 missed=93499 msp=664
+SCAN t=2130117 us=17313 go=0 cell=4
+SCAN t=2135090 us=4973918 go=0 cell=4
+BEAT n=427 t=2140090 id=50 lost=18 missed=93998 msp=664
+BEAT n=428 t=2140100 id=50 lost=18 missed=93999 msp=664
+SCAN t=2140109 us=9714 go=0 cell=4
+SCAN t=2145090 us=4982016 go=0 cell=4
+BEAT n=429 t=2150090 id=50 lost=18 missed=94498 msp=664
+BEAT n=430 t=2150100 id=50 lost=18 missed=94499 msp=664
+SCAN t=2150109 us=9115 go=0 cell=4
+SCAN t=2155090 us=4981815 go=0 cell=4
+BEAT n=431 t=2160090 id=50 lost=18 missed=94998 msp=664
+BEAT n=432 t=2160100 id=50 lost=18 missed=94999 msp=664
+SCAN t=2160110 us=9913 go=0 cell=4
+SCAN t=2160114 us=5210 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=433 t=2170090 id=50 lost=18 missed=95498 msp=664
+BEAT n=434 t=2170101 id=50 lost=18 missed=95499 msp=664
+SCAN t=2170109 us=8718 go=0 cell=4
+SCAN t=2175090 us=4981813 go=0 cell=4
+BEAT n=435 t=2180090 id=50 lost=18 missed=95998 msp=664
+BEAT n=436 t=2180113 id=50 lost=18 missed=96000 msp=664
+SCAN t=2180122 us=9552 go=0 cell=4
+SCAN t=2185090 us=4968612 go=0 cell=4
+BEAT n=437 t=2190090 id=50 lost=18 missed=96498 msp=664
+BEAT n=438 t=2190101 id=50 lost=18 missed=96499 msp=664
+SCAN t=2190110 us=9218 go=0 cell=4
+SCAN t=2195090 us=4980912 go=0 cell=4
+BEAT n=439 t=2200090 id=50 lost=18 missed=96998 msp=664
+BEAT n=440 t=2200101 id=50 lost=18 missed=96999 msp=664
+SCAN t=2200110 us=9249 go=0 cell=4
+SCAN t=2205090 us=4981410 go=0 cell=4
+BEAT n=441 t=2210090 id=50 lost=18 missed=97498 msp=664
+BEAT n=442 t=2210102 id=50 lost=18 missed=97499 msp=664
+SCAN t=2210118 us=16876 go=0 cell=4
+SCAN t=2215090 us=4972708 go=0 cell=4
+BEAT n=443 t=2220090 id=50 lost=18 missed=97998 msp=664
+BEAT n=444 t=2220102 id=50 lost=18 missed=97999 msp=664
+SCAN t=2220112 us=10057 go=0 cell=4
+SCAN t=2220116 us=5794 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=445 t=2230090 id=50 lost=18 missed=98498 msp=664
+BEAT n=446 t=2230111 id=50 lost=18 missed=98500 msp=664
+SCAN t=2230119 us=9072 go=0 cell=4
+SCAN t=2235090 us=4971807 go=0 cell=4
+BEAT n=447 t=2240090 id=50 lost=18 missed=98998 msp=664
+BEAT n=448 t=2240106 id=50 lost=18 missed=98999 msp=664
+SCAN t=2240115 us=9774 go=0 cell=4
+SCAN t=2245090 us=4975706 go=0 cell=4
+BEAT n=449 t=2250090 id=50 lost=18 missed=99498 msp=664
+BEAT n=450 t=2250098 id=50 lost=18 missed=99499 msp=664
+SCAN t=2250107 us=9318 go=0 cell=4
+SCAN t=2255090 us=4983806 go=0 cell=4
+BEAT n=451 t=2260090 id=50 lost=18 missed=99998 msp=664
+BEAT n=452 t=2260099 id=50 lost=18 missed=99999 msp=664
+SCAN t=2260107 us=9154 go=0 cell=4
+SCAN t=2265090 us=4983604 go=0 cell=4
+BEAT n=453 t=2270090 id=50 lost=18 missed=100498 msp=664
+BEAT n=454 t=2270106 id=50 lost=18 missed=100499 msp=664
+SCAN t=2270116 us=9907 go=0 cell=4
+SCAN t=2275090 us=4975004 go=0 cell=4
+BEAT n=455 t=2280090 id=50 lost=18 missed=100998 msp=664
+BEAT n=456 t=2280098 id=50 lost=18 missed=100999 msp=664
+SCAN t=2280108 us=10315 go=0 cell=4
+SCAN t=2280112 us=5377 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=457 t=2290090 id=50 lost=18 missed=101498 msp=664
+BEAT n=458 t=2290108 id=50 lost=18 missed=101499 msp=664
+SCAN t=2290116 us=9154 go=0 cell=4
+SCAN t=2295090 us=4974602 go=0 cell=4
+BEAT n=459 t=2300090 id=50 lost=18 missed=101998 msp=664
+BEAT n=460 t=2300099 id=50 lost=18 missed=101999 msp=664
+SCAN t=2300117 us=17420 go=0 cell=4
+SCAN t=2305090 us=4974502 go=0 cell=4
+BEAT n=461 t=2310090 id=50 lost=18 missed=102498 msp=664
+BEAT n=462 t=2310100 id=50 lost=18 missed=102499 msp=664
+SCAN t=2310117 us=17310 go=0 cell=4
+SCAN t=2315090 us=4974402 go=0 cell=4
+BEAT n=463 t=2320090 id=50 lost=18 missed=102998 msp=664
+BEAT n=464 t=2320099 id=50 lost=18 missed=102999 msp=664
+SCAN t=2320109 us=9712 go=0 cell=4
+SCAN t=2325090 us=4982300 go=0 cell=4
+BEAT n=465 t=2330090 id=50 lost=18 missed=103498 msp=664
+BEAT n=466 t=2330099 id=50 lost=18 missed=103499 msp=664
+SCAN t=2330117 us=18112 go=0 cell=4
+SCAN t=2335090 us=4973799 go=0 cell=4
+BEAT n=467 t=2340090 id=50 lost=18 missed=103998 msp=664
+BEAT n=468 t=2340100 id=50 lost=18 missed=103999 msp=664
+SCAN t=2340110 us=9776 go=0 cell=4
+SCAN t=2340114 us=5322 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=469 t=2350090 id=50 lost=18 missed=104498 msp=664
+BEAT n=470 t=2350113 id=50 lost=18 missed=104500 msp=664
+SCAN t=2350130 us=17613 go=0 cell=4
+SCAN t=2355090 us=4960796 go=0 cell=4
+BEAT n=471 t=2360090 id=50 lost=18 missed=104998 msp=664
+BEAT n=472 t=2360104 id=50 lost=18 missed=104999 msp=664
+SCAN t=2360113 us=9014 go=0 cell=4
+SCAN t=2365090 us=4977996 go=0 cell=4
+BEAT n=473 t=2370090 id=50 lost=18 missed=105498 msp=664
+BEAT n=474 t=2370105 id=50 lost=18 missed=105499 msp=664
+SCAN t=2370114 us=9209 go=0 cell=4
+SCAN t=2375090 us=4977096 go=0 cell=4
+BEAT n=475 t=2380090 id=50 lost=18 missed=105998 msp=664
+BEAT n=476 t=2380101 id=50 lost=18 missed=105999 msp=664
+SCAN t=2380110 us=9119 go=0 cell=4
+SCAN t=2385090 us=4981094 go=0 cell=4
+BEAT n=477 t=2390090 id=50 lost=18 missed=106498 msp=664
+BEAT n=478 t=2390101 id=50 lost=18 missed=106499 msp=664
+SCAN t=2390110 us=9912 go=0 cell=4
+SCAN t=2395090 us=4980793 go=0 cell=4
+BEAT n=479 t=2400090 id=50 lost=18 missed=106998 msp=664
+BEAT n=480 t=2400110 id=50 lost=18 missed=106999 msp=664
+SCAN t=2400127 us=17717 go=0 cell=4
+SCAN t=2400131 us=5377 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=481 t=2410090 id=50 lost=18 missed=107498 msp=664
+BEAT n=482 t=2410102 id=50 lost=18 missed=107499 msp=664
+SCAN t=2410111 us=9504 go=0 cell=4
+SCAN t=2415090 us=4980392 go=0 cell=4
+BEAT n=483 t=2420090 id=50 lost=18 missed=107998 msp=664
+BEAT n=484 t=2420106 id=50 lost=18 missed=107999 msp=664
+SCAN t=2420115 us=8718 go=0 cell=4
+SCAN t=2425090 us=4976591 go=0 cell=4
+BEAT n=485 t=2430090 id=50 lost=18 missed=108498 msp=664
+BEAT n=486 t=2430098 id=50 lost=18 missed=108499 msp=664
+SCAN t=2430107 us=9119 go=0 cell=4
+SCAN t=2435090 us=4984191 go=0 cell=4
+BEAT n=487 t=2440090 id=50 lost=18 missed=108998 msp=664
+BEAT n=488 t=2440102 id=50 lost=18 missed=108999 msp=664
+SCAN t=2440112 us=9589 go=0 cell=4
+SCAN t=2445090 us=4979789 go=0 cell=4
+BEAT n=489 t=2450090 id=50 lost=18 missed=109498 msp=664
+BEAT n=490 t=2450102 id=50 lost=18 missed=109499 msp=664
+SCAN t=2450112 us=10236 go=0 cell=4
+SCAN t=2455090 us=4979488 go=0 cell=4
+BEAT n=491 t=2460090 id=50 lost=18 missed=109998 msp=664
+BEAT n=492 t=2460102 id=50 lost=18 missed=109999 msp=664
+SCAN t=2460132 us=29964 go=0 cell=4
+SCAN t=2460136 us=24973 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=493 t=2470090 id=50 lost=18 missed=110498 msp=664
+BEAT n=494 t=2470103 id=50 lost=18 missed=110499 msp=664
+SCAN t=2470112 us=9166 go=0 cell=4
+SCAN t=2475090 us=4979190 go=0 cell=4
+BEAT n=495 t=2480090 id=50 lost=18 missed=110998 msp=664
+BEAT n=496 t=2480103 id=50 lost=18 missed=110999 msp=664
+SCAN t=2480112 us=9229 go=0 cell=4
+SCAN t=2485090 us=4978887 go=0 cell=4
+BEAT n=497 t=2490090 id=50 lost=18 missed=111498 msp=664
+BEAT n=498 t=2490103 id=50 lost=18 missed=111499 msp=664
+SCAN t=2490121 us=17514 go=0 cell=4
+SCAN t=2495090 us=4970386 go=0 cell=4
+BEAT n=499 t=2500090 id=50 lost=18 missed=111998 msp=664
+BEAT n=500 t=2500104 id=50 lost=18 missed=111999 msp=664
+SCAN t=2500112 us=8877 go=0 cell=4
+SCAN t=2505090 us=4978886 go=0 cell=4
+BEAT n=501 t=2510090 id=50 lost=18 missed=112498 msp=664
+BEAT n=502 t=2510104 id=50 lost=18 missed=112499 msp=664
+SCAN t=2510113 us=9230 go=0 cell=4
+SCAN t=2515090 us=4978385 go=0 cell=4
+BEAT n=503 t=2520090 id=50 lost=18 missed=112998 msp=664
+BEAT n=504 t=2520112 id=50 lost=18 missed=113000 msp=664
+SCAN t=2520130 us=17911 go=0 cell=4
+SCAN t=2520134 us=5318 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=505 t=2530090 id=50 lost=18 missed=113498 msp=664
+BEAT n=506 t=2530104 id=50 lost=18 missed=113499 msp=664
+SCAN t=2530113 us=8784 go=0 cell=4
+SCAN t=2535090 us=4978283 go=0 cell=4
+BEAT n=507 t=2540090 id=50 lost=18 missed=113998 msp=664
+BEAT n=508 t=2540113 id=50 lost=18 missed=114000 msp=664
+SCAN t=2540122 us=9116 go=0 cell=4
+SCAN t=2545090 us=4969382 go=0 cell=4
+BEAT n=509 t=2550090 id=50 lost=18 missed=114498 msp=664
+BEAT n=510 t=2550105 id=50 lost=18 missed=114499 msp=664
+SCAN t=2550122 us=17513 go=0 cell=4
+SCAN t=2555090 us=4969080 go=0 cell=4
+BEAT n=511 t=2560090 id=50 lost=18 missed=114998 msp=664
+BEAT n=512 t=2560105 id=50 lost=18 missed=114999 msp=664
+SCAN t=2560114 us=9616 go=0 cell=4
+SCAN t=2565090 us=4977179 go=0 cell=4
+BEAT n=513 t=2570090 id=50 lost=18 missed=115498 msp=664
+BEAT n=514 t=2570113 id=50 lost=18 missed=115500 msp=664
+SCAN t=2570122 us=8805 go=0 cell=4
+SCAN t=2575090 us=4969079 go=0 cell=4
+BEAT n=515 t=2580090 id=50 lost=18 missed=115998 msp=664
+BEAT n=516 t=2580114 id=50 lost=18 missed=116000 msp=664
+SCAN t=2580123 us=9514 go=0 cell=4
+SCAN t=2580127 us=5213 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=517 t=2590090 id=50 lost=18 missed=116498 msp=664
+BEAT n=518 t=2590105 id=50 lost=18 missed=116499 msp=664
+SCAN t=2590122 us=17556 go=0 cell=4
+SCAN t=2595090 us=4968577 go=0 cell=4
+BEAT n=519 t=2600090 id=50 lost=18 missed=116998 msp=664
+BEAT n=520 t=2600106 id=50 lost=18 missed=116999 msp=664
+SCAN t=2600115 us=9017 go=0 cell=4
+SCAN t=2605090 us=4976478 go=0 cell=4
+BEAT n=521 t=2610090 id=50 lost=18 missed=117498 msp=664
+BEAT n=522 t=2610105 id=50 lost=18 missed=117499 msp=664
+SCAN t=2610114 us=9355 go=0 cell=4
+SCAN t=2615090 us=4976575 go=0 cell=4
+BEAT n=523 t=2620090 id=50 lost=18 missed=117998 msp=664
+BEAT n=524 t=2620106 id=50 lost=18 missed=117999 msp=664
+SCAN t=2620115 us=9017 go=0 cell=4
+SCAN t=2625090 us=4976075 go=0 cell=4
+BEAT n=525 t=2630090 id=50 lost=18 missed=118498 msp=664
+BEAT n=526 t=2630098 id=50 lost=18 missed=118499 msp=664
+SCAN t=2630107 us=8853 go=0 cell=4
+SCAN t=2635090 us=4984475 go=0 cell=4
+BEAT n=527 t=2640090 id=50 lost=18 missed=118998 msp=664
+BEAT n=528 t=2640098 id=50 lost=18 missed=118999 msp=664
+SCAN t=2640107 us=9190 go=0 cell=4
+SCAN t=2640111 us=5353 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=529 t=2650090 id=50 lost=18 missed=119498 msp=664
+BEAT n=530 t=2650099 id=50 lost=18 missed=119499 msp=664
+SCAN t=2650107 us=9048 go=0 cell=4
+SCAN t=2655090 us=4983673 go=0 cell=4
+BEAT n=531 t=2660090 id=50 lost=18 missed=119998 msp=664
+BEAT n=532 t=2660111 id=50 lost=18 missed=120000 msp=664
+SCAN t=2660120 us=9462 go=0 cell=4
+SCAN t=2665090 us=4970972 go=0 cell=4
+BEAT n=533 t=2670090 id=50 lost=18 missed=120498 msp=664
+BEAT n=534 t=2670099 id=50 lost=18 missed=120499 msp=664
+SCAN t=2670108 us=9115 go=0 cell=4
+SCAN t=2675090 us=4983271 go=0 cell=4
+BEAT n=535 t=2680090 id=50 lost=18 missed=120998 msp=664
+BEAT n=536 t=2680099 id=50 lost=18 missed=120999 msp=664
+SCAN t=2680108 us=9118 go=0 cell=4
+SCAN t=2685090 us=4983070 go=0 cell=4
+BEAT n=537 t=2690090 id=50 lost=18 missed=121498 msp=664
+BEAT n=538 t=2690099 id=50 lost=18 missed=121499 msp=664
+SCAN t=2690108 us=9613 go=0 cell=4
+SCAN t=2695090 us=4982769 go=0 cell=4
+BEAT n=539 t=2700090 id=50 lost=18 missed=121998 msp=664
+BEAT n=540 t=2700099 id=50 lost=18 missed=121999 msp=664
+SCAN t=2700109 us=9608 go=0 cell=4
+SCAN t=2700113 us=5247 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=541 t=2710090 id=50 lost=18 missed=122498 msp=664
+BEAT n=542 t=2710100 id=50 lost=18 missed=122499 msp=664
+SCAN t=2710109 us=9209 go=0 cell=4
+SCAN t=2715090 us=4982367 go=0 cell=4
+BEAT n=543 t=2720090 id=50 lost=18 missed=122998 msp=664
+BEAT n=544 t=2720100 id=50 lost=18 missed=122999 msp=664
+SCAN t=2720109 us=9207 go=0 cell=4
+SCAN t=2725090 us=4982166 go=0 cell=4
+BEAT n=545 t=2730090 id=50 lost=18 missed=123498 msp=664
+BEAT n=546 t=2730100 id=50 lost=18 missed=123499 msp=664
+SCAN t=2730109 us=9216 go=0 cell=4
+SCAN t=2735090 us=4981964 go=0 cell=4
+BEAT n=547 t=2740090 id=50 lost=18 missed=123998 msp=664
+BEAT n=548 t=2740100 id=50 lost=18 missed=123999 msp=664
+SCAN t=2740109 us=9220 go=0 cell=4
+SCAN t=2745090 us=4981765 go=0 cell=4
+BEAT n=549 t=2750090 id=50 lost=18 missed=124498 msp=664
+BEAT n=550 t=2750101 id=50 lost=18 missed=124499 msp=664
+SCAN t=2750118 us=17613 go=0 cell=4
+SCAN t=2755090 us=4973063 go=0 cell=4
+BEAT n=551 t=2760090 id=50 lost=18 missed=124998 msp=664
+BEAT n=552 t=2760100 id=50 lost=18 missed=124999 msp=664
+SCAN t=2760109 us=9510 go=0 cell=4
+SCAN t=2760113 us=5274 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=553 t=2770090 id=50 lost=18 missed=125498 msp=664
+BEAT n=554 t=2770105 id=50 lost=18 missed=125499 msp=664
+SCAN t=2770122 us=17457 go=0 cell=4
+SCAN t=2775090 us=4968560 go=0 cell=4
+BEAT n=555 t=2780090 id=50 lost=18 missed=125998 msp=664
+BEAT n=556 t=2780105 id=50 lost=18 missed=125999 msp=664
+SCAN t=2780114 us=9116 go=0 cell=4
+SCAN t=2785090 us=4976860 go=0 cell=4
+BEAT n=557 t=2790090 id=50 lost=18 missed=126498 msp=664
+BEAT n=558 t=2790106 id=50 lost=18 missed=126499 msp=664
+SCAN t=2790114 us=9055 go=0 cell=4
+SCAN t=2795090 us=4976559 go=0 cell=4
+BEAT n=559 t=2800090 id=50 lost=18 missed=126998 msp=664
+BEAT n=560 t=2800114 id=50 lost=18 missed=127000 msp=664
+SCAN t=2800123 us=9218 go=0 cell=4
+SCAN t=2805090 us=4967957 go=0 cell=4
+BEAT n=561 t=2810090 id=50 lost=18 missed=127498 msp=664
+BEAT n=562 t=2810102 id=50 lost=18 missed=127499 msp=664
+SCAN t=2810111 us=9549 go=0 cell=4
+SCAN t=2815090 us=4980261 go=0 cell=4
+BEAT n=563 t=2820090 id=50 lost=18 missed=127998 msp=664
+BEAT n=564 t=2820110 id=50 lost=18 missed=127999 msp=664
+SCAN t=2820128 us=17817 go=0 cell=4
+SCAN t=2820132 us=5326 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=565 t=2830090 id=50 lost=18 missed=128498 msp=664
+BEAT n=566 t=2830106 id=50 lost=18 missed=128499 msp=664
+SCAN t=2830115 us=9551 go=0 cell=4
+SCAN t=2835090 us=4975654 go=0 cell=4
+BEAT n=567 t=2840090 id=50 lost=18 missed=128998 msp=664
+BEAT n=568 t=2840098 id=50 lost=18 missed=128999 msp=664
+SCAN t=2840107 us=8764 go=0 cell=4
+SCAN t=2845090 us=4984255 go=0 cell=4
+BEAT n=569 t=2850090 id=50 lost=18 missed=129498 msp=664
+BEAT n=570 t=2850098 id=50 lost=18 missed=129499 msp=664
+SCAN t=2850107 us=9451 go=0 cell=4
+SCAN t=2855090 us=4983552 go=0 cell=4
+BEAT n=571 t=2860090 id=50 lost=18 missed=129998 msp=664
+BEAT n=572 t=2860099 id=50 lost=18 missed=129999 msp=664
+SCAN t=2860108 us=9210 go=0 cell=4
+SCAN t=2865090 us=4983351 go=0 cell=4
+BEAT n=573 t=2870090 id=50 lost=18 missed=130498 msp=664
+BEAT n=574 t=2870099 id=50 lost=18 missed=130499 msp=664
+SCAN t=2870108 us=9108 go=0 cell=4
+SCAN t=2875090 us=4983152 go=0 cell=4
+BEAT n=575 t=2880090 id=50 lost=18 missed=130998 msp=664
+BEAT n=576 t=2880099 id=50 lost=18 missed=130999 msp=664
+SCAN t=2880109 us=9770 go=0 cell=4
+SCAN t=2880113 us=5324 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=577 t=2890090 id=50 lost=18 missed=131498 msp=664
+BEAT n=578 t=2890099 id=50 lost=18 missed=131499 msp=664
+SCAN t=2890108 us=9318 go=0 cell=4
+SCAN t=2895090 us=4982748 go=0 cell=4
+BEAT n=579 t=2900090 id=50 lost=18 missed=131998 msp=664
+BEAT n=580 t=2900100 id=50 lost=18 missed=131999 msp=664
+SCAN t=2900108 us=9053 go=0 cell=4
+SCAN t=2905090 us=4982548 go=0 cell=4
+BEAT n=581 t=2910090 id=50 lost=18 missed=132498 msp=664
+BEAT n=582 t=2910100 id=50 lost=18 missed=132499 msp=664
+SCAN t=2910109 us=9314 go=0 cell=4
+SCAN t=2915090 us=4982346 go=0 cell=4
+BEAT n=583 t=2920090 id=50 lost=18 missed=132998 msp=664
+BEAT n=584 t=2920100 id=50 lost=18 missed=132999 msp=664
+SCAN t=2920109 us=9108 go=0 cell=4
+SCAN t=2925090 us=4982145 go=0 cell=4
+BEAT n=585 t=2930090 id=50 lost=18 missed=133498 msp=664
+BEAT n=586 t=2930100 id=50 lost=18 missed=133499 msp=664
+SCAN t=2930109 us=9117 go=0 cell=4
+SCAN t=2935090 us=4981945 go=0 cell=4
+BEAT n=587 t=2940090 id=50 lost=18 missed=133998 msp=664
+BEAT n=588 t=2940105 id=50 lost=18 missed=133999 msp=664
+SCAN t=2940122 us=17915 go=0 cell=4
+SCAN t=2940126 us=5387 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=589 t=2950090 id=50 lost=18 missed=134498 msp=664
+BEAT n=590 t=2950105 id=50 lost=18 missed=134499 msp=664
+SCAN t=2950122 us=17415 go=0 cell=4
+SCAN t=2955090 us=4969043 go=0 cell=4
+BEAT n=591 t=2960090 id=50 lost=18 missed=134998 msp=664
+BEAT n=592 t=2960105 id=50 lost=18 missed=134999 msp=664
+SCAN t=2960114 us=9220 go=0 cell=4
+SCAN t=2965090 us=4977043 go=0 cell=4
+BEAT n=593 t=2970090 id=50 lost=18 missed=135498 msp=664
+BEAT n=594 t=2970105 id=50 lost=18 missed=135499 msp=664
+SCAN t=2970114 us=9806 go=0 cell=4
+SCAN t=2975090 us=4976841 go=0 cell=4
+BEAT n=595 t=2980090 id=50 lost=18 missed=135998 msp=664
+BEAT n=596 t=2980109 id=50 lost=18 missed=135999 msp=664
+SCAN t=2980118 us=9353 go=0 cell=4
+SCAN t=2985090 us=4972540 go=0 cell=4
+BEAT n=597 t=2990090 id=50 lost=18 missed=136498 msp=664
+BEAT n=598 t=2990102 id=50 lost=18 missed=136499 msp=664
+SCAN t=2990110 us=9048 go=0 cell=4
+SCAN t=2995090 us=4980639 go=0 cell=4
+BEAT n=599 t=3000090 id=50 lost=18 missed=136998 msp=664
+BEAT n=600 t=3000102 id=50 lost=18 missed=136999 msp=664
+SCAN t=3000111 us=10902 go=0 cell=4
+SCAN t=3000116 us=5822 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=601 t=3010090 id=50 lost=18 missed=137498 msp=664
+BEAT n=602 t=3010102 id=50 lost=18 missed=137499 msp=664
+SCAN t=3010111 us=9496 go=0 cell=4
+SCAN t=3015090 us=4980237 go=0 cell=4
+BEAT n=603 t=3020090 id=50 lost=18 missed=137998 msp=664
+BEAT n=604 t=3020101 id=50 lost=18 missed=137999 msp=664
+SCAN t=3020111 us=10100 go=0 cell=4
+SCAN t=3025090 us=4980235 go=0 cell=4
+BEAT n=605 t=3030090 id=50 lost=18 missed=138498 msp=664
+BEAT n=606 t=3030111 id=50 lost=18 missed=138500 msp=664
+SCAN t=3030120 us=9298 go=0 cell=4
+SCAN t=3035090 us=4971434 go=0 cell=4
+BEAT n=607 t=3040090 id=50 lost=18 missed=138998 msp=664
+BEAT n=608 t=3040107 id=50 lost=18 missed=138999 msp=664
+SCAN t=3040116 us=9112 go=0 cell=4
+SCAN t=3045090 us=4975433 go=0 cell=4
+BEAT n=609 t=3050090 id=50 lost=18 missed=139498 msp=664
+BEAT n=610 t=3050099 id=50 lost=18 missed=139499 msp=664
+SCAN t=3050116 us=17211 go=0 cell=4
+SCAN t=3055090 us=4975432 go=0 cell=4
+BEAT n=611 t=3060090 id=50 lost=18 missed=139998 msp=664
+BEAT n=612 t=3060099 id=50 lost=18 missed=139999 msp=664
+SCAN t=3060108 us=9620 go=0 cell=4
+SCAN t=3060112 us=5287 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=613 t=3070090 id=50 lost=18 missed=140498 msp=664
+BEAT n=614 t=3070100 id=50 lost=18 missed=140499 msp=664
+SCAN t=3070109 us=9205 go=0 cell=4
+SCAN t=3075090 us=4982331 go=0 cell=4
+BEAT n=615 t=3080090 id=50 lost=18 missed=140998 msp=664
+BEAT n=616 t=3080099 id=50 lost=18 missed=140999 msp=664
+SCAN t=3080109 us=10012 go=0 cell=4
+SCAN t=3085090 us=4982129 go=0 cell=4
+BEAT n=617 t=3090090 id=50 lost=18 missed=141498 msp=664
+BEAT n=618 t=3090104 id=50 lost=18 missed=141499 msp=664
+SCAN t=3090113 us=9167 go=0 cell=4
+SCAN t=3095090 us=4978228 go=0 cell=4
+BEAT n=619 t=3100090 id=50 lost=18 missed=141998 msp=664
+BEAT n=620 t=3100112 id=50 lost=18 missed=142000 msp=664
+SCAN t=3100122 us=10115 go=0 cell=4
+SCAN t=3105090 us=4969027 go=0 cell=4
+BEAT n=621 t=3110090 id=50 lost=18 missed=142498 msp=664
+BEAT n=622 t=3110105 id=50 lost=18 missed=142499 msp=664
+SCAN t=3110114 us=9105 go=0 cell=4
+SCAN t=3115090 us=4977327 go=0 cell=4
+BEAT n=623 t=3120090 id=50 lost=18 missed=142998 msp=664
+BEAT n=624 t=3120105 id=50 lost=18 missed=142999 msp=664
+SCAN t=3120114 us=9525 go=0 cell=4
+SCAN t=3120118 us=5289 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=625 t=3130090 id=50 lost=18 missed=143498 msp=664
+BEAT n=626 t=3130105 id=50 lost=18 missed=143499 msp=664
+SCAN t=3130122 us=17391 go=0 cell=4
+SCAN t=3135090 us=4968722 go=0 cell=4
+BEAT n=627 t=3140090 id=50 lost=18 missed=143998 msp=664
+BEAT n=628 t=3140104 id=50 lost=18 missed=143999 msp=664
+SCAN t=3140114 us=10414 go=0 cell=4
+SCAN t=3145090 us=4976922 go=0 cell=4
+BEAT n=629 t=3150090 id=50 lost=18 missed=144498 msp=664
+BEAT n=630 t=3150106 id=50 lost=18 missed=144499 msp=664
+SCAN t=3150115 us=9211 go=0 cell=4
+SCAN t=3155090 us=4976421 go=0 cell=4
+BEAT n=631 t=3160090 id=50 lost=18 missed=144998 msp=664
+BEAT n=632 t=3160106 id=50 lost=18 missed=144999 msp=664
+SCAN t=3160115 us=9106 go=0 cell=4
+SCAN t=3165090 us=4976319 go=0 cell=4
+BEAT n=633 t=3170090 id=50 lost=18 missed=145498 msp=664
+BEAT n=634 t=3170102 id=50 lost=18 missed=145499 msp=664
+SCAN t=3170119 us=17415 go=0 cell=4
+SCAN t=3175090 us=4972018 go=0 cell=4
+BEAT n=635 t=3180090 id=50 lost=18 missed=145998 msp=664
+BEAT n=636 t=3180106 id=50 lost=18 missed=145999 msp=664
+SCAN t=3180116 us=9576 go=0 cell=4
+SCAN t=3180120 us=5332 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=637 t=3190090 id=50 lost=18 missed=146498 msp=664
+BEAT n=638 t=3190106 id=50 lost=18 missed=146499 msp=664
+SCAN t=3190115 us=9091 go=0 cell=4
+SCAN t=3195090 us=4975716 go=0 cell=4
+BEAT n=639 t=3200090 id=50 lost=18 missed=146998 msp=664
+BEAT n=640 t=3200099 id=50 lost=18 missed=146999 msp=664
+SCAN t=3200107 us=8916 go=0 cell=4
+SCAN t=3205090 us=4983815 go=0 cell=4
+BEAT n=641 t=3210090 id=50 lost=18 missed=147498 msp=664
+BEAT n=642 t=3210111 id=50 lost=18 missed=147500 msp=664
+SCAN t=3210120 us=9913 go=0 cell=4
+SCAN t=3215090 us=4970914 go=0 cell=4
+BEAT n=643 t=3220090 id=50 lost=18 missed=147998 msp=664
+BEAT n=644 t=3220103 id=50 lost=18 missed=147999 msp=664
+SCAN t=3220121 us=17757 go=0 cell=4
+SCAN t=3225090 us=4970512 go=0 cell=4
+BEAT n=645 t=3230090 id=50 lost=18 missed=148498 msp=664
+BEAT n=646 t=3230103 id=50 lost=18 missed=148499 msp=664
+SCAN t=3230112 us=9106 go=0 cell=4
+SCAN t=3235090 us=4979010 go=0 cell=4
+BEAT n=647 t=3240090 id=50 lost=18 missed=148998 msp=664
+BEAT n=648 t=3240102 id=50 lost=18 missed=148999 msp=664
+SCAN t=3240113 us=11611 go=0 cell=4
+SCAN t=3240117 us=5316 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=649 t=3250090 id=50 lost=18 missed=149498 msp=664
+BEAT n=650 t=3250099 id=50 lost=18 missed=149499 msp=664
+SCAN t=3250117 us=17814 go=0 cell=4
+SCAN t=3255090 us=4974108 go=0 cell=4
+BEAT n=651 t=3260090 id=50 lost=18 missed=149998 msp=664
+BEAT n=652 t=3260104 id=50 lost=18 missed=149999 msp=664
+SCAN t=3260113 us=9211 go=0 cell=4
+SCAN t=3265090 us=4978307 go=0 cell=4
+BEAT n=653 t=3270090 id=50 lost=18 missed=150498 msp=664
+BEAT n=654 t=3270104 id=50 lost=18 missed=150499 msp=664
+SCAN t=3270113 us=9111 go=0 cell=4
+SCAN t=3275090 us=4978207 go=0 cell=4
+BEAT n=655 t=3280090 id=50 lost=18 missed=150998 msp=664
+BEAT n=656 t=3280100 id=50 lost=18 missed=150999 msp=664
+SCAN t=3280109 us=9212 go=0 cell=4
+SCAN t=3285090 us=4982006 go=0 cell=4
+BEAT n=657 t=3290090 id=50 lost=18 missed=151498 msp=664
+BEAT n=658 t=3290100 id=50 lost=18 missed=151499 msp=664
+SCAN t=3290109 us=9511 go=0 cell=4
+SCAN t=3295090 us=4981804 go=0 cell=4
+BEAT n=659 t=3300090 id=50 lost=18 missed=151998 msp=664
+BEAT n=660 t=3300104 id=50 lost=18 missed=151999 msp=664
+SCAN t=3300113 us=9178 go=0 cell=4
+SCAN t=3300117 us=5273 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=661 t=3310090 id=50 lost=18 missed=152498 msp=664
+BEAT n=662 t=3310104 id=50 lost=18 missed=152499 msp=664
+SCAN t=3310113 us=9119 go=0 cell=4
+SCAN t=3315090 us=4978503 go=0 cell=4
+BEAT n=663 t=3320090 id=50 lost=18 missed=152998 msp=664
+BEAT n=664 t=3320104 id=50 lost=18 missed=152999 msp=664
+SCAN t=3320113 us=9814 go=0 cell=4
+SCAN t=3325090 us=4977801 go=0 cell=4
+BEAT n=665 t=3330090 id=50 lost=18 missed=153498 msp=664
+BEAT n=666 t=3330105 id=50 lost=18 missed=153499 msp=664
+SCAN t=3330113 us=9152 go=0 cell=4
+SCAN t=3335090 us=4977600 go=0 cell=4
+BEAT n=667 t=3340090 id=50 lost=18 missed=153998 msp=664
+BEAT n=668 t=3340105 id=50 lost=18 missed=153999 msp=664
+SCAN t=3340114 us=9112 go=0 cell=4
+SCAN t=3345090 us=4977399 go=0 cell=4
+BEAT n=669 t=3350090 id=50 lost=18 missed=154498 msp=664
+BEAT n=670 t=3350105 id=50 lost=18 missed=154499 msp=664
+SCAN t=3350113 us=8770 go=0 cell=4
+SCAN t=3355090 us=4977897 go=0 cell=4
+BEAT n=671 t=3360090 id=50 lost=18 missed=154998 msp=664
+BEAT n=672 t=3360105 id=50 lost=18 missed=154999 msp=664
+SCAN t=3360115 us=10070 go=0 cell=4
+SCAN t=3360119 us=5417 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=673 t=3370090 id=50 lost=18 missed=155498 msp=664
+BEAT n=674 t=3370105 id=50 lost=18 missed=155499 msp=664
+SCAN t=3370114 us=9122 go=0 cell=4
+SCAN t=3375090 us=4976794 go=0 cell=4
+BEAT n=675 t=3380090 id=50 lost=18 missed=155998 msp=664
+BEAT n=676 t=3380113 id=50 lost=18 missed=156000 msp=664
+SCAN t=3380123 us=9999 go=0 cell=4
+SCAN t=3385090 us=4968093 go=0 cell=4
+BEAT n=677 t=3390090 id=50 lost=18 missed=156498 msp=664
+BEAT n=678 t=3390106 id=50 lost=18 missed=156499 msp=664
+SCAN t=3390115 us=9214 go=0 cell=4
+SCAN t=3395090 us=4976292 go=0 cell=4
+BEAT n=679 t=3400090 id=50 lost=18 missed=156998 msp=664
+BEAT n=680 t=3400106 id=50 lost=18 missed=156999 msp=664
+SCAN t=3400115 us=9118 go=0 cell=4
+SCAN t=3405090 us=4976092 go=0 cell=4
+BEAT n=681 t=3410090 id=50 lost=18 missed=157498 msp=664
+BEAT n=682 t=3410106 id=50 lost=18 missed=157499 msp=664
+SCAN t=3410115 us=9122 go=0 cell=4
+SCAN t=3415090 us=4975891 go=0 cell=4
+BEAT n=683 t=3420090 id=50 lost=18 missed=157998 msp=664
+BEAT n=684 t=3420098 id=50 lost=18 missed=157999 msp=664
+SCAN t=3420107 us=9514 go=0 cell=4
+SCAN t=3420111 us=5282 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=685 t=3430090 id=50 lost=18 missed=158498 msp=664
+BEAT n=686 t=3430098 id=50 lost=18 missed=158499 msp=664
+SCAN t=3430115 us=16913 go=0 cell=4
+SCAN t=3435090 us=4976090 go=0 cell=4
+BEAT n=687 t=3440090 id=50 lost=18 missed=158998 msp=664
+BEAT n=688 t=3440115 id=50 lost=18 missed=159000 msp=664
+SCAN t=3440124 us=9218 go=0 cell=4
+SCAN t=3445090 us=4966890 go=0 cell=4
+BEAT n=689 t=3450090 id=50 lost=18 missed=159498 msp=664
+BEAT n=690 t=3450099 id=50 lost=18 missed=159499 msp=664
+SCAN t=3450108 us=9113 go=0 cell=4
+SCAN t=3455090 us=4983390 go=0 cell=4
+BEAT n=691 t=3460090 id=50 lost=18 missed=159998 msp=664
+BEAT n=692 t=3460099 id=50 lost=18 missed=159999 msp=664
+SCAN t=3460108 us=9614 go=0 cell=4
+SCAN t=3465090 us=4983188 go=0 cell=4
+BEAT n=693 t=3470090 id=50 lost=18 missed=160498 msp=664
+BEAT n=694 t=3470112 id=50 lost=18 missed=160500 msp=664
+SCAN t=3470121 us=9115 go=0 cell=4
+SCAN t=3475090 us=4970487 go=0 cell=4
+BEAT n=695 t=3480090 id=50 lost=18 missed=160998 msp=664
+BEAT n=696 t=3480104 id=50 lost=18 missed=160999 msp=664
+SCAN t=3480113 us=9515 go=0 cell=4
+SCAN t=3480117 us=5220 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=697 t=3490090 id=50 lost=18 missed=161498 msp=664
+BEAT n=698 t=3490100 id=50 lost=18 missed=161499 msp=664
+SCAN t=3490109 us=9117 go=0 cell=4
+SCAN t=3495090 us=4982486 go=0 cell=4
+BEAT n=699 t=3500090 id=50 lost=18 missed=161998 msp=664
+BEAT n=700 t=3500100 id=50 lost=18 missed=161999 msp=664
+SCAN t=3500109 us=9115 go=0 cell=4
+SCAN t=3505090 us=4982285 go=0 cell=4
+BEAT n=701 t=3510090 id=50 lost=18 missed=162498 msp=664
+BEAT n=702 t=3510100 id=50 lost=18 missed=162499 msp=664
+SCAN t=3510109 us=9117 go=0 cell=4
+SCAN t=3515090 us=4982084 go=0 cell=4
+BEAT n=703 t=3520090 id=50 lost=18 missed=162998 msp=664
+BEAT n=704 t=3520100 id=50 lost=18 missed=162999 msp=664
+SCAN t=3520109 us=9020 go=0 cell=4
+SCAN t=3525090 us=4982184 go=0 cell=4
+BEAT n=705 t=3530090 id=50 lost=18 missed=163498 msp=664
+BEAT n=706 t=3530113 id=50 lost=18 missed=163500 msp=664
+SCAN t=3530122 us=9214 go=0 cell=4
+SCAN t=3535090 us=4969183 go=0 cell=4
+BEAT n=707 t=3540090 id=50 lost=18 missed=163998 msp=664
+BEAT n=708 t=3540105 id=50 lost=18 missed=163999 msp=664
+SCAN t=3540114 us=9516 go=0 cell=4
+SCAN t=3540118 us=5224 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=709 t=3550090 id=50 lost=18 missed=164498 msp=664
+BEAT n=710 t=3550101 id=50 lost=18 missed=164499 msp=664
+SCAN t=3550118 us=17065 go=0 cell=4
+SCAN t=3555090 us=4973296 go=0 cell=4
+BEAT n=711 t=3560090 id=50 lost=18 missed=164998 msp=664
+BEAT n=712 t=3560121 id=50 lost=18 missed=165000 msp=664
+SCAN t=3560131 us=10105 go=0 cell=4
+SCAN t=3565090 us=4960447 go=0 cell=4
+BEAT n=713 t=3570090 id=50 lost=18 missed=165498 msp=664
+BEAT n=714 t=3570106 id=50 lost=18 missed=165499 msp=664
+SCAN t=3570114 us=9048 go=0 cell=4
+SCAN t=3575090 us=4976647 go=0 cell=4
+BEAT n=715 t=3580090 id=50 lost=18 missed=165998 msp=664
+BEAT n=716 t=3580110 id=50 lost=18 missed=165999 msp=664
+SCAN t=3580119 us=9218 go=0 cell=4
+SCAN t=3585090 us=4972246 go=0 cell=4
+BEAT n=717 t=3590090 id=50 lost=18 missed=166498 msp=664
+BEAT n=718 t=3590101 id=50 lost=18 missed=166499 msp=664
+SCAN t=3590110 us=9019 go=0 cell=4
+SCAN t=3595090 us=4981044 go=0 cell=4
+BEAT n=719 t=3600090 id=50 lost=18 missed=166998 msp=664
+BEAT n=720 t=3600106 id=50 lost=18 missed=166999 msp=664
+SCAN t=3600116 us=10174 go=0 cell=4
+SCAN t=3600120 us=5429 go=0 cell=4
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+50,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+BEAT n=721 t=3610090 id=50 lost=18 missed=167498 msp=664
+BEAT n=722 t=3610098 id=50 lost=18 missed=167499 msp=664
+ERR
+TOTAL t=3615094 active_us=194090235 elapsed_ms=3615004 missed=167749 msp=664 saved=32 lost=18 erase=18 rc=0 word=00000001
+STAT name=adc n=12998 min_us=345 avg_us=353 max_us=432 sum=4592603
+STAT name=imu n=12997 min_us=10214 avg_us=10346 max_us=13545 sum=134474198
+STAT name=period n=12997 min_us=10930 avg_us=20007 max_us=49152 sum=260031621
+STAT name=jitter n=12997 min_us=0 avg_us=17 max_us=29152 sum=227899
+STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 sum=0
+STAT name=echo n=51 min_us=4954 avg_us=5077 max_us=5525 sum=258931
+STAT name=save n=50 min_us=7167 avg_us=19234 max_us=40873 sum=961749
+STAT name=map n=60 min_us=30499 avg_us=3930639 max_us=5011067 sum=235838361
+STAT name=latency n=719 min_us=746 avg_us=1598903 max_us=4984475 sum=1149611779
+STAT name=cmd n=781 min_us=412 avg_us=1780002 max_us=4991364 sum=1390181752
+STAT name=tx n=2105 min_us=743 avg_us=4705 max_us=40960 sum=9905126
+STATUS t=3615192 cell=4 ready=1 imu=0 errors=0 reject=669 rx=3853 ore=0 drop=0 txerr=0
+RESOURCE uart_max=14551 bus_max=71722
+OS rate=1000 ticks=3615118 tick_us=123984120 peak_cycles=8290 sw=383297 dispatch_us=17199250 notify_max=289 irq_max=4991160 runtime=3615208511 heap=0
+TASKS name=Console pri=1 us=2378088 free_words=114
+TASKS name=IDLE pri=0 us=3421007972 free_words=107
+TASKS name=Store pri=2 us=614572 free_words=99
+TASKS name=Control pri=3 us=4937629 free_words=99
+TASKS name=Inputs pri=4 us=186300787 free_words=94
+QSTAT Inputs=2 Control=3 Store=1 Console=2 irq_free=7 small_free=17 image_free=5
+CTX us=60124478 task=IDLE
+CTX us=60130757 task=Console
+CTX us=60131194 task=Inputs
+CTX us=60142495 task=Control
+CTX us=60142048 task=Console
+CTX us=60143565 task=IDLE
+CTX us=60144966 task=Console
+CTX us=60145743 task=IDLE
+CTX us=60147654 task=Control
+CTX us=60147964 task=Inputs
+CTX us=60148311 task=Control
+CTX us=60148632 task=IDLE
+CTX us=60148927 task=Console
+CTX us=60149548 task=IDLE
+CTX us=60150050 task=Console
+CTX us=60151268 task=Inputs
+CTX us=60162578 task=Control
+CTX us=60163166 task=Store
+CTX us=60171194 task=Inputs
+CTX us=60182390 task=Control
+CTX us=60182696 task=Store
+CTX us=60189160 task=Control
+CTX us=60189658 task=Store
+CTX us=60189926 task=Console
+CTX us=60190638 task=IDLE
+CTX us=60191204 task=Inputs
+CTX us=60202600 task=Control
+CTX us=60202910 task=Console
+CTX us=60203698 task=IDLE
+CTX us=60208550 task=Console
+CTX us=60209175 task=IDLE
+CTX us=60210608 task=Console
+END t=3615365

@@ -1,0 +1,13 @@
+{
+  "source": "wokwi.vcd",
+  "sha256": "87b6374e422d248ff501c6e859a795ce545cd89258f77f08021383fabea813c5",
+  "begin_ns": 260040000000,
+  "end_ns": 260210000000,
+  "factor": 100,
+  "channels": {
+    "!": "LF",
+    "$": "LD4",
+    "'": "ADC",
+    "(": "IMU"
+  }
+}

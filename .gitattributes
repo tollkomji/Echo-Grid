@@ -1,0 +1,2 @@
+*.pdf binary
+*.raw -text whitespace=cr-at-eol
