@@ -1,13 +1,13 @@
 {
   "version": 2,
   "language": "pseudocode",
-  "code": "PROTOCOL S3\nACTOR control \"Control\\n582,682 мс\" LAYER 0\nACTOR store \"Store\\n583,265 мс\" LAYER 1\nACTOR inputs \"Inputs\\n591,194 мс\" LAYER 2\nACTOR next \"Control\\n602,565 мс\" LAYER 1\nACTOR back \"Store\\n602,874 мс\" LAYER 0\nMESSAGE save control -> store \"1 · SAVE_REQ\" STYLE solid\nMESSAGE preempt store -> inputs \"2 · TICK, витіснення\" STYLE dashed\nMESSAGE ready inputs -> next \"3 · SAMPLE\" STYLE solid\nMESSAGE resume next -> back \"4 · Повернення\" STYLE dashed\nEND PROTOCOL",
+  "code": "PROTOCOL S3\nACTOR control \"Control\\n582,576 мс\" LAYER 0\nACTOR store \"Store\\n583,167 мс\" LAYER 1\nACTOR inputs \"Inputs\\n591,194 мс\" LAYER 2\nACTOR next \"Control\\n602,498 мс\" LAYER 1\nACTOR back \"Store\\n602,808 мс\" LAYER 0\nMESSAGE save control -> store \"1 · SAVE_REQ\" STYLE solid\nMESSAGE preempt store -> inputs \"2 · TICK, витіснення\" STYLE dashed\nMESSAGE ready inputs -> next \"3 · SAMPLE\" STYLE solid\nMESSAGE resume next -> back \"4 · Повернення\" STYLE dashed\nEND PROTOCOL",
   "layout": {
     "preset": "print",
     "fontSize": 19
   },
   "derived": {
-    "input": "sha256:7e6dd892dc6967bc714644e10f35da76ef8b7b247ba7349ef1a8e5245c563a6f",
+    "input": "sha256:305193d61844952e335423f56b2f29b7921abe7701f88060c467092ce76d5f2b",
     "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
   }
 }

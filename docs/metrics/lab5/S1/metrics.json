@@ -1,12 +1,12 @@
 {
   "mode": "S1",
-  "git": "BOOT EchoGrid git=b9bad6c5 t=1",
+  "git": "BOOT EchoGrid git=9dc54b5d t=1",
   "total": {
-    "t": 65125,
-    "active_us": 37646327,
-    "elapsed_ms": 65035,
+    "t": 65126,
+    "active_us": 37487192,
+    "elapsed_ms": 65036,
     "missed": 0,
-    "msp": 620,
+    "msp": 584,
     "saved": 0,
     "lost": 0,
     "erase": 0,
@@ -16,31 +16,31 @@
   "stats": {
     "adc": {
       "n": 3253,
-      "min_us": 344,
-      "avg_us": 353,
-      "max_us": 385,
-      "sum": 1151028
+      "min_us": 345,
+      "avg_us": 352,
+      "max_us": 376,
+      "sum": 1146675
     },
     "imu": {
       "n": 3253,
-      "min_us": 10281,
-      "avg_us": 10447,
-      "max_us": 13517,
-      "sum": 33984192
+      "min_us": 10214,
+      "avg_us": 10346,
+      "max_us": 13545,
+      "sum": 33657188
     },
     "period": {
       "n": 3253,
-      "min_us": 16964,
+      "min_us": 19943,
       "avg_us": 19999,
-      "max_us": 23051,
-      "sum": 65059930
+      "max_us": 20023,
+      "sum": 65059928
     },
     "jitter": {
       "n": 3254,
       "min_us": 0,
-      "avg_us": 1,
-      "max_us": 3051,
-      "sum": 6189
+      "avg_us": 0,
+      "max_us": 60,
+      "sum": 196
     },
     "loop": {
       "n": 0,
@@ -79,21 +79,21 @@
     },
     "cmd": {
       "n": 1,
-      "min_us": 536,
-      "avg_us": 536,
-      "max_us": 536,
-      "sum": 536
+      "min_us": 8721,
+      "avg_us": 8721,
+      "max_us": 8721,
+      "sum": 8721
     },
     "tx": {
       "n": 25,
-      "min_us": 4924,
-      "avg_us": 9395,
-      "max_us": 32810,
-      "sum": 234894
+      "min_us": 4925,
+      "avg_us": 8345,
+      "max_us": 20057,
+      "sum": 208627
     }
   },
   "uart": {
-    "t": 65270,
+    "t": 65263,
     "cell": 4,
     "ready": 1,
     "imu": 0,
@@ -104,21 +104,21 @@
     "drop": 0,
     "txerr": 0
   },
-  "active_pct": 57.886,
+  "active_pct": 57.641,
   "widths_us": {
     "ADC": {
-      "n": 3273,
-      "min": 308.95,
-      "avg": 312.41,
-      "max": 333.525,
-      "p99": 313.2
+      "n": 3270,
+      "min": 307.45,
+      "avg": 310.908,
+      "max": 333.0,
+      "p99": 312.95
     },
     "IMU": {
-      "n": 3273,
-      "min": 10250.15,
-      "avg": 10359.118,
-      "max": 13486.25,
-      "p99": 10358.4
+      "n": 3270,
+      "min": 10183.475,
+      "avg": 10316.577,
+      "max": 13513.5,
+      "p99": 10436.325
     },
     "TRIG": {
       "n": 0
@@ -132,18 +132,18 @@
   },
   "first_us": {
     "LD4": 4776.025,
-    "ADC": 95968.65,
-    "IMU": 96313.85,
-    "LF": 65113050.65
+    "ADC": 95969.65,
+    "IMU": 96315.85,
+    "LF": 65117380.675
   },
   "trigger_spacing_us": {
     "n": 0
   },
   "adc_spacing_us": {
-    "n": 3272,
-    "min": 16969.875,
+    "n": 3269,
+    "min": 19925.0,
     "avg": 19999.562,
-    "max": 23054.025,
+    "max": 20069.95,
     "p99": 20000.075
   },
   "scans": 0,
@@ -158,20 +158,20 @@
       1
     ],
     [
-      109.8941,
+      109.92435,
       0
     ],
     [
-      186.755,
+      186.69275,
       1
     ]
   ],
   "files": {
-    "model.hex": "61f7020992b8a7797265ba02d8d60f5590a6b3d37328b330d4155c6c9ac7ee9e",
-    "wokwi.vcd": "e3d1f1cbd386e8748b75f67d61f1d12a495b3e5586338e8611940fb323ec5867",
-    "firmware.elf": "bc734843161c74257f06fb53873d72e30c67a96eac3b86db682718af7c771cf2",
-    "uart.raw": "13a04edc555d55bfc2510a9027a290306d294212a7c39802a071c6ef21e540e2",
-    "firmware.hex": "e008ba3c64af06aaf7e62a68e553655798202152a210106823b5be2c98a1691c",
-    "input.jsonl": "1e5a4638202f3e1113a05113f8c12baccb8f3aa6be4d1410532476cedf2ca006"
+    "model.hex": "0c3dd08e99085fab5452c1e4e6a3c1782b5d4e86fd5f2be59d0df95763fa7b87",
+    "wokwi.vcd": "7c13d5c2d53f09c361993f600aa8620dcf5b222c5760962a8296f82159063bb7",
+    "firmware.elf": "1ab1df2bcfa5dc4a139a5b8205126b5cd35585026bd7f152bfa892e1cb817df4",
+    "uart.raw": "4bb3c9d6ec8425460430f025e67139573ae1f1f818bdf6a09c7f75b42c6afe15",
+    "firmware.hex": "1ec30ef504e03cd45387e4b6a807bd28c6115e6bf076bd02d499df80d5490b9a",
+    "input.jsonl": "23127f791da0db343ce4181df212a630e0f22774c26da80b36b80229802e9208"
   }
 }

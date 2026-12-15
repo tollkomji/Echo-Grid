@@ -1,7 +1,7 @@
 {
   "source": "wokwi.vcd",
-  "sha256": "6e1cd5c93b551ca3935e6e0cf73dafe34323fcbee6baf6cfc5cf3b3d611e7d0c",
-  "begin_ns": 520000000,
+  "sha256": "3ae4c0c0dd57b6609ebf7ced745dda3dbb4ba942c5fbd62c95645e274b5cd2af",
+  "begin_ns": 510000000,
   "end_ns": 660000000,
   "factor": 100,
   "channels": {

@@ -1,24 +1,24 @@
 firmware.elf  :
 section               size        addr
 .isr_vector            192   134217728
-.text                24108   134217920
-.rodata               1484   134242028
-.init_array              4   134243512
-.fini_array              4   134243516
+.text                24236   134217920
+.rodata               1484   134242156
+.init_array              4   134243640
+.fini_array              4   134243644
 .data                   20   536870912
 .bss                  9604   536870936
 ._user_heap_stack     2052   536880540
 .ARM.attributes         40           0
 .comment                51           0
-.debug_info         177905           0
-.debug_abbrev        28501           0
-.debug_loc          103581           0
+.debug_info         178065           0
+.debug_abbrev        28525           0
+.debug_loc          103649           0
 .debug_aranges        5544           0
-.debug_ranges         9384           0
-.debug_line         108199           0
-.debug_str           26743           0
+.debug_ranges         9360           0
+.debug_line         108265           0
+.debug_str           26751           0
 .debug_frame         14732           0
-Total               512148
+Total               512578
 
 
 134222276 00000360 T HAL_GPIO_Init
@@ -26,13 +26,13 @@ Total               512148
 536873480 00000428 b station
 134225080 00000452 T xTaskCreateStatic
 134219108 00000460 T __divsi3
-134240724 00000484 T bench
-134237152 00000504 t reading
+134240852 00000484 T bench
+134237052 00000496 t reading
 134219664 00000508 T main
 536871472 00000512 b uxIdleTaskStack.2
-134233648 00000564 t dispatch
+134233724 00000564 t dispatch
 134224268 00000596 T HAL_ADC_Init
-134235132 00000596 t online
+134235208 00000596 t online
 134220812 00000660 T HAL_RCC_OscConfig
 536876896 00000672 b stk.0
 536875804 00000720 b packets
@@ -68,12 +68,12 @@ Total               512148
    4156	      0	      0	   4156	   103c	stm32c0xx_hal_adc.o
    2113	      0	   1152	   3265	    cc1	console.o
    2688	      0	      0	   2688	    a80	queue.o
-   1936	      0	    428	   2364	    93c	control.o
+   1996	      0	    428	   2424	    978	control.o
    1680	      0	      0	   1680	    690	stm32c0xx_hal_rcc.o
     994	      0	    596	   1590	    636	schedule.o
    1509	      0	      0	   1509	    5e5	qf_port.o
    1508	      0	      0	   1508	    5e4	stm32c0xx_hal_dma.o
-   1155	      0	    304	   1459	    5b3	inputs.o
+   1147	      0	    304	   1451	    5ab	inputs.o
    1370	      0	      0	   1370	    55a	stm32c0xx_hal_uart_ex.o
    1060	      0	      0	   1060	    424	qep_hsm.o
     612	      0	    352	    964	    3c4	store.o
@@ -118,9 +118,9 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1236:19:HAL_I2C_Master_Rece
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1117:19:HAL_I2C_Master_Transmit	48	static
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:170:6:HAL_GPIO_Init	48	static
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2200:19:HAL_ADC_ConfigChannel	48	static
-App/ao/inputs.c:58:15:finish	48	static
+App/ao/inputs.c:59:15:finish	48	static
 App/ao/control.c:49:15:online	48	static
-App/ao/control.c:138:13:result	48	static
+App/ao/control.c:143:13:result	48	static
 App/ao/console.c:25:13:state	48	static
 Middlewares/qpc/src/qf/qf_ps.c:83:6:QActive_publish_	40	static
 Middlewares/qpc/src/qf/qf_dyn.c:186:8:QF_newX_	40	static
@@ -156,7 +156,7 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:105:19:HAL_ADCEx_Calibra
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:387:19:HAL_ADC_Init	40	static
 Devices/instruments.c:3:8:wake	40	static
 Core/Src/stm32c0xx_hal_msp.c:162:6:HAL_UART_MspInit	40	static
-App/ao/control.c:104:15:gating	40	static
+App/ao/control.c:109:15:gating	40	static
 Platform/schedule.c:59:10:idle_total	32	static
 Middlewares/qpc/src/qf/qf_time.c:290:6:QTimeEvt_tick_	32	static
 Middlewares/qpc/src/qf/qf_qeq.c:44:6:QEQueue_post	32	static
@@ -206,9 +206,9 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2400:19:HAL_ADC_AnalogWDGCo
 Devices/instruments.c:22:8:sample	32	static
 App/selection.c:3:6:select_cell	32	static
 App/ao/store.c:40:15:programming	32	static
-App/ao/inputs.c:44:15:waiting	32	static
+App/ao/inputs.c:45:15:waiting	32	static
 App/ao/control.c:38:13:status	32	static
-App/ao/control.c:143:15:verifying	32	static
+App/ao/control.c:148:15:verifying	32	static
 Platform/echo.c:5:6:echo_irq	24	static
 Platform/bench.c:7:10:micros	24	static
 Middlewares/qpc/src/qf/qf_time.c:50:6:QTimeEvt_ctorX	24	static
@@ -260,7 +260,7 @@ App/grid.c:66:5:destination	24	static
 App/grid.c:4:9:describe	24	static
 App/grid.c:14:6:accept	24	static
 App/ao/control.c:32:13:print	24	static
-App/ao/control.c:115:15:ranging	24	static
+App/ao/control.c:120:15:ranging	24	static
 App/ao/console.c:100:15:sending	24	static
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3430:19:UART_Start_Receive_IT	20	static
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2963:19:HAL_HalfDuplex_EnableReceiver	20	static
@@ -379,11 +379,11 @@ Core/Src/main.c:94:5:__io_putchar	16	static
 App/grid.c:27:17:checksum	16	static
 App/ao/store.c:23:15:free_slot	16	static
 App/ao/store.c:18:13:issue	16	static
-App/ao/inputs.c:86:15:reading	16	static
-App/ao/inputs.c:82:13:address	16	static
+App/ao/inputs.c:88:15:reading	16	static
+App/ao/inputs.c:84:13:address	16	static
 App/ao/control.c:88:15:idle	16	static
 App/ao/control.c:41:13:update	16	static
-App/ao/control.c:155:15:saving	16	static
+App/ao/control.c:162:15:saving	16	static
 Platform/product.c:119:6:queue_peak	12	static
 Middlewares/FreeRTOS/list.c:139:6:vListInsert	12	static
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987:13:UART_TxISR_8BIT.part.0	12	static
@@ -509,7 +509,7 @@ Core/Src/stm32c0xx_hal_msp.c:63:6:HAL_MspInit	8	static
 Core/Src/stm32c0xx_hal_msp.c:198:6:HAL_UART_MspDeInit	8	static
 Core/Src/stm32c0xx_hal_msp.c:131:6:HAL_I2C_MspDeInit	8	static
 App/ao/store.c:17:6:init_store	8	static
-App/ao/inputs.c:52:15:fault	8	static
+App/ao/inputs.c:53:15:fault	8	static
 App/ao/inputs.c:23:6:init_inputs_ao	8	static
 App/ao/inputs.c:17:15:initial	8	static
 App/ao/control.c:46:13:request	8	static

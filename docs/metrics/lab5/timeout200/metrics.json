@@ -1,12 +1,12 @@
 {
   "mode": "noecho",
-  "git": "BOOT EchoGrid git=b9bad6c5 t=1",
+  "git": "BOOT EchoGrid git=9dc54b5d t=1",
   "total": {
-    "t": 8553,
-    "active_us": 4960821,
-    "elapsed_ms": 8463,
+    "t": 8473,
+    "active_us": 4882373,
+    "elapsed_ms": 8383,
     "missed": 0,
-    "msp": 596,
+    "msp": 664,
     "saved": 0,
     "lost": 0,
     "erase": 0,
@@ -15,32 +15,32 @@
   },
   "stats": {
     "adc": {
-      "n": 425,
-      "min_us": 340,
-      "avg_us": 354,
-      "max_us": 377,
-      "sum": 150659
+      "n": 420,
+      "min_us": 341,
+      "avg_us": 353,
+      "max_us": 380,
+      "sum": 148392
     },
     "imu": {
-      "n": 425,
-      "min_us": 10129,
-      "avg_us": 10258,
-      "max_us": 13013,
-      "sum": 4359834
+      "n": 420,
+      "min_us": 10158,
+      "avg_us": 10205,
+      "max_us": 13040,
+      "sum": 4286162
     },
     "period": {
-      "n": 425,
-      "min_us": 19959,
+      "n": 420,
+      "min_us": 19884,
       "avg_us": 20000,
-      "max_us": 20054,
-      "sum": 8500020
+      "max_us": 20130,
+      "sum": 8400019
     },
     "jitter": {
-      "n": 425,
+      "n": 420,
       "min_us": 0,
       "avg_us": 4,
-      "max_us": 54,
-      "sum": 1784
+      "max_us": 130,
+      "sum": 1913
     },
     "loop": {
       "n": 0,
@@ -51,10 +51,10 @@
     },
     "echo": {
       "n": 32,
-      "min_us": 39837,
-      "avg_us": 39849,
-      "max_us": 39968,
-      "sum": 1275185
+      "min_us": 39841,
+      "avg_us": 39845,
+      "max_us": 39867,
+      "sum": 1275043
     },
     "save": {
       "n": 0,
@@ -65,35 +65,35 @@
     },
     "map": {
       "n": 2,
-      "min_us": 66669,
-      "avg_us": 70335,
-      "max_us": 74002,
-      "sum": 140671
+      "min_us": 73936,
+      "avg_us": 75012,
+      "max_us": 76088,
+      "sum": 150024
     },
     "latency": {
       "n": 32,
-      "min_us": 12508,
-      "avg_us": 22110,
-      "max_us": 30761,
-      "sum": 707536
+      "min_us": 14224,
+      "avg_us": 24979,
+      "max_us": 31187,
+      "sum": 799342
     },
     "cmd": {
       "n": 36,
-      "min_us": 2735,
-      "avg_us": 73120,
-      "max_us": 90370,
-      "sum": 2632323
+      "min_us": 407,
+      "avg_us": 75813,
+      "max_us": 90798,
+      "sum": 2729277
     },
     "tx": {
       "n": 99,
-      "min_us": 1997,
-      "avg_us": 5842,
-      "max_us": 36114,
-      "sum": 578424
+      "min_us": 1994,
+      "avg_us": 5587,
+      "max_us": 19742,
+      "sum": 553147
     }
   },
   "uart": {
-    "t": 8706,
+    "t": 8606,
     "cell": 4,
     "ready": 1,
     "imu": 0,
@@ -104,21 +104,21 @@
     "drop": 0,
     "txerr": 0
   },
-  "active_pct": 58.618,
+  "active_pct": 58.241,
   "widths_us": {
     "ADC": {
-      "n": 448,
-      "min": 308.95,
-      "avg": 313.408,
-      "max": 391.3,
-      "p99": 332.425
+      "n": 454,
+      "min": 308.175,
+      "avg": 312.05,
+      "max": 388.575,
+      "p99": 333.25
     },
     "IMU": {
-      "n": 448,
-      "min": 10098.875,
-      "avg": 10232.017,
-      "max": 12982.125,
-      "p99": 10509.825
+      "n": 453,
+      "min": 10127.625,
+      "avg": 10178.89,
+      "max": 13010.125,
+      "p99": 10440.75
     },
     "TRIG": {
       "n": 32,
@@ -132,34 +132,34 @@
     },
     "MAP": {
       "n": 2,
-      "min": 60571.25,
-      "avg": 63938.463,
-      "max": 67305.675,
-      "p99": 67305.675
+      "min": 60551.775,
+      "avg": 67623.663,
+      "max": 74695.55,
+      "p99": 74695.55
     }
   },
   "first_us": {
     "LD4": 4776.025,
     "ADC": 99889.55,
-    "IMU": 100234.35,
-    "LF": 1825509.775,
-    "MAP": 1832203.475,
-    "TRIG": 2051128.175,
-    "REPLY": 2051493.925
+    "IMU": 100235.1,
+    "LF": 1817004.575,
+    "MAP": 1818395.25,
+    "TRIG": 2051057.175,
+    "REPLY": 2051420.7
   },
   "trigger_spacing_us": {
     "n": 31,
-    "min": 179995.75,
-    "avg": 201932.156,
-    "max": 220002.425,
-    "p99": 220002.425
+    "min": 179994.75,
+    "avg": 199351.589,
+    "max": 219996.175,
+    "p99": 219996.175
   },
   "adc_spacing_us": {
-    "n": 447,
-    "min": 19937.825,
-    "avg": 19999.61,
-    "max": 20079.175,
-    "p99": 20025.2
+    "n": 453,
+    "min": 19882.275,
+    "avg": 19999.607,
+    "max": 20140.65,
+    "p99": 20042.825
   },
   "scans": 32,
   "accepted": 0,
@@ -175,20 +175,20 @@
       1
     ],
     [
-      113.316725,
+      113.344975,
       0
     ],
     [
-      190.5523,
+      190.4817,
       1
     ]
   ],
   "files": {
-    "model.hex": "f82575238509c632b08f2849663aa8e6bad47fdbbf0cf8dcbf27c9a8a420fe81",
-    "wokwi.vcd": "5a6688bb0067d40023eaf42b041f7673409bf15c9beee9e05f58a977f68b9e55",
-    "firmware.elf": "23a8511fa59bd4e0c4fd8df51ff2a6455467f46f08b73ced40c396384fac6d8c",
-    "uart.raw": "b762ef6f4e35d8363d23b0114ba03082185297c4a23a350cdb3aa3f33e610196",
-    "firmware.hex": "5f81ed6c62ad281120270c963b64f7afe6eac3af08f656732ed59d5a1a94c6ea",
-    "input.jsonl": "6d846973373d1ef2b92bc1be813cd98444b93c1167363032d9ad30d968e054d5"
+    "model.hex": "1f702d5d07dcfcc16d2e11409f3ee0c9cc5e74c124f255e24d1c8dd899f716cc",
+    "wokwi.vcd": "2bae87db62681567fc09e1dfff43ad8265b5f1f600bcca9f1eddba1ce76c356c",
+    "firmware.elf": "2a7437b6cf788d59eae711bbdc22d77539a193199b45fbb046152798e9451c02",
+    "uart.raw": "4567614ee22e183a98781581d1e90b0d974f795ad909a22dc36a3de7826a6142",
+    "firmware.hex": "dc42a2dc8b66cc7e7ef62f0ebc70c529c530e0cf9d4f5d7d5f8854b8fc43fd8d",
+    "input.jsonl": "284d4501b30eb00df3c552765cf34ece8e427db8c39e53afa763b70192eb11a5"
   }
 }

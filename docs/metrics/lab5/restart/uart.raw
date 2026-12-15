@@ -1,8 +1,8 @@
-BOOT EchoGrid git=b9bad6c5 t=1
+BOOT EchoGrid git=9dc54b5d t=1
 RESTORE slot_plus1=1 id=3
 STATUS t=109 cell=0 ready=0 imu=0 errors=0 reject=0 rx=0 ore=0 drop=0 txerr=0
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-STATUS t=545 cell=4 ready=1 imu=0 errors=0 reject=0 rx=11 ore=0 drop=0 txerr=0
+STATUS t=533 cell=4 ready=1 imu=0 errors=0 reject=0 rx=11 ore=0 drop=0 txerr=0
 0,0,0,0,0,0,0,0
 0,0,1,0,0,0,0,0
 0,0,2,0,0,0,0,0
@@ -12,74 +12,74 @@ STATUS t=545 cell=4 ready=1 imu=0 errors=0 reject=0 rx=11 ore=0 drop=0 txerr=0
 0,2,0,0,0,0,0,0
 0,2,1,0,0,0,0,0
 0,2,2,0,0,0,0,0
-SCAN t=726 us=13751 go=1 cell=4
+SCAN t=746 us=24791 go=1 cell=4
 R id=4 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=946 us=25369 go=1 cell=4
-R id=5 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=1146 us=17060 go=1 cell=4
-R id=6 pulse=4355 mm=740 code=0 accepted=1 saved=1
-SCAN t=1346 us=17053 go=1 cell=4
+SCAN t=946 us=16509 go=1 cell=4
+R id=5 pulse=4355 mm=740 code=0 accepted=1 saved=1
+SCAN t=1146 us=17099 go=1 cell=4
+R id=6 pulse=4354 mm=740 code=0 accepted=1 saved=1
+SCAN t=1346 us=16493 go=1 cell=4
 R id=7 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=1546 us=17047 go=1 cell=4
+SCAN t=1546 us=16488 go=1 cell=4
 R id=8 pulse=4355 mm=740 code=0 accepted=1 saved=1
-SCAN t=1746 us=17541 go=1 cell=4
+SCAN t=1746 us=16480 go=1 cell=4
 R id=9 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=1946 us=17034 go=1 cell=4
+SCAN t=1946 us=16376 go=1 cell=4
 R id=10 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=2146 us=17623 go=1 cell=4
+SCAN t=2146 us=16469 go=1 cell=4
 R id=11 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=2346 us=26221 go=1 cell=4
+SCAN t=2346 us=16461 go=1 cell=4
 R id=12 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=2546 us=17013 go=1 cell=4
+SCAN t=2546 us=16356 go=1 cell=4
 R id=13 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=2746 us=17006 go=1 cell=4
+SCAN t=2746 us=17148 go=1 cell=4
 R id=14 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=2946 us=25300 go=1 cell=4
+SCAN t=2946 us=16439 go=1 cell=4
 R id=15 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=3146 us=16994 go=1 cell=4
-R id=16 pulse=4355 mm=740 code=0 accepted=1 saved=1
-SCAN t=3346 us=16988 go=1 cell=4
-R id=17 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=3546 us=16981 go=1 cell=4
+SCAN t=3146 us=17033 go=1 cell=4
+R id=16 pulse=4354 mm=740 code=0 accepted=1 saved=1
+SCAN t=3346 us=17328 go=1 cell=4
+R id=17 pulse=4355 mm=740 code=0 accepted=1 saved=1
+SCAN t=3546 us=16319 go=1 cell=4
 R id=18 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=3746 us=17571 go=1 cell=4
+SCAN t=3746 us=24812 go=1 cell=4
 R id=19 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=3946 us=17068 go=1 cell=4
+SCAN t=3946 us=17008 go=1 cell=4
 R id=20 pulse=4355 mm=740 code=0 accepted=1 saved=1
-SCAN t=4166 us=29257 go=1 cell=4
+SCAN t=4146 us=16296 go=1 cell=4
 R id=21 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=4366 us=20355 go=1 cell=4
-R id=22 pulse=4355 mm=740 code=0 accepted=1 saved=1
-SCAN t=4566 us=28649 go=1 cell=4
+SCAN t=4346 us=16391 go=1 cell=4
+R id=22 pulse=4354 mm=740 code=0 accepted=1 saved=1
+SCAN t=4546 us=16387 go=1 cell=4
 R id=23 pulse=4355 mm=740 code=0 accepted=1 saved=1
-SCAN t=4766 us=12839 go=1 cell=4
+SCAN t=4746 us=16978 go=1 cell=4
 R id=24 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=4986 us=40935 go=1 cell=4
-R id=25 pulse=4354 mm=740 code=0 accepted=1 saved=1
-BEAT n=1 t=5105 id=25 lost=0 missed=0 msp=664
-SCAN t=5206 us=52028 go=1 cell=4
+SCAN t=4946 us=16371 go=1 cell=4
+R id=25 pulse=4355 mm=740 code=0 accepted=1 saved=1
+BEAT n=1 t=5093 id=25 lost=0 missed=0 msp=664
+SCAN t=5166 us=28050 go=1 cell=4
 R id=26 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=5406 us=52021 go=1 cell=4
+SCAN t=5346 us=17057 go=1 cell=4
 R id=27 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=5606 us=51914 go=1 cell=4
+SCAN t=5546 us=16452 go=1 cell=4
 R id=28 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=5806 us=52208 go=1 cell=4
+SCAN t=5746 us=16445 go=1 cell=4
 R id=29 pulse=4355 mm=740 code=0 accepted=1 saved=1
-SCAN t=6006 us=51996 go=1 cell=4
-R id=30 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=6206 us=51893 go=1 cell=4
+SCAN t=5946 us=16436 go=1 cell=4
+R id=30 pulse=4355 mm=740 code=0 accepted=1 saved=1
+SCAN t=6146 us=16331 go=1 cell=4
 R id=31 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=6406 us=43587 go=1 cell=4
+SCAN t=6346 us=16324 go=1 cell=4
 R id=32 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=6606 us=51880 go=1 cell=4
+SCAN t=6546 us=16316 go=1 cell=4
 R id=33 pulse=4354 mm=740 code=0 accepted=1 saved=1
-SCAN t=6806 us=43572 go=1 cell=4
-R id=34 pulse=4355 mm=740 code=0 accepted=1 saved=0
-SCAN t=7006 us=43567 go=1 cell=4
+SCAN t=6746 us=16311 go=1 cell=4
+R id=34 pulse=4354 mm=740 code=0 accepted=1 saved=0
+SCAN t=6946 us=25105 go=1 cell=4
 R id=35 pulse=4355 mm=740 code=0 accepted=1 saved=0
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-0,0,0,0,0,0,0,0
 RELOAD slot_plus1=32 id=33 equal=0
+0,0,0,0,0,0,0,0
 0,0,1,0,0,0,0,0
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
@@ -88,57 +88,57 @@ RELOAD slot_plus1=32 id=33 equal=0
 0,2,0,0,0,0,0,0
 0,2,1,0,0,0,0,0
 0,2,2,0,0,0,0,0
-TOTAL t=7247 active_us=4799873 elapsed_ms=7154 missed=0 msp=664 saved=30 lost=2 erase=2 rc=0 word=00000003
-STAT name=adc n=359 min_us=343 avg_us=357 max_us=489 sum=128295
-STAT name=imu n=359 min_us=10279 avg_us=10481 max_us=13517 sum=3762778
-STAT name=period n=359 min_us=18605 avg_us=19999 max_us=21396 sum=7179947
-STAT name=jitter n=360 min_us=0 avg_us=16 max_us=1396 sum=5831
+TOTAL t=7207 active_us=4763234 elapsed_ms=7114 missed=0 msp=664 saved=30 lost=2 erase=2 rc=0 word=00000003
+STAT name=adc n=357 min_us=345 avg_us=355 max_us=427 sum=127049
+STAT name=imu n=357 min_us=10304 avg_us=10387 max_us=13544 sum=3708488
+STAT name=period n=357 min_us=18569 avg_us=19999 max_us=21437 sum=7139944
+STAT name=jitter n=358 min_us=0 avg_us=12 max_us=1437 sum=4637
 STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 sum=0
-STAT name=echo n=32 min_us=4955 avg_us=10083 max_us=19868 sum=322665
-STAT name=save n=32 min_us=7164 avg_us=24923 max_us=40993 sum=797566
-STAT name=map n=2 min_us=69488 avg_us=78504 max_us=87520 sum=157008
-STAT name=latency n=32 min_us=12839 avg_us=29385 max_us=52208 sum=940321
-STAT name=cmd n=36 min_us=3251 avg_us=83142 max_us=151735 sum=2993123
-STAT name=tx n=99 min_us=1997 avg_us=7870 max_us=33777 sum=779137
-STATUS t=7412 cell=4 ready=1 imu=0 errors=0 reject=0 rx=188 ore=0 drop=0 txerr=0
-RESOURCE uart_max=46144 bus_max=39897
-OS rate=1000 ticks=7340 tick_us=260143 peak_cycles=7961 sw=1668 dispatch_us=73385 notify_max=13797 irq_max=11772 runtime=7433678 heap=0
-TASKS name=Console pri=1 us=109531 free_words=113
-TASKS name=IDLE pri=0 us=2416562 free_words=107
-TASKS name=Store pri=2 us=462839 free_words=101
-TASKS name=Inputs pri=4 us=4270619 free_words=94
-TASKS name=Control pri=3 us=172732 free_words=104
-QSTAT Inputs=2 Control=4 Store=1 Console=3 irq_free=7 small_free=17 image_free=4
-CTX us=527693 task=IDLE
-CTX us=533871 task=Console
+STAT name=echo n=32 min_us=4956 avg_us=4956 max_us=4958 sum=158608
+STAT name=save n=32 min_us=7229 avg_us=25002 max_us=40964 sum=800088
+STAT name=map n=2 min_us=70234 avg_us=77546 max_us=84859 sum=155093
+STAT name=latency n=32 min_us=16296 avg_us=17714 max_us=28050 sum=566859
+STAT name=cmd n=36 min_us=4123 avg_us=56546 max_us=77636 sum=2035661
+STAT name=tx n=99 min_us=2011 avg_us=8511 max_us=33799 sum=842648
+STATUS t=7366 cell=4 ready=1 imu=0 errors=0 reject=0 rx=188 ore=0 drop=0 txerr=0
+RESOURCE uart_max=60613 bus_max=19845
+OS rate=1000 ticks=7300 tick_us=258370 peak_cycles=7770 sw=1673 dispatch_us=73196 notify_max=273 irq_max=7539 runtime=7393276 heap=0
+TASKS name=Console pri=1 us=111914 free_words=113
+TASKS name=IDLE pri=0 us=2413408 free_words=107
+TASKS name=Store pri=2 us=464445 free_words=101
+TASKS name=Inputs pri=4 us=4226209 free_words=102
+TASKS name=Control pri=3 us=184713 free_words=104
+QSTAT Inputs=1 Control=4 Store=1 Console=3 irq_free=7 small_free=18 image_free=4
+CTX us=527344 task=IDLE
+CTX us=533461 task=Console
 CTX us=534194 task=Inputs
-CTX us=545563 task=Control
-CTX us=545873 task=Console
-CTX us=546667 task=IDLE
-CTX us=553035 task=Console
-CTX us=554251 task=Inputs
-CTX us=565625 task=Control
-CTX us=565936 task=Console
-CTX us=566544 task=IDLE
-CTX us=567047 task=Console
-CTX us=568650 task=IDLE
-CTX us=570197 task=Console
-CTX us=570747 task=IDLE
-CTX us=572245 task=Console
-CTX us=572797 task=IDLE
-CTX us=574264 task=Inputs
-CTX us=575130 task=Inputs
-CTX us=585734 task=Control
-CTX us=585046 task=Console
-CTX us=586691 task=IDLE
-CTX us=588472 task=Console
-CTX us=588028 task=IDLE
-CTX us=590529 task=Console
-CTX us=591162 task=IDLE
-CTX us=592594 task=Console
-CTX us=593229 task=IDLE
-CTX us=594204 task=Inputs
-CTX us=605654 task=Control
-CTX us=605965 task=Console
-CTX us=606584 task=IDLE
-END t=7732
+CTX us=545495 task=Control
+CTX us=545807 task=Console
+CTX us=546194 task=IDLE
+CTX us=553492 task=Console
+CTX us=553048 task=IDLE
+CTX us=554275 task=Inputs
+CTX us=565566 task=Control
+CTX us=565876 task=Console
+CTX us=566490 task=IDLE
+CTX us=567992 task=Console
+CTX us=568601 task=IDLE
+CTX us=570164 task=Console
+CTX us=570711 task=IDLE
+CTX us=572206 task=Console
+CTX us=572796 task=IDLE
+CTX us=574203 task=Inputs
+CTX us=585674 task=Control
+CTX us=585985 task=Console
+CTX us=586593 task=IDLE
+CTX us=588154 task=Console
+CTX us=588709 task=IDLE
+CTX us=590204 task=Console
+CTX us=590764 task=IDLE
+CTX us=592259 task=Console
+CTX us=592825 task=IDLE
+CTX us=594268 task=Inputs
+CTX us=605577 task=Control
+CTX us=605886 task=Console
+CTX us=606370 task=IDLE
+END t=7691

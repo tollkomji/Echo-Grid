@@ -1,9 +1,9 @@
-BOOT EchoGrid git=b9bad6c5 t=1
+BOOT EchoGrid git=9dc54b5d t=1
 RESTORE slot_plus1=0 id=0
 STATUS t=106 cell=0 ready=0 imu=0 errors=0 reject=0 rx=0 ore=0 drop=0 txerr=0
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 STATUS t=543 cell=4 ready=1 imu=0 errors=0 reject=0 rx=16 ore=0 drop=0 txerr=0
-SCAN t=587 us=66317 go=1 cell=4
+SCAN t=587 us=66284 go=1 cell=4
 R id=1 pulse=4354 mm=740 code=0 accepted=1 saved=1
 0,0,0,0,0,0,0,0
 0,0,1,0,0,0,0,0
@@ -15,19 +15,9 @@ R id=1 pulse=4354 mm=740 code=0 accepted=1 saved=1
 0,2,1,0,0,0,0,0
 0,2,2,0,0,0,0,0
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-0,0,0,0,0,0,0,0
-STATUS t=1106 cell=4 ready=1 imu=0 errors=0 reject=0 rx=36 ore=0 drop=0 txerr=0
-0,0,1,0,0,0,0,0
-SCAN t=1125 us=29934 go=1 cell=4
-0,0,2,0,0,0,0,0
-0,1,0,0,0,0,0,0
-R id=2 pulse=4354 mm=740 code=0 accepted=1 saved=1
-1,1,1,0,0,1,0,1
-0,1,2,0,0,0,0,0
-0,2,0,0,0,0,0,0
-0,2,1,0,0,0,0,0
-0,2,2,0,0,0,0,0
-scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+STATUS t=1103 cell=4 ready=1 imu=0 errors=0 reject=0 rx=36 ore=0 drop=0 txerr=0
+SCAN t=1149 us=79218 go=1 cell=4
+R id=2 pulse=4355 mm=740 code=0 accepted=1 saved=1
 0,0,0,0,0,0,0,0
 0,0,1,0,0,0,0,0
 0,0,2,0,0,0,0,0
@@ -39,9 +29,19 @@ scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,2,2,0,0,0,0,0
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,0,0,0,0,0,0,0
-STATUS t=1665 cell=4 ready=1 imu=0 errors=0 reject=0 rx=60 ore=0 drop=0 txerr=0
 0,0,1,0,0,0,0,0
-SCAN t=1685 us=39081 go=1 cell=4
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+1,1,1,0,0,1,0,1
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+STATUS t=1645 cell=4 ready=1 imu=0 errors=0 reject=0 rx=60 ore=0 drop=0 txerr=0
+0,0,1,0,0,0,0,0
+SCAN t=1665 us=35636 go=1 cell=4
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
 2,1,1,0,0,1,0,2
@@ -71,10 +71,10 @@ scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,2,1,0,0,0,0,0
 0,2,2,0,0,0,0,0
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+STATUS t=2209 cell=4 ready=1 imu=0 errors=0 reject=0 rx=88 ore=0 drop=0 txerr=0
 0,0,0,0,0,0,0,0
-STATUS t=2225 cell=4 ready=1 imu=0 errors=0 reject=0 rx=88 ore=0 drop=0 txerr=0
+SCAN t=2225 us=36760 go=1 cell=4
 0,0,1,0,0,0,0,0
-SCAN t=2245 us=39817 go=1 cell=4
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
 3,1,1,740,0,1,1,3
@@ -115,9 +115,9 @@ scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,2,2,0,0,0,0,0
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 ERR map_full
-STATUS t=2804 cell=4 ready=1 imu=0 errors=0 reject=0 rx=120 ore=0 drop=0 txerr=0
+STATUS t=2764 cell=4 ready=1 imu=0 errors=0 reject=0 rx=120 ore=0 drop=0 txerr=0
 0,0,0,0,0,0,0,0
-SCAN t=2825 us=52827 go=1 cell=4
+SCAN t=2785 us=46060 go=1 cell=4
 0,0,1,0,0,0,0,0
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
@@ -129,17 +129,7 @@ SCAN t=2825 us=52827 go=1 cell=4
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,0,0,0,0,0,0,0
 0,0,1,0,0,0,0,0
-R id=5 pulse=4355 mm=740 code=0 accepted=1 saved=1
-0,0,2,0,0,0,0,0
-0,1,0,0,0,0,0,0
-4,1,1,740,0,1,1,3
-0,1,2,0,0,0,0,0
-0,2,0,0,0,0,0,0
-0,2,1,0,0,0,0,0
-0,2,2,0,0,0,0,0
-scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-0,0,0,0,0,0,0,0
-0,0,1,0,0,0,0,0
+R id=5 pulse=4354 mm=740 code=0 accepted=1 saved=1
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
 4,1,1,740,0,1,1,3
@@ -158,11 +148,21 @@ scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,2,1,0,0,0,0,0
 0,2,2,0,0,0,0,0
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-ERR map_full
-ERR map_full
-STATUS t=3146 cell=4 ready=1 imu=0 errors=0 reject=0 rx=196 ore=0 drop=9 txerr=0
 0,0,0,0,0,0,0,0
-SCAN t=3165 us=50839 go=1 cell=4
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+4,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+ERR map_full
+ERR map_full
+STATUS t=3326 cell=4 ready=1 imu=0 errors=0 reject=0 rx=156 ore=0 drop=0 txerr=0
+0,0,0,0,0,0,0,0
+SCAN t=3345 us=47462 go=1 cell=4
 0,0,1,0,0,0,0,0
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
@@ -174,7 +174,7 @@ SCAN t=3165 us=50839 go=1 cell=4
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,0,0,0,0,0,0,0
 0,0,1,0,0,0,0,0
-R id=6 pulse=4354 mm=740 code=0 accepted=1 saved=1
+R id=6 pulse=4356 mm=740 code=0 accepted=1 saved=1
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
 5,1,1,740,0,1,1,3
@@ -206,8 +206,9 @@ scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 ERR map_full
 ERR map_full
 ERR map_full
-ERR map_full
+STATUS t=3888 cell=4 ready=1 imu=0 errors=0 reject=0 rx=196 ore=0 drop=0 txerr=0
 0,0,0,0,0,0,0,0
+SCAN t=3905 us=41260 go=1 cell=4
 0,0,1,0,0,0,0,0
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
@@ -219,50 +220,7 @@ ERR map_full
 scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,0,0,0,0,0,0,0
 0,0,1,0,0,0,0,0
-0,0,2,0,0,0,0,0
-0,1,0,0,0,0,0,0
-6,1,1,740,0,1,1,3
-0,1,2,0,0,0,0,0
-0,2,0,0,0,0,0,0
-0,2,1,0,0,0,0,0
-0,2,2,0,0,0,0,0
-scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-0,0,0,0,0,0,0,0
-0,0,1,0,0,0,0,0
-0,0,2,0,0,0,0,0
-0,1,0,0,0,0,0,0
-6,1,1,740,0,1,1,3
-0,1,2,0,0,0,0,0
-0,2,0,0,0,0,0,0
-0,2,1,0,0,0,0,0
-0,2,2,0,0,0,0,0
-scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-0,0,0,0,0,0,0,0
-0,0,1,0,0,0,0,0
-0,0,2,0,0,0,0,0
-0,1,0,0,0,0,0,0
-6,1,1,740,0,1,1,3
-0,1,2,0,0,0,0,0
-0,2,0,0,0,0,0,0
-0,2,1,0,0,0,0,0
-0,2,2,0,0,0,0,0
-scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-ERR map_full
-ERR map_full
-ERR map_full
-ERR map_full
-0,0,0,0,0,0,0,0
-0,0,1,0,0,0,0,0
-0,0,2,0,0,0,0,0
-0,1,0,0,0,0,0,0
-6,1,1,740,0,1,1,3
-0,1,2,0,0,0,0,0
-0,2,0,0,0,0,0,0
-0,2,1,0,0,0,0,0
-0,2,2,0,0,0,0,0
-scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-0,0,0,0,0,0,0,0
-0,0,1,0,0,0,0,0
+R id=7 pulse=4354 mm=740 code=0 accepted=1 saved=1
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
 6,1,1,740,0,1,1,3
@@ -294,26 +252,12 @@ scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 ERR map_full
 ERR map_full
 ERR map_full
-ERR map_full
-ERR map_full
-ERR map_full
-SCAN t=4665 us=53169 go=1 cell=4
 0,0,0,0,0,0,0,0
 0,0,1,0,0,0,0,0
 0,0,2,0,0,0,0,0
+STATUS t=4465 cell=4 ready=1 imu=0 errors=0 reject=0 rx=240 ore=0 drop=2 txerr=0
 0,1,0,0,0,0,0,0
-6,1,1,740,0,1,1,3
-0,1,2,0,0,0,0,0
-0,2,0,0,0,0,0,0
-0,2,1,0,0,0,0,0
-0,2,2,0,0,0,0,0
-scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
-0,0,0,0,0,0,0,0
-R id=7 pulse=4355 mm=740 code=0 accepted=1 saved=1
-0,0,1,0,0,0,0,0
-0,0,2,0,0,0,0,0
-0,1,0,0,0,0,0,0
-6,1,1,740,0,1,1,3
+7,1,1,740,0,1,1,3
 0,1,2,0,0,0,0,0
 0,2,0,0,0,0,0,0
 0,2,1,0,0,0,0,0
@@ -323,7 +267,7 @@ scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,0,1,0,0,0,0,0
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
-6,1,1,740,0,1,1,3
+7,1,1,740,0,1,1,3
 0,1,2,0,0,0,0,0
 0,2,0,0,0,0,0,0
 0,2,1,0,0,0,0,0
@@ -333,63 +277,165 @@ scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
 0,0,1,0,0,0,0,0
 0,0,2,0,0,0,0,0
 0,1,0,0,0,0,0,0
-6,1,1,740,0,1,1,3
+7,1,1,740,0,1,1,3
 0,1,2,0,0,0,0,0
 0,2,0,0,0,0,0,0
 0,2,1,0,0,0,0,0
 0,2,2,0,0,0,0,0
-BEAT n=1 t=5102 id=7 lost=0 missed=0 msp=792
-TOTAL t=5186 active_us=3333027 elapsed_ms=5096 missed=0 msp=792 saved=7 lost=0 erase=0 rc=0 word=00000000
-STAT name=adc n=256 min_us=344 avg_us=365 max_us=685 sum=93646
-STAT name=imu n=256 min_us=10332 avg_us=10525 max_us=13517 sum=2694633
-STAT name=period n=256 min_us=19873 avg_us=19999 max_us=20147 sum=5119940
-STAT name=jitter n=257 min_us=0 avg_us=18 max_us=147 sum=4827
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+7,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+ERR map_full
+ERR map_full
+ERR map_full
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+7,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+7,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+BEAT n=1 t=5122 id=7 lost=0 missed=0 msp=768
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+7,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+7,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+ERR map_full
+ERR map_full
+ERR map_full
+ERR map_full
+ERR map_full
+ERR map_full
+STATUS t=5602 cell=4 ready=1 imu=0 errors=0 reject=0 rx=340 ore=0 drop=6 txerr=0
+0,0,0,0,0,0,0,0
+SCAN t=5625 us=76324 go=1 cell=4
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+7,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+7,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+R id=8 pulse=4354 mm=740 code=0 accepted=1 saved=1
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+7,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+scan_id,row,col,distance_mm,spread_mm,orientation_valid,valid,count
+0,0,0,0,0,0,0,0
+0,0,1,0,0,0,0,0
+0,0,2,0,0,0,0,0
+0,1,0,0,0,0,0,0
+7,1,1,740,0,1,1,3
+0,1,2,0,0,0,0,0
+0,2,0,0,0,0,0,0
+0,2,1,0,0,0,0,0
+0,2,2,0,0,0,0,0
+TOTAL t=6126 active_us=3911836 elapsed_ms=6036 missed=0 msp=768 saved=8 lost=0 erase=0 rc=0 word=00000000
+STAT name=adc n=303 min_us=345 avg_us=360 max_us=473 sum=109265
+STAT name=imu n=303 min_us=10264 avg_us=10442 max_us=13545 sum=3164077
+STAT name=period n=303 min_us=19921 avg_us=19999 max_us=20071 sum=6059929
+STAT name=jitter n=304 min_us=0 avg_us=14 max_us=79 sum=4394
 STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 sum=0
-STAT name=echo n=7 min_us=4995 avg_us=15551 max_us=19819 sum=108859
-STAT name=save n=7 min_us=23058 avg_us=25266 max_us=25721 sum=176865
-STAT name=map n=30 min_us=82005 avg_us=194176 max_us=333561 sum=5825298
-STAT name=latency n=7 min_us=29934 avg_us=47426 max_us=66317 sum=331984
-STAT name=cmd n=61 min_us=533 avg_us=21765 max_us=150984 sum=1327689
-STAT name=tx n=350 min_us=1598 avg_us=6864 max_us=44147 sum=2402651
-STATUS t=5349 cell=4 ready=1 imu=0 errors=0 reject=0 rx=346 ore=0 drop=15 txerr=0
-RESOURCE uart_max=51894 bus_max=40301
-OS rate=1000 ticks=5280 tick_us=200606 peak_cycles=8325 sw=1478 dispatch_us=66326 notify_max=13794 irq_max=16560 runtime=5370717 heap=0
-TASKS name=Console pri=1 us=230928 free_words=114
-TASKS name=IDLE pri=0 us=1823377 free_words=107
-TASKS name=Store pri=2 us=99889 free_words=99
-TASKS name=Inputs pri=4 us=3101493 free_words=102
-TASKS name=Control pri=3 us=112410 free_words=104
+STAT name=echo n=8 min_us=4964 avg_us=18578 max_us=39824 sum=148631
+STAT name=save n=8 min_us=22986 avg_us=25261 max_us=25685 sum=202093
+STAT name=map n=34 min_us=70510 avg_us=192905 max_us=338629 sum=6558787
+STAT name=latency n=8 min_us=35636 avg_us=53625 max_us=79218 sum=429004
+STAT name=cmd n=72 min_us=665 avg_us=20723 max_us=233838 sum=1492072
+STAT name=tx n=396 min_us=1597 avg_us=6826 max_us=58898 sum=2703097
+STATUS t=6289 cell=4 ready=1 imu=0 errors=0 reject=0 rx=346 ore=0 drop=6 txerr=0
+RESOURCE uart_max=41245 bus_max=60103
+OS rate=1000 ticks=6220 tick_us=234105 peak_cycles=8362 sw=1711 dispatch_us=77266 notify_max=33805 irq_max=38336 runtime=6310649 heap=0
+TASKS name=Console pri=1 us=258752 free_words=114
+TASKS name=IDLE pri=0 us=2184410 free_words=107
+TASKS name=Store pri=2 us=114482 free_words=99
+TASKS name=Inputs pri=4 us=3619588 free_words=102
+TASKS name=Control pri=3 us=131196 free_words=104
 QSTAT Inputs=1 Control=9 Store=1 Console=10 irq_free=2 small_free=13 image_free=2
-CTX us=524967 task=IDLE
-CTX us=531261 task=Inputs
-CTX us=542638 task=Control
-CTX us=543232 task=Console
-CTX us=544239 task=IDLE
-CTX us=547775 task=Control
-CTX us=548150 task=Inputs
-CTX us=548429 task=Control
-CTX us=548750 task=IDLE
+CTX us=524915 task=IDLE
+CTX us=531217 task=Inputs
+CTX us=542516 task=Control
+CTX us=542041 task=Console
+CTX us=543034 task=IDLE
+CTX us=547649 task=Control
+CTX us=547960 task=Inputs
+CTX us=548307 task=Control
+CTX us=548627 task=IDLE
 CTX us=551203 task=Inputs
-CTX us=562644 task=Control
-CTX us=563225 task=Store
+CTX us=562572 task=Control
+CTX us=563163 task=Store
 CTX us=571194 task=Inputs
-CTX us=582565 task=Control
-CTX us=582874 task=Store
-CTX us=586582 task=Control
-CTX us=587156 task=Store
-CTX us=587418 task=Console
-CTX us=588253 task=IDLE
-CTX us=591201 task=Inputs
-CTX us=602571 task=Control
-CTX us=602881 task=Console
-CTX us=603660 task=IDLE
-CTX us=608419 task=Console
-CTX us=608975 task=IDLE
-CTX us=610478 task=Console
-CTX us=610037 task=IDLE
-CTX us=611262 task=Inputs
-CTX us=622616 task=Control
-CTX us=622925 task=Console
-CTX us=623535 task=IDLE
-CTX us=624037 task=Console
-END t=5669
+CTX us=582498 task=Control
+CTX us=582808 task=Store
+CTX us=586444 task=Control
+CTX us=586957 task=Store
+CTX us=587283 task=Console
+CTX us=587056 task=IDLE
+CTX us=590944 task=Console
+CTX us=591194 task=Inputs
+CTX us=602390 task=Control
+CTX us=602697 task=Console
+CTX us=603462 task=IDLE
+CTX us=608216 task=Console
+CTX us=608767 task=IDLE
+CTX us=610262 task=Console
+CTX us=610817 task=IDLE
+CTX us=611203 task=Inputs
+CTX us=622609 task=Control
+CTX us=622918 task=Console
+CTX us=623527 task=IDLE
+END t=6608

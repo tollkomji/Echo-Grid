@@ -1,38 +1,38 @@
-BOOT EchoGrid git=b9bad6c5 t=1
+BOOT EchoGrid git=9dc54b5d t=1
 RESTORE slot_plus1=0 id=0
 STATUS t=106 cell=0 ready=0 imu=0 errors=0 reject=0 rx=0 ore=0 drop=0 txerr=0
-BEAT n=1 t=5090 id=0 lost=0 missed=0 msp=620
-BEAT n=2 t=10090 id=0 lost=0 missed=0 msp=620
-BEAT n=3 t=15090 id=0 lost=0 missed=0 msp=620
-BEAT n=4 t=20090 id=0 lost=0 missed=0 msp=620
-BEAT n=5 t=25090 id=0 lost=0 missed=0 msp=620
-BEAT n=6 t=30090 id=0 lost=0 missed=0 msp=620
-BEAT n=7 t=35090 id=0 lost=0 missed=0 msp=620
-BEAT n=8 t=40090 id=0 lost=0 missed=0 msp=620
-BEAT n=9 t=45090 id=0 lost=0 missed=0 msp=620
-BEAT n=10 t=50090 id=0 lost=0 missed=0 msp=620
-BEAT n=11 t=55090 id=0 lost=0 missed=0 msp=620
-BEAT n=12 t=60090 id=0 lost=0 missed=0 msp=620
-BEAT n=13 t=65090 id=0 lost=0 missed=0 msp=620
-TOTAL t=65125 active_us=37646327 elapsed_ms=65035 missed=0 msp=620 saved=0 lost=0 erase=0 rc=0 word=00000000
-STAT name=adc n=3253 min_us=344 avg_us=353 max_us=385 sum=1151028
-STAT name=imu n=3253 min_us=10281 avg_us=10447 max_us=13517 sum=33984192
-STAT name=period n=3253 min_us=16964 avg_us=19999 max_us=23051 sum=65059930
-STAT name=jitter n=3254 min_us=0 avg_us=1 max_us=3051 sum=6189
+BEAT n=1 t=5090 id=0 lost=0 missed=0 msp=584
+BEAT n=2 t=10090 id=0 lost=0 missed=0 msp=584
+BEAT n=3 t=15090 id=0 lost=0 missed=0 msp=584
+BEAT n=4 t=20090 id=0 lost=0 missed=0 msp=584
+BEAT n=5 t=25090 id=0 lost=0 missed=0 msp=584
+BEAT n=6 t=30090 id=0 lost=0 missed=0 msp=584
+BEAT n=7 t=35090 id=0 lost=0 missed=0 msp=584
+BEAT n=8 t=40090 id=0 lost=0 missed=0 msp=584
+BEAT n=9 t=45090 id=0 lost=0 missed=0 msp=584
+BEAT n=10 t=50090 id=0 lost=0 missed=0 msp=584
+BEAT n=11 t=55090 id=0 lost=0 missed=0 msp=584
+BEAT n=12 t=60090 id=0 lost=0 missed=0 msp=584
+BEAT n=13 t=65090 id=0 lost=0 missed=0 msp=584
+TOTAL t=65126 active_us=37487192 elapsed_ms=65036 missed=0 msp=584 saved=0 lost=0 erase=0 rc=0 word=00000000
+STAT name=adc n=3253 min_us=345 avg_us=352 max_us=376 sum=1146675
+STAT name=imu n=3253 min_us=10214 avg_us=10346 max_us=13545 sum=33657188
+STAT name=period n=3253 min_us=19943 avg_us=19999 max_us=20023 sum=65059928
+STAT name=jitter n=3254 min_us=0 avg_us=0 max_us=60 sum=196
 STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 sum=0
 STAT name=echo n=0 min_us=0 avg_us=0 max_us=0 sum=0
 STAT name=save n=0 min_us=0 avg_us=0 max_us=0 sum=0
 STAT name=map n=0 min_us=0 avg_us=0 max_us=0 sum=0
 STAT name=latency n=0 min_us=0 avg_us=0 max_us=0 sum=0
-STAT name=cmd n=1 min_us=536 avg_us=536 max_us=536 sum=536
-STAT name=tx n=25 min_us=4924 avg_us=9395 max_us=32810 sum=234894
-STATUS t=65270 cell=4 ready=1 imu=0 errors=0 reject=0 rx=6 ore=0 drop=0 txerr=0
-RESOURCE uart_max=12517 bus_max=0
-OS rate=1000 ticks=65200 tick_us=2236194 peak_cycles=5445 sw=9860 dispatch_us=436625 notify_max=0 irq_max=341 runtime=65290615 heap=0
-TASKS name=Console pri=1 us=32710 free_words=117
-TASKS name=IDLE pri=0 us=27442766 free_words=107
+STAT name=cmd n=1 min_us=8721 avg_us=8721 max_us=8721 sum=8721
+STAT name=tx n=25 min_us=4925 avg_us=8345 max_us=20057 sum=208627
+STATUS t=65263 cell=4 ready=1 imu=0 errors=0 reject=0 rx=6 ore=0 drop=0 txerr=0
+RESOURCE uart_max=12557 bus_max=0
+OS rate=1000 ticks=65200 tick_us=2236188 peak_cycles=5110 sw=9856 dispatch_us=431653 notify_max=0 irq_max=8513 runtime=65290064 heap=0
+TASKS name=Console pri=1 us=33133 free_words=114
+TASKS name=IDLE pri=0 us=27601951 free_words=107
 TASKS name=Store pri=2 us=237 free_words=155
-TASKS name=Inputs pri=4 us=36877141 free_words=102
-TASKS name=Control pri=3 us=935557 free_words=104
-QSTAT Inputs=1 Control=1 Store=0 Console=1 irq_free=9 small_free=18 image_free=6
+TASKS name=Inputs pri=4 us=36722772 free_words=102
+TASKS name=Control pri=3 us=928454 free_words=99
+QSTAT Inputs=1 Control=2 Store=0 Console=1 irq_free=9 small_free=18 image_free=6
 END t=65383

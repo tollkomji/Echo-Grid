@@ -1,10 +1,10 @@
 {
   "mode": "boundary",
-  "git": "BOOT EchoGrid git=b9bad6c5 t=1",
+  "git": "BOOT EchoGrid git=9dc54b5d t=1",
   "total": {
-    "t": 4966,
-    "active_us": 2463455,
-    "elapsed_ms": 4876,
+    "t": 4926,
+    "active_us": 2429960,
+    "elapsed_ms": 4836,
     "missed": 0,
     "msp": 768,
     "saved": 1,
@@ -15,32 +15,32 @@
   },
   "stats": {
     "adc": {
-      "n": 245,
-      "min_us": 344,
-      "avg_us": 359,
-      "max_us": 509,
-      "sum": 88035
+      "n": 243,
+      "min_us": 345,
+      "avg_us": 358,
+      "max_us": 512,
+      "sum": 87136
     },
     "imu": {
-      "n": 245,
-      "min_us": 198,
-      "avg_us": 8651,
-      "max_us": 13518,
-      "sum": 2119660
+      "n": 243,
+      "min_us": 197,
+      "avg_us": 8561,
+      "max_us": 13545,
+      "sum": 2080538
     },
     "period": {
-      "n": 245,
-      "min_us": 19920,
+      "n": 243,
+      "min_us": 19923,
       "avg_us": 19999,
-      "max_us": 20109,
-      "sum": 4899945
+      "max_us": 20106,
+      "sum": 4859944
     },
     "jitter": {
-      "n": 246,
+      "n": 244,
       "min_us": 0,
-      "avg_us": 4,
-      "max_us": 109,
-      "sum": 1012
+      "avg_us": 3,
+      "max_us": 106,
+      "sum": 961
     },
     "loop": {
       "n": 0,
@@ -51,49 +51,49 @@
     },
     "echo": {
       "n": 1,
-      "min_us": 4954,
-      "avg_us": 4954,
-      "max_us": 4954,
-      "sum": 4954
+      "min_us": 4955,
+      "avg_us": 4955,
+      "max_us": 4955,
+      "sum": 4955
     },
     "save": {
       "n": 1,
-      "min_us": 22798,
-      "avg_us": 22798,
-      "max_us": 22798,
-      "sum": 22798
+      "min_us": 22883,
+      "avg_us": 22883,
+      "max_us": 22883,
+      "sum": 22883
     },
     "map": {
       "n": 2,
       "min_us": 42629,
-      "avg_us": 177632,
-      "max_us": 312635,
-      "sum": 355264
+      "avg_us": 168453,
+      "max_us": 294277,
+      "sum": 336906
     },
     "latency": {
       "n": 3,
-      "min_us": 9170,
-      "avg_us": 16708,
-      "max_us": 28839,
-      "sum": 50125
+      "min_us": 9199,
+      "avg_us": 16731,
+      "max_us": 28881,
+      "sum": 50194
     },
     "cmd": {
       "n": 32,
-      "min_us": 719,
-      "avg_us": 12766,
-      "max_us": 72065,
-      "sum": 408541
+      "min_us": 473,
+      "avg_us": 10197,
+      "max_us": 72136,
+      "sum": 326324
     },
     "tx": {
-      "n": 55,
-      "min_us": 2008,
-      "avg_us": 10745,
-      "max_us": 20134,
-      "sum": 591011
+      "n": 54,
+      "min_us": 1993,
+      "avg_us": 10388,
+      "max_us": 20053,
+      "sum": 560971
     }
   },
   "uart": {
-    "t": 5123,
+    "t": 5070,
     "cell": 4,
     "ready": 1,
     "imu": 0,
@@ -101,24 +101,24 @@
     "reject": 2,
     "rx": 307,
     "ore": 0,
-    "drop": 22,
+    "drop": 23,
     "txerr": 0
   },
-  "active_pct": 50.522,
+  "active_pct": 50.247,
   "widths_us": {
     "ADC": {
-      "n": 273,
-      "min": 308.95,
-      "avg": 317.652,
-      "max": 466.3,
-      "p99": 381.5
+      "n": 269,
+      "min": 307.7,
+      "avg": 316.21,
+      "max": 457.6,
+      "p99": 378.925
     },
     "IMU": {
-      "n": 272,
-      "min": 180.025,
-      "avg": 8775.917,
-      "max": 13487.025,
-      "p99": 12557.775
+      "n": 269,
+      "min": 178.525,
+      "avg": 8722.324,
+      "max": 13513.5,
+      "p99": 11976.8
     },
     "TRIG": {
       "n": 1,
@@ -136,31 +136,31 @@
     },
     "MAP": {
       "n": 2,
-      "min": 27686.2,
-      "avg": 153677.062,
-      "max": 279667.925,
-      "p99": 279667.925
+      "min": 27685.95,
+      "avg": 143408.888,
+      "max": 259131.825,
+      "p99": 259131.825
     }
   },
   "first_us": {
     "LD4": 4776.025,
-    "ADC": 95968.65,
-    "IMU": 96313.85,
-    "LF": 525583.0,
-    "REPLY": 968556.225,
-    "TRIG": 987358.075,
-    "ECHO": 987680.325,
-    "MAP": 1849722.35
+    "ADC": 95969.65,
+    "IMU": 96315.85,
+    "LF": 525182.825,
+    "REPLY": 968484.475,
+    "TRIG": 987295.325,
+    "ECHO": 987617.575,
+    "MAP": 1849722.6
   },
   "trigger_spacing_us": {
     "n": 0
   },
   "adc_spacing_us": {
-    "n": 272,
-    "min": 19916.1,
-    "avg": 19999.331,
-    "max": 20114.1,
-    "p99": 20077.8
+    "n": 268,
+    "min": 19862.55,
+    "avg": 19999.323,
+    "max": 20136.375,
+    "p99": 20080.6
   },
   "scans": 3,
   "accepted": 1,
@@ -180,28 +180,28 @@
       1
     ],
     [
-      109.8941,
+      109.92435,
       0
     ],
     [
-      186.755,
+      186.69275,
       1
     ],
     [
-      1416.471375,
+      1416.469625,
       0
     ],
     [
-      2386.710175,
+      2386.649175,
       1
     ]
   ],
   "files": {
-    "model.hex": "61f7020992b8a7797265ba02d8d60f5590a6b3d37328b330d4155c6c9ac7ee9e",
-    "wokwi.vcd": "b7186fe911dc671d26557802f487ec851a3092831b15f778d96713ad835bdc89",
-    "firmware.elf": "bc734843161c74257f06fb53873d72e30c67a96eac3b86db682718af7c771cf2",
-    "uart.raw": "87c0dcf274879d98cc53ff0020027dd9632ab0959dd264bade195dfc4d48c9a9",
-    "firmware.hex": "e008ba3c64af06aaf7e62a68e553655798202152a210106823b5be2c98a1691c",
-    "input.jsonl": "8e11e87e25aa185050a9dadd2593cc52fe1421f0b365236914e5a2150016d35c"
+    "model.hex": "0c3dd08e99085fab5452c1e4e6a3c1782b5d4e86fd5f2be59d0df95763fa7b87",
+    "wokwi.vcd": "a8e67fe0e3d976e5ba74d34702fa3962c339a727c0a4f992353e03c252df5528",
+    "firmware.elf": "1ab1df2bcfa5dc4a139a5b8205126b5cd35585026bd7f152bfa892e1cb817df4",
+    "uart.raw": "f8642d9e91142de1335063945b25d4e7afec1b23e91529101f0e3870c0107154",
+    "firmware.hex": "1ec30ef504e03cd45387e4b6a807bd28c6115e6bf076bd02d499df80d5490b9a",
+    "input.jsonl": "e8126faf94c7b6c5b852014a4534f983ba738ecfedf5c66c4ffe2c190e9ce038"
   }
 }

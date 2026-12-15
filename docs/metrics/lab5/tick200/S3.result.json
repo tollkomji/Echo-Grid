@@ -10,7 +10,7 @@
     "stats": true
   },
   "beats": 13,
-  "elapsed_mcu_ms": 60036,
+  "elapsed_mcu_ms": 60000,
   "first": [
     [
       1,
@@ -20,18 +20,18 @@
   "last": [
     [
       13,
-      65126
+      65090
     ]
   ],
   "end": [
-    "65632"
+    "80612"
   ],
   "sha256": {
-    "model.hex": "f82575238509c632b08f2849663aa8e6bad47fdbbf0cf8dcbf27c9a8a420fe81",
-    "wokwi.vcd": "a4b1a7fc2b2ea37be876698e9740e30dfda0710d393446010000bbdaf1d7aad5",
-    "firmware.elf": "23a8511fa59bd4e0c4fd8df51ff2a6455467f46f08b73ced40c396384fac6d8c",
-    "uart.raw": "150ae92710a81589e44d2a3c9fbeff1296cc736cc2ba9da2116267ae42a90bdc",
-    "firmware.hex": "5f81ed6c62ad281120270c963b64f7afe6eac3af08f656732ed59d5a1a94c6ea",
-    "input.jsonl": "b0ebe7cebb95ae72a8c5a660c85dcd7dd306fefeac10c54a4c37f62a542fa175"
+    "model.hex": "1f702d5d07dcfcc16d2e11409f3ee0c9cc5e74c124f255e24d1c8dd899f716cc",
+    "wokwi.vcd": "25b4c20f745035d461d1205f48c044c2e0d4be8a1804e8b41df3eda86806edd5",
+    "firmware.elf": "2a7437b6cf788d59eae711bbdc22d77539a193199b45fbb046152798e9451c02",
+    "uart.raw": "53f0e24a414802829b20183d2dc84307dcc42ad36c0c98df3dc94ac9175e29d6",
+    "firmware.hex": "dc42a2dc8b66cc7e7ef62f0ebc70c529c530e0cf9d4f5d7d5f8854b8fc43fd8d",
+    "input.jsonl": "1515eb850e7ccc8631735fd488ab2244363805f8135e3d96ae02d18152ce35d6"
   }
 }

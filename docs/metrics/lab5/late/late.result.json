@@ -24,14 +24,14 @@
     ]
   ],
   "end": [
-    "7419"
+    "7407"
   ],
   "sha256": {
-    "model.hex": "61f7020992b8a7797265ba02d8d60f5590a6b3d37328b330d4155c6c9ac7ee9e",
-    "wokwi.vcd": "662ab94d977c2f65956c473b3eba3cdce8db9098becc478389f6e33f1998df5a",
-    "firmware.elf": "bc734843161c74257f06fb53873d72e30c67a96eac3b86db682718af7c771cf2",
-    "uart.raw": "c8a9ddfdc305bf5a8218dfee9e219c17556a92559dbc0d9976c5746c52db8aca",
-    "firmware.hex": "e008ba3c64af06aaf7e62a68e553655798202152a210106823b5be2c98a1691c",
-    "input.jsonl": "aefa3af1a28853412bcdb16ea1957063a5fe96f85bb59280be59a506da1220c2"
+    "model.hex": "0c3dd08e99085fab5452c1e4e6a3c1782b5d4e86fd5f2be59d0df95763fa7b87",
+    "wokwi.vcd": "50efcfe7dfb6bcc9a727747c82c0e6ec9e4379227ef502ce1323a1ccb4513e04",
+    "firmware.elf": "1ab1df2bcfa5dc4a139a5b8205126b5cd35585026bd7f152bfa892e1cb817df4",
+    "uart.raw": "9e8dbc33aabc46695cafef08269f318af87dbe0b2c0be4c7822dcb0fab4038ec",
+    "firmware.hex": "1ec30ef504e03cd45387e4b6a807bd28c6115e6bf076bd02d499df80d5490b9a",
+    "input.jsonl": "856c0082013dfa5faa81ae43064e0ff70a1abf5b0b29afaa42c91cb64f15aa21"
   }
 }
