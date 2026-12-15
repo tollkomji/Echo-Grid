@@ -24,7 +24,8 @@ void init_inputs_ao(void){
     QActive_ctor(inputs,Q_STATE_CAST(&initial));
     QTimeEvt_ctorX(&sensor.cadence,inputs,TICK,0);
 }
-static void again(void){QACTIVE_POST(inputs,&step,0);}
+// Finish the active conversion before taking another periodic release.
+static void again(void){QACTIVE_POST_LIFO(inputs,&step);}
 static void begin(Inputs *me){
     me->begin=micros();
     {
